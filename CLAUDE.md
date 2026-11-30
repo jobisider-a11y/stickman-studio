@@ -1,0 +1,22 @@
+# Channel preferences (read before writing scripts or building videos)
+
+## Short-form (Shorts / TikTok / Reels)
+- Length: 60-65 seconds. Never under 60 s. ~175-185 spoken words + a few 0.5-0.6 s pauses.
+- Format: 9:16, 1080p, word-by-word captions, SFX + ambience, no music.
+- Structure: hook in the first sentence, payoff/twist near the end, end with "Follow for more."
+- The user approves each Short at full resolution (no half-res previews).
+
+## Long-form
+- ~13-15 minutes, 5 chapters, 16:9, 720p, Arctic Glass style, no captions, no music.
+- Retention devices: open loop in the cold open paid off at the end, clock/time cards, chapter cliffhangers, viewer question, callbacks to earlier videos.
+- Render each approved chapter at full 720p for approval (no previews); use tools/render_chunked.sh (survives workspace restarts).
+
+## Voice / ElevenLabs
+- Voice: "John" (Conversational), Multilingual v2, stability ~50%, similarity ~75%. Speaks ~185 words per minute.
+- Numbers written out in words. Upload files named by topic (e.g. gimli.mp3) or chapter (e.g. blackboxch1.mp3).
+- Budget: ~1 credit per character.
+
+## Workflow
+- Save to GitHub (jobisider-a11y/stickman-studio) after every chapter or Short.
+- Rendered videos are not in git; tell the user to download them.
+- Facts: accurate, hedged where uncertain; respectful tone for real accidents.
