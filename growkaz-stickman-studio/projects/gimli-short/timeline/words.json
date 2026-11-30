@@ -1,0 +1,990 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "Forty-one",
+   "start": 0.0,
+   "end": 0.59
+  },
+  {
+   "word": "thousand",
+   "start": 0.59,
+   "end": 1.18
+  },
+  {
+   "word": "feet",
+   "start": 1.18,
+   "end": 1.38
+  },
+  {
+   "word": "over",
+   "start": 1.38,
+   "end": 1.74
+  },
+  {
+   "word": "Canada.",
+   "start": 1.74,
+   "end": 2.16
+  },
+  {
+   "word": "Both",
+   "start": 2.7,
+   "end": 2.86
+  },
+  {
+   "word": "engines",
+   "start": 2.86,
+   "end": 3.22
+  },
+  {
+   "word": "on",
+   "start": 3.22,
+   "end": 3.44
+  },
+  {
+   "word": "this",
+   "start": 3.44,
+   "end": 3.58
+  },
+  {
+   "word": "Boeing",
+   "start": 3.58,
+   "end": 3.82
+  },
+  {
+   "word": "seven-sixty-seven",
+   "start": 3.82,
+   "end": 4.62
+  },
+  {
+   "word": "just",
+   "start": 4.62,
+   "end": 5.26
+  },
+  {
+   "word": "went",
+   "start": 5.26,
+   "end": 5.54
+  },
+  {
+   "word": "silent.",
+   "start": 5.54,
+   "end": 6.0
+  },
+  {
+   "word": "And",
+   "start": 6.56,
+   "end": 6.62
+  },
+  {
+   "word": "the",
+   "start": 6.62,
+   "end": 6.74
+  },
+  {
+   "word": "reason",
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "word": "why",
+   "start": 6.9,
+   "end": 7.36
+  },
+  {
+   "word": "is",
+   "start": 7.36,
+   "end": 7.74
+  },
+  {
+   "word": "almost",
+   "start": 7.74,
+   "end": 8.16
+  },
+  {
+   "word": "unbelievable.",
+   "start": 8.16,
+   "end": 8.92
+  },
+  {
+   "word": "July",
+   "start": 9.84,
+   "end": 9.96
+  },
+  {
+   "word": "twenty-third,",
+   "start": 9.96,
+   "end": 10.707
+  },
+  {
+   "word": "nineteen",
+   "start": 10.707,
+   "end": 11.453
+  },
+  {
+   "word": "eighty-three.",
+   "start": 11.453,
+   "end": 12.2
+  },
+  {
+   "word": "Air",
+   "start": 12.2,
+   "end": 12.24
+  },
+  {
+   "word": "Canada",
+   "start": 12.24,
+   "end": 12.62
+  },
+  {
+   "word": "Flight",
+   "start": 12.62,
+   "end": 12.94
+  },
+  {
+   "word": "one",
+   "start": 12.94,
+   "end": 13.6
+  },
+  {
+   "word": "forty-three.",
+   "start": 13.6,
+   "end": 14.26
+  },
+  {
+   "word": "Canada",
+   "start": 14.26,
+   "end": 14.62
+  },
+  {
+   "word": "was",
+   "start": 14.62,
+   "end": 14.86
+  },
+  {
+   "word": "switching",
+   "start": 14.86,
+   "end": 15.1
+  },
+  {
+   "word": "to",
+   "start": 15.1,
+   "end": 15.32
+  },
+  {
+   "word": "the",
+   "start": 15.32,
+   "end": 15.46
+  },
+  {
+   "word": "metric",
+   "start": 15.46,
+   "end": 15.66
+  },
+  {
+   "word": "system,",
+   "start": 15.66,
+   "end": 16.12
+  },
+  {
+   "word": "and",
+   "start": 16.3,
+   "end": 16.42
+  },
+  {
+   "word": "this",
+   "start": 16.42,
+   "end": 16.58
+  },
+  {
+   "word": "brand-new",
+   "start": 16.58,
+   "end": 17.14
+  },
+  {
+   "word": "jet",
+   "start": 17.14,
+   "end": 17.38
+  },
+  {
+   "word": "measured",
+   "start": 17.38,
+   "end": 17.74
+  },
+  {
+   "word": "its",
+   "start": 17.74,
+   "end": 18.0
+  },
+  {
+   "word": "fuel",
+   "start": 18.0,
+   "end": 18.24
+  },
+  {
+   "word": "in",
+   "start": 18.24,
+   "end": 18.56
+  },
+  {
+   "word": "kilograms.",
+   "start": 18.56,
+   "end": 19.02
+  },
+  {
+   "word": "But",
+   "start": 19.4,
+   "end": 19.66
+  },
+  {
+   "word": "somewhere",
+   "start": 19.66,
+   "end": 19.96
+  },
+  {
+   "word": "in",
+   "start": 19.96,
+   "end": 20.14
+  },
+  {
+   "word": "the",
+   "start": 20.14,
+   "end": 20.26
+  },
+  {
+   "word": "paperwork,",
+   "start": 20.26,
+   "end": 20.74
+  },
+  {
+   "word": "a",
+   "start": 20.98,
+   "end": 21.12
+  },
+  {
+   "word": "number",
+   "start": 21.12,
+   "end": 21.28
+  },
+  {
+   "word": "in",
+   "start": 21.28,
+   "end": 21.56
+  },
+  {
+   "word": "pounds",
+   "start": 21.56,
+   "end": 21.94
+  },
+  {
+   "word": "got",
+   "start": 21.94,
+   "end": 22.26
+  },
+  {
+   "word": "treated",
+   "start": 22.26,
+   "end": 22.64
+  },
+  {
+   "word": "like",
+   "start": 22.64,
+   "end": 22.94
+  },
+  {
+   "word": "kilograms.",
+   "start": 22.94,
+   "end": 23.4
+  },
+  {
+   "word": "The",
+   "start": 23.92,
+   "end": 24.1
+  },
+  {
+   "word": "plane",
+   "start": 24.1,
+   "end": 24.3
+  },
+  {
+   "word": "took",
+   "start": 24.3,
+   "end": 24.46
+  },
+  {
+   "word": "off",
+   "start": 24.46,
+   "end": 24.72
+  },
+  {
+   "word": "with",
+   "start": 24.72,
+   "end": 24.9
+  },
+  {
+   "word": "roughly",
+   "start": 24.9,
+   "end": 25.26
+  },
+  {
+   "word": "half",
+   "start": 25.26,
+   "end": 25.6
+  },
+  {
+   "word": "the",
+   "start": 25.6,
+   "end": 25.84
+  },
+  {
+   "word": "fuel",
+   "start": 25.84,
+   "end": 26.06
+  },
+  {
+   "word": "it",
+   "start": 26.06,
+   "end": 26.24
+  },
+  {
+   "word": "needed.",
+   "start": 26.24,
+   "end": 26.56
+  },
+  {
+   "word": "Halfway",
+   "start": 27.04,
+   "end": 27.26
+  },
+  {
+   "word": "to",
+   "start": 27.26,
+   "end": 27.4
+  },
+  {
+   "word": "Edmonton,",
+   "start": 27.4,
+   "end": 27.68
+  },
+  {
+   "word": "the",
+   "start": 28.12,
+   "end": 28.18
+  },
+  {
+   "word": "engines",
+   "start": 28.18,
+   "end": 28.52
+  },
+  {
+   "word": "starve.",
+   "start": 28.52,
+   "end": 29.0
+  },
+  {
+   "word": "The",
+   "start": 29.42,
+   "end": 29.54
+  },
+  {
+   "word": "cockpit",
+   "start": 29.54,
+   "end": 29.82
+  },
+  {
+   "word": "screens",
+   "start": 29.82,
+   "end": 30.3
+  },
+  {
+   "word": "go",
+   "start": 30.3,
+   "end": 30.52
+  },
+  {
+   "word": "dark.",
+   "start": 30.52,
+   "end": 30.9
+  },
+  {
+   "word": "They're",
+   "start": 31.42,
+   "end": 31.52
+  },
+  {
+   "word": "too",
+   "start": 31.52,
+   "end": 31.7
+  },
+  {
+   "word": "far",
+   "start": 31.7,
+   "end": 32.0
+  },
+  {
+   "word": "from",
+   "start": 32.0,
+   "end": 32.2
+  },
+  {
+   "word": "any",
+   "start": 32.2,
+   "end": 32.46
+  },
+  {
+   "word": "big",
+   "start": 32.46,
+   "end": 32.66
+  },
+  {
+   "word": "airport",
+   "start": 32.66,
+   "end": 32.9
+  },
+  {
+   "word": "to",
+   "start": 32.9,
+   "end": 33.2
+  },
+  {
+   "word": "make",
+   "start": 33.2,
+   "end": 33.38
+  },
+  {
+   "word": "it.",
+   "start": 33.38,
+   "end": 33.64
+  },
+  {
+   "word": "But",
+   "start": 33.98,
+   "end": 34.06
+  },
+  {
+   "word": "the",
+   "start": 34.06,
+   "end": 34.18
+  },
+  {
+   "word": "captain,",
+   "start": 34.18,
+   "end": 34.56
+  },
+  {
+   "word": "Bob",
+   "start": 34.88,
+   "end": 34.98
+  },
+  {
+   "word": "Pearson,",
+   "start": 34.98,
+   "end": 35.38
+  },
+  {
+   "word": "happens",
+   "start": 35.62,
+   "end": 35.9
+  },
+  {
+   "word": "to",
+   "start": 35.9,
+   "end": 36.12
+  },
+  {
+   "word": "be",
+   "start": 36.12,
+   "end": 36.26
+  },
+  {
+   "word": "an",
+   "start": 36.26,
+   "end": 36.36
+  },
+  {
+   "word": "experienced",
+   "start": 36.36,
+   "end": 36.96
+  },
+  {
+   "word": "glider",
+   "start": 36.96,
+   "end": 37.36
+  },
+  {
+   "word": "pilot.",
+   "start": 37.36,
+   "end": 37.72
+  },
+  {
+   "word": "And",
+   "start": 37.96,
+   "end": 38.16
+  },
+  {
+   "word": "his",
+   "start": 38.16,
+   "end": 38.28
+  },
+  {
+   "word": "first",
+   "start": 38.28,
+   "end": 38.5
+  },
+  {
+   "word": "officer,",
+   "start": 38.5,
+   "end": 38.96
+  },
+  {
+   "word": "Maurice",
+   "start": 39.24,
+   "end": 39.4
+  },
+  {
+   "word": "Quintal,",
+   "start": 39.4,
+   "end": 39.94
+  },
+  {
+   "word": "remembers",
+   "start": 40.14,
+   "end": 40.42
+  },
+  {
+   "word": "an",
+   "start": 40.42,
+   "end": 40.64
+  },
+  {
+   "word": "old",
+   "start": 40.64,
+   "end": 40.92
+  },
+  {
+   "word": "air",
+   "start": 40.92,
+   "end": 41.14
+  },
+  {
+   "word": "force",
+   "start": 41.14,
+   "end": 41.38
+  },
+  {
+   "word": "base",
+   "start": 41.38,
+   "end": 41.68
+  },
+  {
+   "word": "nearby,",
+   "start": 41.68,
+   "end": 42.08
+  },
+  {
+   "word": "at",
+   "start": 42.44,
+   "end": 42.54
+  },
+  {
+   "word": "a",
+   "start": 42.54,
+   "end": 42.64
+  },
+  {
+   "word": "place",
+   "start": 42.64,
+   "end": 42.88
+  },
+  {
+   "word": "called",
+   "start": 42.88,
+   "end": 43.18
+  },
+  {
+   "word": "Gimli.",
+   "start": 43.18,
+   "end": 43.6
+  },
+  {
+   "word": "What",
+   "start": 44.04,
+   "end": 44.18
+  },
+  {
+   "word": "nobody",
+   "start": 44.18,
+   "end": 44.48
+  },
+  {
+   "word": "in",
+   "start": 44.48,
+   "end": 44.7
+  },
+  {
+   "word": "the",
+   "start": 44.7,
+   "end": 44.8
+  },
+  {
+   "word": "cockpit",
+   "start": 44.8,
+   "end": 45.14
+  },
+  {
+   "word": "knows:",
+   "start": 45.14,
+   "end": 45.54
+  },
+  {
+   "word": "part",
+   "start": 45.86,
+   "end": 46.1
+  },
+  {
+   "word": "of",
+   "start": 46.1,
+   "end": 46.26
+  },
+  {
+   "word": "that",
+   "start": 46.26,
+   "end": 46.36
+  },
+  {
+   "word": "old",
+   "start": 46.36,
+   "end": 46.54
+  },
+  {
+   "word": "base",
+   "start": 46.54,
+   "end": 46.84
+  },
+  {
+   "word": "is",
+   "start": 46.84,
+   "end": 47.1
+  },
+  {
+   "word": "now",
+   "start": 47.1,
+   "end": 47.38
+  },
+  {
+   "word": "a",
+   "start": 47.38,
+   "end": 47.58
+  },
+  {
+   "word": "drag",
+   "start": 47.58,
+   "end": 47.94
+  },
+  {
+   "word": "racing",
+   "start": 47.94,
+   "end": 48.22
+  },
+  {
+   "word": "strip.",
+   "start": 48.22,
+   "end": 48.6
+  },
+  {
+   "word": "And",
+   "start": 48.92,
+   "end": 49.06
+  },
+  {
+   "word": "that",
+   "start": 49.06,
+   "end": 49.26
+  },
+  {
+   "word": "day,",
+   "start": 49.26,
+   "end": 49.54
+  },
+  {
+   "word": "it's",
+   "start": 49.88,
+   "end": 50.08
+  },
+  {
+   "word": "full",
+   "start": 50.08,
+   "end": 50.4
+  },
+  {
+   "word": "of",
+   "start": 50.4,
+   "end": 50.68
+  },
+  {
+   "word": "families.",
+   "start": 50.68,
+   "end": 51.06
+  },
+  {
+   "word": "Pearson",
+   "start": 51.68,
+   "end": 51.92
+  },
+  {
+   "word": "does",
+   "start": 51.92,
+   "end": 52.12
+  },
+  {
+   "word": "something",
+   "start": 52.12,
+   "end": 52.46
+  },
+  {
+   "word": "airliner",
+   "start": 52.46,
+   "end": 52.88
+  },
+  {
+   "word": "pilots",
+   "start": 52.88,
+   "end": 53.3
+  },
+  {
+   "word": "almost",
+   "start": 53.3,
+   "end": 53.72
+  },
+  {
+   "word": "never",
+   "start": 53.72,
+   "end": 54.16
+  },
+  {
+   "word": "do.",
+   "start": 54.16,
+   "end": 54.52
+  },
+  {
+   "word": "He",
+   "start": 54.82,
+   "end": 54.96
+  },
+  {
+   "word": "slips",
+   "start": 54.96,
+   "end": 55.24
+  },
+  {
+   "word": "the",
+   "start": 55.24,
+   "end": 55.52
+  },
+  {
+   "word": "jet",
+   "start": 55.52,
+   "end": 55.64
+  },
+  {
+   "word": "sideways",
+   "start": 55.64,
+   "end": 56.16
+  },
+  {
+   "word": "to",
+   "start": 56.16,
+   "end": 56.48
+  },
+  {
+   "word": "lose",
+   "start": 56.48,
+   "end": 56.68
+  },
+  {
+   "word": "height",
+   "start": 56.68,
+   "end": 57.02
+  },
+  {
+   "word": "fast.",
+   "start": 57.02,
+   "end": 57.48
+  },
+  {
+   "word": "The",
+   "start": 58.04,
+   "end": 58.08
+  },
+  {
+   "word": "nose",
+   "start": 58.08,
+   "end": 58.28
+  },
+  {
+   "word": "gear",
+   "start": 58.28,
+   "end": 58.48
+  },
+  {
+   "word": "collapses,",
+   "start": 58.48,
+   "end": 59.02
+  },
+  {
+   "word": "sparks",
+   "start": 59.44,
+   "end": 59.64
+  },
+  {
+   "word": "fly,",
+   "start": 59.64,
+   "end": 60.0
+  },
+  {
+   "word": "and",
+   "start": 60.28,
+   "end": 60.32
+  },
+  {
+   "word": "the",
+   "start": 60.32,
+   "end": 60.44
+  },
+  {
+   "word": "plane",
+   "start": 60.44,
+   "end": 60.64
+  },
+  {
+   "word": "screeches",
+   "start": 60.64,
+   "end": 61.3
+  },
+  {
+   "word": "to",
+   "start": 61.3,
+   "end": 61.48
+  },
+  {
+   "word": "a",
+   "start": 61.48,
+   "end": 61.58
+  },
+  {
+   "word": "stop,",
+   "start": 61.58,
+   "end": 61.9
+  },
+  {
+   "word": "just",
+   "start": 62.22,
+   "end": 62.44
+  },
+  {
+   "word": "short",
+   "start": 62.44,
+   "end": 62.74
+  },
+  {
+   "word": "of",
+   "start": 62.74,
+   "end": 62.88
+  },
+  {
+   "word": "the",
+   "start": 62.88,
+   "end": 62.98
+  },
+  {
+   "word": "crowd.",
+   "start": 62.98,
+   "end": 63.22
+  },
+  {
+   "word": "All",
+   "start": 63.7,
+   "end": 63.88
+  },
+  {
+   "word": "sixty-nine",
+   "start": 63.88,
+   "end": 64.44
+  },
+  {
+   "word": "people",
+   "start": 64.44,
+   "end": 64.8
+  },
+  {
+   "word": "on",
+   "start": 64.8,
+   "end": 65.0
+  },
+  {
+   "word": "board",
+   "start": 65.0,
+   "end": 65.26
+  },
+  {
+   "word": "survive.",
+   "start": 65.26,
+   "end": 65.84
+  },
+  {
+   "word": "The",
+   "start": 66.34,
+   "end": 66.5
+  },
+  {
+   "word": "plane",
+   "start": 66.5,
+   "end": 66.72
+  },
+  {
+   "word": "flew",
+   "start": 66.72,
+   "end": 66.96
+  },
+  {
+   "word": "again",
+   "start": 66.96,
+   "end": 67.26
+  },
+  {
+   "word": "for",
+   "start": 67.26,
+   "end": 67.5
+  },
+  {
+   "word": "decades.",
+   "start": 67.5,
+   "end": 67.9
+  },
+  {
+   "word": "Its",
+   "start": 68.48,
+   "end": 68.6
+  },
+  {
+   "word": "nickname?",
+   "start": 68.6,
+   "end": 68.92
+  },
+  {
+   "word": "The",
+   "start": 69.44,
+   "end": 69.54
+  },
+  {
+   "word": "Gimli",
+   "start": 69.54,
+   "end": 69.94
+  },
+  {
+   "word": "Glider.",
+   "start": 69.94,
+   "end": 70.34
+  }
+ ]
+}

@@ -1,0 +1,1124 @@
+{
+ "title": "The Gimli Glider",
+ "duration": 72.2,
+ "shots": [
+  {
+   "id": "g01",
+   "start": 0.0,
+   "end": 2.55,
+   "line": "Forty-one thousand feet over Canada.",
+   "scene": "41,000 feet over Canada",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "wind",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "golden",
+    "plane": {
+     "x": 0.25,
+     "x1": 0.6,
+     "y": 0.45,
+     "s": 0.5,
+     "contrail": 0.8
+    },
+    "cam": {
+     "z": [
+      1.0,
+      1.05
+     ]
+    },
+    "ov": [
+     {
+      "k": "readout",
+      "label": "ALTITUDE",
+      "value": "41,000 FT",
+      "at": "thousand",
+      "x": 0.5,
+      "y": 0.16
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "g02",
+   "start": 2.55,
+   "end": 6.41,
+   "line": "Both engines on this Boeing seven-sixty-seven just went silent.",
+   "scene": "Both engines go silent",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "glitch",
+     "gain": -8
+    },
+    {
+     "at": 3.2,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "golden",
+    "plane": {
+     "x": 0.45,
+     "x1": 0.55,
+     "y": 0.45,
+     "s": 0.55
+    },
+    "cam": {
+     "z": [
+      1.05,
+      1.1
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "BOTH ENGINES",
+      "at": "engines",
+      "y": 0.14,
+      "size": 70,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "SILENT",
+      "at": "silent",
+      "y": 0.22,
+      "size": 110,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "flash",
+      "at": "silent",
+      "color": "#ffffff",
+      "over": 0.3
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "g03",
+   "start": 6.41,
+   "end": 9.69,
+   "line": "And the reason why is almost unbelievable.",
+   "scene": "Pilot face: the reason is almost unbelievable",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "PILOT",
+    "bg": "cockpit",
+    "expr": "shocked",
+    "dx": 0,
+    "ov": [
+     {
+      "k": "qmark",
+      "at": "reason",
+      "x": 0.8,
+      "y": 0.2,
+      "color": "gold",
+      "size": 200
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g04",
+   "start": 9.69,
+   "end": 14.11,
+   "line": "July twenty-third, nineteen eighty-three. Air Canada Flight one forty-three.",
+   "scene": "July 23, 1983: Flight 143",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "JULY 23",
+      "at": "july",
+      "y": 0.32,
+      "size": 110,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "1983",
+      "at": "nineteen",
+      "y": 0.42,
+      "size": 150,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "FLIGHT 143",
+      "at": "flight",
+      "y": 0.54,
+      "size": 60,
+      "color": "text"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g05",
+   "start": 14.11,
+   "end": 19.25,
+   "line": "Canada was switching to the metric system, and this brand-new jet measured its fuel in kilograms.",
+   "scene": "Canada goes metric; this new jet uses kilograms",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "text",
+      "s": "CANADA GOES METRIC",
+      "x": 0.5,
+      "y": 0.14,
+      "at": "metric",
+      "size": 56,
+      "color": "cream"
+     },
+     {
+      "k": "plane",
+      "x": 0.5,
+      "y": 0.36,
+      "s": 0.5,
+      "at": 0
+     },
+     {
+      "k": "icon",
+      "name": "fuel",
+      "x": 0.5,
+      "y": 0.54,
+      "r": 90,
+      "at": "fuel",
+      "color": "gold"
+     },
+     {
+      "k": "text",
+      "s": "FUEL IN KILOGRAMS",
+      "x": 0.5,
+      "y": 0.7,
+      "at": "kilograms",
+      "size": 56,
+      "color": "gold"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g06",
+   "start": 19.25,
+   "end": 23.77,
+   "line": "But somewhere in the paperwork, a number in pounds got treated like kilograms.",
+   "scene": "Pounds treated as kilograms",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 3.6,
+     "name": "glitch",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "text",
+      "s": "SOMEWHERE IN THE PAPERWORK...",
+      "x": 0.5,
+      "y": 0.14,
+      "at": 0.1,
+      "size": 40,
+      "color": "cream"
+     },
+     {
+      "k": "text",
+      "s": "POUNDS",
+      "x": 0.5,
+      "y": 0.34,
+      "at": "pounds",
+      "size": 120,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "\u2260",
+      "x": 0.5,
+      "y": 0.46,
+      "at": "treated",
+      "size": 120,
+      "color": "cream"
+     },
+     {
+      "k": "text",
+      "s": "KILOGRAMS",
+      "x": 0.5,
+      "y": 0.58,
+      "at": "kilograms",
+      "size": 100,
+      "color": "gold",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g07",
+   "start": 23.77,
+   "end": 26.89,
+   "line": "The plane took off with roughly half the fuel it needed.",
+   "scene": "Took off with roughly half the fuel",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "bar",
+      "x": 0.1,
+      "y": 0.36,
+      "w": 0.8,
+      "f": 1,
+      "at": 0.1,
+      "color": "text",
+      "label": "NEEDED"
+     },
+     {
+      "k": "bar",
+      "x": 0.1,
+      "y": 0.56,
+      "w": 0.8,
+      "f0": 1,
+      "f": 0.45,
+      "at": "half",
+      "over": 1.2,
+      "color": "warn",
+      "label": "ON BOARD"
+     },
+     {
+      "k": "text",
+      "s": "ROUGHLY HALF",
+      "x": 0.5,
+      "y": 0.68,
+      "at": "half",
+      "size": 80,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g08",
+   "start": 26.89,
+   "end": 29.27,
+   "line": "Halfway to Edmonton, the engines starve.",
+   "scene": "Map: halfway to Edmonton, the engines starve",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.15,
+        0.62
+       ],
+       [
+        0.85,
+        0.42
+       ]
+      ],
+      "w": 3,
+      "dashed": true,
+      "at": 0,
+      "color": "text"
+     },
+     {
+      "k": "text",
+      "s": "OTTAWA",
+      "x": 0.85,
+      "y": 0.47,
+      "at": 0,
+      "size": 36
+     },
+     {
+      "k": "text",
+      "s": "EDMONTON",
+      "x": 0.15,
+      "y": 0.67,
+      "at": 0,
+      "size": 36
+     },
+     {
+      "k": "picon",
+      "x": 0.85,
+      "y": 0.42,
+      "x1": 0.5,
+      "y1": 0.52,
+      "s": 1.6,
+      "rot": 3.0,
+      "at": 0,
+      "over": 1.8,
+      "color": "gold"
+     },
+     {
+      "k": "x",
+      "x": 0.5,
+      "y": 0.52,
+      "at": "starve",
+      "r": 60
+     },
+     {
+      "k": "text",
+      "s": "THE ENGINES STARVE",
+      "x": 0.5,
+      "y": 0.3,
+      "at": "starve",
+      "size": 56,
+      "color": "warn"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g09",
+   "start": 29.27,
+   "end": 31.27,
+   "line": "The cockpit screens go dark.",
+   "scene": "The cockpit screens go dark",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "glitch",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "cockpit",
+    "outside": "golden",
+    "expr": "shocked",
+    "s": 1.4,
+    "cam": {
+     "z": [
+      1.3,
+      1.36
+     ],
+     "x": [
+      -60,
+      -60
+     ],
+     "y": [
+      60,
+      60
+     ]
+    },
+    "ov": [
+     {
+      "k": "veil",
+      "at": "dark",
+      "a": 0.6,
+      "color": "#000000"
+     },
+     {
+      "k": "label",
+      "text": "SCREENS: DARK",
+      "at": "dark",
+      "y": 0.14,
+      "color": "warn",
+      "size": 70
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g10",
+   "start": 31.27,
+   "end": 33.83,
+   "line": "They're too far from any big airport to make it.",
+   "scene": "Too far from any big airport",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.15,
+        0.62
+       ],
+       [
+        0.85,
+        0.42
+       ]
+      ],
+      "w": 3,
+      "dashed": true,
+      "at": 0,
+      "color": "text"
+     },
+     {
+      "k": "text",
+      "s": "OTTAWA",
+      "x": 0.85,
+      "y": 0.47,
+      "at": 0,
+      "size": 36
+     },
+     {
+      "k": "text",
+      "s": "EDMONTON",
+      "x": 0.15,
+      "y": 0.67,
+      "at": 0,
+      "size": 36
+     },
+     {
+      "k": "picon",
+      "x": 0.5,
+      "y": 0.52,
+      "s": 1.6,
+      "rot": 3.0,
+      "at": 0,
+      "color": "gold"
+     },
+     {
+      "k": "ring",
+      "x": 0.5,
+      "y": 0.5,
+      "r": 180,
+      "at": 0.3,
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "TOO FAR",
+      "x": 0.5,
+      "y": 0.22,
+      "at": "far",
+      "size": 100,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "FROM ANY BIG AIRPORT",
+      "x": 0.5,
+      "y": 0.29,
+      "at": "airport",
+      "size": 40,
+      "color": "cream"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g11",
+   "start": 33.83,
+   "end": 37.81,
+   "line": "But the captain, Bob Pearson, happens to be an experienced glider pilot.",
+   "scene": "Captain Bob Pearson: an experienced glider pilot",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.0,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "PILOT",
+    "bg": "cockpit",
+    "expr": [
+     [
+      0,
+      "determined"
+     ],
+     [
+      2.6,
+      "smirk"
+     ]
+    ],
+    "dx": 0,
+    "ov": [
+     {
+      "k": "label",
+      "text": "CAPT. BOB PEARSON",
+      "at": "bob",
+      "y": 0.16,
+      "size": 56,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "AN EXPERIENCED GLIDER PILOT",
+      "at": "glider",
+      "y": 0.71,
+      "size": 44,
+      "color": "good"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g12",
+   "start": 37.81,
+   "end": 43.89,
+   "line": "And his first officer, Maurice Quintal, remembers an old air force base nearby, at a place called Gimli.",
+   "scene": "First officer Maurice Quintal remembers Gimli",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "PILOT2",
+    "bg": "cockpit",
+    "expr": [
+     [
+      0,
+      "thinking"
+     ],
+     [
+      2.6,
+      "surprised"
+     ]
+    ],
+    "dx": 0,
+    "ov": [
+     {
+      "k": "label",
+      "text": "F/O MAURICE QUINTAL",
+      "at": "maurice",
+      "y": 0.16,
+      "size": 52,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "icon",
+      "name": "bulb",
+      "at": "remembers",
+      "x": 0.82,
+      "y": 0.3,
+      "r": 60,
+      "color": "gold"
+     },
+     {
+      "k": "label",
+      "text": "AN OLD AIR FORCE BASE: GIMLI",
+      "at": "gimli",
+      "y": 0.71,
+      "size": 40,
+      "color": "good"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g13",
+   "start": 43.89,
+   "end": 48.77,
+   "line": "What nobody in the cockpit knows: part of that old base is now a drag racing strip.",
+   "scene": "Twist: the old base is now a drag strip",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.4,
+     "name": "carpass",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "runway",
+    "mood": "golden",
+    "noPlane": true,
+    "crowd": true,
+    "cam": {
+     "z": [
+      1.0,
+      1.05
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "NOBODY IN THE COCKPIT KNOWS",
+      "at": 0.2,
+      "y": 0.14,
+      "size": 40,
+      "color": "cream"
+     },
+     {
+      "k": "label",
+      "text": "NOW: A DRAG STRIP",
+      "at": "drag",
+      "y": 0.24,
+      "size": 80,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g14",
+   "start": 48.77,
+   "end": 51.53,
+   "line": "And that day, it's full of families.",
+   "scene": "Full of families, a jet gliding in silently",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "murmur",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "runway",
+    "mood": "golden",
+    "crowd": true,
+    "land": 99,
+    "x": 0.25,
+    "cam": {
+     "z": [
+      1.05,
+      1.1
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "FULL OF FAMILIES",
+      "at": "families",
+      "y": 0.14,
+      "size": 70,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "murmur",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g15",
+   "start": 51.53,
+   "end": 57.89,
+   "line": "Pearson does something airliner pilots almost never do. He slips the jet sideways to lose height fast.",
+   "scene": "Forward slip: the jet flies sideways to drop fast",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.4,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "text",
+      "s": "SOMETHING AIRLINERS ALMOST NEVER DO",
+      "x": 0.5,
+      "y": 0.12,
+      "at": "almost",
+      "size": 36,
+      "color": "cream"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.5,
+        0.2
+       ],
+       [
+        0.5,
+        0.64
+       ]
+      ],
+      "w": 3,
+      "dashed": true,
+      "at": 0,
+      "color": "text"
+     },
+     {
+      "k": "picon",
+      "x": 0.5,
+      "y": 0.22,
+      "x1": 0.5,
+      "y1": 0.6,
+      "s": 3,
+      "rot": 1.15,
+      "at": "slips",
+      "over": 3,
+      "color": "gold"
+     },
+     {
+      "k": "text",
+      "s": "SIDEWAYS SLIP",
+      "x": 0.5,
+      "y": 0.71,
+      "at": "sideways",
+      "size": 60,
+      "color": "gold",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g16",
+   "start": 57.89,
+   "end": 63.55,
+   "line": "The nose gear collapses, sparks fly, and the plane screeches to a stop, just short of the crowd.",
+   "scene": "Nose gear collapses, sparks fly, stops short of the crowd",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 1.6,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 2.6,
+     "name": "glitch",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "runway",
+    "mood": "golden",
+    "crowd": true,
+    "crowdX": 60,
+    "land": 0.8,
+    "collapse": "collapses",
+    "stop": "stop",
+    "reverse": "sparks",
+    "v": 1600,
+    "x": 0.42,
+    "cam": {
+     "z": [
+      1.05,
+      1.0
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "NOSE GEAR COLLAPSES",
+      "at": "collapses",
+      "y": 0.14,
+      "size": 52,
+      "color": "warn"
+     },
+     {
+      "k": "label",
+      "text": "...JUST SHORT OF THE CROWD",
+      "at": "crowd",
+      "y": 0.22,
+      "size": 44,
+      "color": "gold"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "g17",
+   "start": 63.55,
+   "end": 66.19,
+   "line": "All sixty-nine people on board survive.",
+   "scene": "All 69 survive",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "counter",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "shimmer",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "counter",
+      "to": 69,
+      "at": "sixty-nine",
+      "over": 1.0,
+      "x": 0.5,
+      "y": 0.38,
+      "size": 220,
+      "color": "gold"
+     },
+     {
+      "k": "label",
+      "text": "PEOPLE ON BOARD",
+      "at": "people",
+      "y": 0.5,
+      "size": 50,
+      "color": "cream"
+     },
+     {
+      "k": "label",
+      "text": "ALL SURVIVE",
+      "at": "survive",
+      "y": 0.6,
+      "size": 90,
+      "color": "good",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "g18",
+   "start": 66.19,
+   "end": 72.2,
+   "line": "The plane flew again for decades. Its nickname? The Gimli Glider.",
+   "scene": "It flew again for decades: THE GIMLI GLIDER",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.0,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "golden",
+    "plane": {
+     "x": 0.2,
+     "x1": 0.65,
+     "y": 0.5,
+     "s": 0.5,
+     "contrail": 0.9
+    },
+    "cam": {
+     "z": [
+      1.0,
+      1.06
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "FLEW AGAIN FOR DECADES",
+      "at": "flew",
+      "y": 0.14,
+      "size": 48,
+      "color": "cream"
+     },
+     {
+      "k": "title",
+      "lines": [
+       "THE",
+       "GIMLI GLIDER"
+      ],
+      "at": "gimli",
+      "y": 0.3
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  }
+ ],
+ "music": [],
+ "sfx": []
+}
