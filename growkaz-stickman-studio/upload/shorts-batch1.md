@@ -52,7 +52,7 @@ So relax. That door isn't going anywhere.
 
 ---
 
-## 3. SR-71 Blackbird (pending approval)
+## 3. SR-71 Blackbird
 **Video:** projects/sr71-short/build/review_ch1.mp4 · **Cover:** projects/sr71-thumb/out/thumbnail.png
 
 **Title (pick one)**
