@@ -1,0 +1,22 @@
+{
+ "title": "thumb",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "retro",
+ "duration": 6,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": false
+ },
+ "sfx": {
+  "enabled": false
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "size": 82
+ }
+}
