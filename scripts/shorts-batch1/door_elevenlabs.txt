@@ -13,5 +13,3 @@ So even the strongest person on board can't win that fight. On many jets, the do
 On the ground, the pressure inside and outside is the same. That's the only time the door opens easily. <break time="0.6s" />
 
 So relax. That door isn't going anywhere. <break time="0.6s" />
-
-Follow for more.

@@ -3,7 +3,7 @@
 ## Short-form (Shorts / TikTok / Reels)
 - Length: 60-65 seconds. Never under 60 s. ~175-185 spoken words + a few 0.5-0.6 s pauses.
 - Format: 9:16, 1080p, word-by-word captions, SFX + ambience, no music.
-- Structure: hook in the first sentence, payoff/twist near the end, end with "Follow for more."
+- Structure: hook in the first sentence, payoff/twist near the end, end on a strong last line. No "Follow for more" (the user removed it).
 - The user approves each Short at full resolution (no half-res previews).
 
 ## Long-form

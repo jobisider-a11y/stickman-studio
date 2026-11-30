@@ -15,5 +15,3 @@ Pearson does something airliner pilots almost never do. He slips the jet sideway
 All sixty-nine people on board survive. <break time="0.6s" />
 
 The plane flew again for decades. Its nickname? The Gimli Glider. <break time="0.6s" />
-
-Follow for more.
