@@ -1,0 +1,1070 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "Every",
+   "start": 0.0,
+   "end": 0.26
+  },
+  {
+   "word": "so",
+   "start": 0.26,
+   "end": 0.48
+  },
+  {
+   "word": "often,",
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "word": "someone",
+   "start": 1.06,
+   "end": 1.36
+  },
+  {
+   "word": "on",
+   "start": 1.36,
+   "end": 1.54
+  },
+  {
+   "word": "a",
+   "start": 1.54,
+   "end": 1.7
+  },
+  {
+   "word": "flight",
+   "start": 1.7,
+   "end": 1.9
+  },
+  {
+   "word": "tries",
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "word": "to",
+   "start": 2.14,
+   "end": 2.36
+  },
+  {
+   "word": "open",
+   "start": 2.36,
+   "end": 2.62
+  },
+  {
+   "word": "the",
+   "start": 2.62,
+   "end": 2.8
+  },
+  {
+   "word": "door",
+   "start": 2.8,
+   "end": 3.08
+  },
+  {
+   "word": "mid-air.",
+   "start": 3.08,
+   "end": 4.12
+  },
+  {
+   "word": "And",
+   "start": 4.12,
+   "end": 4.34
+  },
+  {
+   "word": "every",
+   "start": 4.34,
+   "end": 4.66
+  },
+  {
+   "word": "time,",
+   "start": 4.66,
+   "end": 5.06
+  },
+  {
+   "word": "nothing",
+   "start": 5.34,
+   "end": 5.7
+  },
+  {
+   "word": "happens.",
+   "start": 5.7,
+   "end": 6.26
+  },
+  {
+   "word": "Here's",
+   "start": 6.72,
+   "end": 6.98
+  },
+  {
+   "word": "why",
+   "start": 6.98,
+   "end": 7.12
+  },
+  {
+   "word": "you",
+   "start": 7.12,
+   "end": 7.34
+  },
+  {
+   "word": "physically",
+   "start": 7.34,
+   "end": 7.66
+  },
+  {
+   "word": "can't.",
+   "start": 7.66,
+   "end": 8.36
+  },
+  {
+   "word": "At",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "word": "cruising",
+   "start": 8.98,
+   "end": 9.28
+  },
+  {
+   "word": "altitude,",
+   "start": 9.28,
+   "end": 9.78
+  },
+  {
+   "word": "the",
+   "start": 10.08,
+   "end": 10.14
+  },
+  {
+   "word": "air",
+   "start": 10.14,
+   "end": 10.36
+  },
+  {
+   "word": "outside",
+   "start": 10.36,
+   "end": 10.76
+  },
+  {
+   "word": "is",
+   "start": 10.76,
+   "end": 11.06
+  },
+  {
+   "word": "thin.",
+   "start": 11.06,
+   "end": 11.42
+  },
+  {
+   "word": "So",
+   "start": 11.72,
+   "end": 11.9
+  },
+  {
+   "word": "the",
+   "start": 11.9,
+   "end": 12.04
+  },
+  {
+   "word": "cabin",
+   "start": 12.04,
+   "end": 12.3
+  },
+  {
+   "word": "is",
+   "start": 12.3,
+   "end": 12.56
+  },
+  {
+   "word": "pumped",
+   "start": 12.56,
+   "end": 12.9
+  },
+  {
+   "word": "full",
+   "start": 12.9,
+   "end": 13.14
+  },
+  {
+   "word": "of",
+   "start": 13.14,
+   "end": 13.3
+  },
+  {
+   "word": "air,",
+   "start": 13.3,
+   "end": 13.52
+  },
+  {
+   "word": "to",
+   "start": 13.52,
+   "end": 13.72
+  },
+  {
+   "word": "keep",
+   "start": 13.72,
+   "end": 13.88
+  },
+  {
+   "word": "you",
+   "start": 13.88,
+   "end": 14.04
+  },
+  {
+   "word": "comfortable.",
+   "start": 14.04,
+   "end": 14.38
+  },
+  {
+   "word": "That",
+   "start": 14.82,
+   "end": 15.0
+  },
+  {
+   "word": "means",
+   "start": 15.0,
+   "end": 15.18
+  },
+  {
+   "word": "the",
+   "start": 15.18,
+   "end": 15.36
+  },
+  {
+   "word": "air",
+   "start": 15.36,
+   "end": 15.58
+  },
+  {
+   "word": "inside",
+   "start": 15.58,
+   "end": 16.08
+  },
+  {
+   "word": "is",
+   "start": 16.08,
+   "end": 16.42
+  },
+  {
+   "word": "pushing",
+   "start": 16.42,
+   "end": 16.72
+  },
+  {
+   "word": "outward,",
+   "start": 16.72,
+   "end": 17.18
+  },
+  {
+   "word": "on",
+   "start": 17.52,
+   "end": 17.62
+  },
+  {
+   "word": "every",
+   "start": 17.62,
+   "end": 17.96
+  },
+  {
+   "word": "wall,",
+   "start": 17.96,
+   "end": 18.3
+  },
+  {
+   "word": "every",
+   "start": 18.68,
+   "end": 18.86
+  },
+  {
+   "word": "window,",
+   "start": 18.86,
+   "end": 19.2
+  },
+  {
+   "word": "and",
+   "start": 19.46,
+   "end": 19.58
+  },
+  {
+   "word": "every",
+   "start": 19.58,
+   "end": 19.94
+  },
+  {
+   "word": "door.",
+   "start": 19.94,
+   "end": 20.2
+  },
+  {
+   "word": "And",
+   "start": 20.66,
+   "end": 20.8
+  },
+  {
+   "word": "that",
+   "start": 20.8,
+   "end": 21.02
+  },
+  {
+   "word": "adds",
+   "start": 21.02,
+   "end": 21.3
+  },
+  {
+   "word": "up",
+   "start": 21.3,
+   "end": 21.46
+  },
+  {
+   "word": "fast.",
+   "start": 21.46,
+   "end": 21.88
+  },
+  {
+   "word": "On",
+   "start": 22.44,
+   "end": 22.58
+  },
+  {
+   "word": "a",
+   "start": 22.58,
+   "end": 22.74
+  },
+  {
+   "word": "single",
+   "start": 22.74,
+   "end": 22.98
+  },
+  {
+   "word": "passenger",
+   "start": 22.98,
+   "end": 23.36
+  },
+  {
+   "word": "door,",
+   "start": 23.36,
+   "end": 23.76
+  },
+  {
+   "word": "the",
+   "start": 24.02,
+   "end": 24.1
+  },
+  {
+   "word": "cabin",
+   "start": 24.1,
+   "end": 24.38
+  },
+  {
+   "word": "air",
+   "start": 24.38,
+   "end": 24.62
+  },
+  {
+   "word": "can",
+   "start": 24.62,
+   "end": 24.8
+  },
+  {
+   "word": "push",
+   "start": 24.8,
+   "end": 25.02
+  },
+  {
+   "word": "outward",
+   "start": 25.02,
+   "end": 25.44
+  },
+  {
+   "word": "with",
+   "start": 25.44,
+   "end": 25.68
+  },
+  {
+   "word": "a",
+   "start": 25.68,
+   "end": 25.8
+  },
+  {
+   "word": "force",
+   "start": 25.8,
+   "end": 26.04
+  },
+  {
+   "word": "of",
+   "start": 26.04,
+   "end": 26.24
+  },
+  {
+   "word": "several",
+   "start": 26.24,
+   "end": 26.74
+  },
+  {
+   "word": "tons.",
+   "start": 26.74,
+   "end": 27.12
+  },
+  {
+   "word": "That's",
+   "start": 27.68,
+   "end": 27.92
+  },
+  {
+   "word": "like",
+   "start": 27.92,
+   "end": 28.04
+  },
+  {
+   "word": "trying",
+   "start": 28.04,
+   "end": 28.24
+  },
+  {
+   "word": "to",
+   "start": 28.24,
+   "end": 28.4
+  },
+  {
+   "word": "lift",
+   "start": 28.4,
+   "end": 28.54
+  },
+  {
+   "word": "a",
+   "start": 28.54,
+   "end": 28.76
+  },
+  {
+   "word": "few",
+   "start": 28.76,
+   "end": 29.0
+  },
+  {
+   "word": "cars",
+   "start": 29.0,
+   "end": 29.34
+  },
+  {
+   "word": "with",
+   "start": 29.34,
+   "end": 29.6
+  },
+  {
+   "word": "the",
+   "start": 29.6,
+   "end": 29.74
+  },
+  {
+   "word": "handle.",
+   "start": 29.74,
+   "end": 30.1
+  },
+  {
+   "word": "But",
+   "start": 30.66,
+   "end": 30.72
+  },
+  {
+   "word": "here's",
+   "start": 30.72,
+   "end": 30.98
+  },
+  {
+   "word": "the",
+   "start": 30.98,
+   "end": 31.12
+  },
+  {
+   "word": "clever",
+   "start": 31.12,
+   "end": 31.32
+  },
+  {
+   "word": "part.",
+   "start": 31.32,
+   "end": 31.68
+  },
+  {
+   "word": "Most",
+   "start": 32.1,
+   "end": 32.3
+  },
+  {
+   "word": "airliner",
+   "start": 32.3,
+   "end": 32.7
+  },
+  {
+   "word": "doors",
+   "start": 32.7,
+   "end": 33.04
+  },
+  {
+   "word": "are",
+   "start": 33.04,
+   "end": 33.32
+  },
+  {
+   "word": "what",
+   "start": 33.32,
+   "end": 33.46
+  },
+  {
+   "word": "engineers",
+   "start": 33.46,
+   "end": 33.82
+  },
+  {
+   "word": "call",
+   "start": 33.82,
+   "end": 34.28
+  },
+  {
+   "word": "plug",
+   "start": 34.28,
+   "end": 34.7
+  },
+  {
+   "word": "doors.",
+   "start": 34.7,
+   "end": 35.08
+  },
+  {
+   "word": "The",
+   "start": 35.62,
+   "end": 35.7
+  },
+  {
+   "word": "door",
+   "start": 35.7,
+   "end": 35.98
+  },
+  {
+   "word": "is",
+   "start": 35.98,
+   "end": 36.22
+  },
+  {
+   "word": "bigger",
+   "start": 36.22,
+   "end": 36.52
+  },
+  {
+   "word": "than",
+   "start": 36.52,
+   "end": 36.82
+  },
+  {
+   "word": "the",
+   "start": 36.82,
+   "end": 36.94
+  },
+  {
+   "word": "hole",
+   "start": 36.94,
+   "end": 37.1
+  },
+  {
+   "word": "it",
+   "start": 37.1,
+   "end": 37.28
+  },
+  {
+   "word": "sits",
+   "start": 37.28,
+   "end": 37.48
+  },
+  {
+   "word": "in,",
+   "start": 37.48,
+   "end": 37.8
+  },
+  {
+   "word": "like",
+   "start": 37.98,
+   "end": 38.1
+  },
+  {
+   "word": "a",
+   "start": 38.1,
+   "end": 38.28
+  },
+  {
+   "word": "cork",
+   "start": 38.28,
+   "end": 38.4
+  },
+  {
+   "word": "in",
+   "start": 38.4,
+   "end": 38.56
+  },
+  {
+   "word": "a",
+   "start": 38.56,
+   "end": 38.66
+  },
+  {
+   "word": "bottle.",
+   "start": 38.66,
+   "end": 38.88
+  },
+  {
+   "word": "To",
+   "start": 39.38,
+   "end": 39.5
+  },
+  {
+   "word": "open",
+   "start": 39.5,
+   "end": 39.8
+  },
+  {
+   "word": "it,",
+   "start": 39.8,
+   "end": 40.02
+  },
+  {
+   "word": "the",
+   "start": 40.22,
+   "end": 40.26
+  },
+  {
+   "word": "door",
+   "start": 40.26,
+   "end": 40.48
+  },
+  {
+   "word": "first",
+   "start": 40.48,
+   "end": 40.82
+  },
+  {
+   "word": "has",
+   "start": 40.82,
+   "end": 41.06
+  },
+  {
+   "word": "to",
+   "start": 41.06,
+   "end": 41.24
+  },
+  {
+   "word": "move",
+   "start": 41.24,
+   "end": 41.44
+  },
+  {
+   "word": "inward,",
+   "start": 41.44,
+   "end": 41.92
+  },
+  {
+   "word": "into",
+   "start": 42.34,
+   "end": 42.4
+  },
+  {
+   "word": "the",
+   "start": 42.4,
+   "end": 42.62
+  },
+  {
+   "word": "cabin,",
+   "start": 42.62,
+   "end": 42.96
+  },
+  {
+   "word": "before",
+   "start": 43.12,
+   "end": 43.46
+  },
+  {
+   "word": "it",
+   "start": 43.46,
+   "end": 43.62
+  },
+  {
+   "word": "can",
+   "start": 43.62,
+   "end": 43.76
+  },
+  {
+   "word": "swing",
+   "start": 43.76,
+   "end": 44.0
+  },
+  {
+   "word": "out.",
+   "start": 44.0,
+   "end": 44.26
+  },
+  {
+   "word": "But",
+   "start": 44.64,
+   "end": 44.82
+  },
+  {
+   "word": "the",
+   "start": 44.82,
+   "end": 44.94
+  },
+  {
+   "word": "pressure",
+   "start": 44.94,
+   "end": 45.28
+  },
+  {
+   "word": "is",
+   "start": 45.28,
+   "end": 45.56
+  },
+  {
+   "word": "pushing",
+   "start": 45.56,
+   "end": 45.84
+  },
+  {
+   "word": "it",
+   "start": 45.84,
+   "end": 46.06
+  },
+  {
+   "word": "outward,",
+   "start": 46.06,
+   "end": 46.48
+  },
+  {
+   "word": "jamming",
+   "start": 47.04,
+   "end": 47.24
+  },
+  {
+   "word": "it",
+   "start": 47.24,
+   "end": 47.38
+  },
+  {
+   "word": "into",
+   "start": 47.38,
+   "end": 47.6
+  },
+  {
+   "word": "its",
+   "start": 47.6,
+   "end": 47.78
+  },
+  {
+   "word": "frame.",
+   "start": 47.78,
+   "end": 48.1
+  },
+  {
+   "word": "The",
+   "start": 48.56,
+   "end": 48.7
+  },
+  {
+   "word": "harder",
+   "start": 48.7,
+   "end": 48.96
+  },
+  {
+   "word": "the",
+   "start": 48.96,
+   "end": 49.18
+  },
+  {
+   "word": "air",
+   "start": 49.18,
+   "end": 49.36
+  },
+  {
+   "word": "pushes,",
+   "start": 49.36,
+   "end": 49.68
+  },
+  {
+   "word": "the",
+   "start": 50.04,
+   "end": 50.14
+  },
+  {
+   "word": "tighter",
+   "start": 50.14,
+   "end": 50.46
+  },
+  {
+   "word": "it",
+   "start": 50.46,
+   "end": 50.7
+  },
+  {
+   "word": "seals.",
+   "start": 50.7,
+   "end": 50.92
+  },
+  {
+   "word": "So",
+   "start": 51.46,
+   "end": 51.58
+  },
+  {
+   "word": "even",
+   "start": 51.58,
+   "end": 51.82
+  },
+  {
+   "word": "the",
+   "start": 51.82,
+   "end": 51.98
+  },
+  {
+   "word": "strongest",
+   "start": 51.98,
+   "end": 52.44
+  },
+  {
+   "word": "person",
+   "start": 52.44,
+   "end": 52.76
+  },
+  {
+   "word": "on",
+   "start": 52.76,
+   "end": 53.06
+  },
+  {
+   "word": "board",
+   "start": 53.06,
+   "end": 53.32
+  },
+  {
+   "word": "can't",
+   "start": 53.32,
+   "end": 53.82
+  },
+  {
+   "word": "win",
+   "start": 53.82,
+   "end": 53.9
+  },
+  {
+   "word": "that",
+   "start": 53.9,
+   "end": 54.16
+  },
+  {
+   "word": "fight.",
+   "start": 54.16,
+   "end": 54.42
+  },
+  {
+   "word": "On",
+   "start": 54.67,
+   "end": 54.96
+  },
+  {
+   "word": "many",
+   "start": 54.96,
+   "end": 55.24
+  },
+  {
+   "word": "jets,",
+   "start": 55.24,
+   "end": 55.48
+  },
+  {
+   "word": "the",
+   "start": 55.84,
+   "end": 55.88
+  },
+  {
+   "word": "doors",
+   "start": 55.88,
+   "end": 56.06
+  },
+  {
+   "word": "also",
+   "start": 56.06,
+   "end": 56.46
+  },
+  {
+   "word": "lock",
+   "start": 56.46,
+   "end": 56.82
+  },
+  {
+   "word": "automatically",
+   "start": 56.82,
+   "end": 57.42
+  },
+  {
+   "word": "once",
+   "start": 57.42,
+   "end": 57.82
+  },
+  {
+   "word": "the",
+   "start": 57.82,
+   "end": 58.0
+  },
+  {
+   "word": "plane",
+   "start": 58.0,
+   "end": 58.18
+  },
+  {
+   "word": "is",
+   "start": 58.18,
+   "end": 58.34
+  },
+  {
+   "word": "moving",
+   "start": 58.34,
+   "end": 58.6
+  },
+  {
+   "word": "fast",
+   "start": 58.6,
+   "end": 58.9
+  },
+  {
+   "word": "enough.",
+   "start": 58.9,
+   "end": 59.22
+  },
+  {
+   "word": "On",
+   "start": 59.78,
+   "end": 59.86
+  },
+  {
+   "word": "the",
+   "start": 59.86,
+   "end": 59.98
+  },
+  {
+   "word": "ground,",
+   "start": 59.98,
+   "end": 60.28
+  },
+  {
+   "word": "the",
+   "start": 60.6,
+   "end": 60.66
+  },
+  {
+   "word": "pressure",
+   "start": 60.66,
+   "end": 60.9
+  },
+  {
+   "word": "inside",
+   "start": 60.9,
+   "end": 61.46
+  },
+  {
+   "word": "and",
+   "start": 61.46,
+   "end": 61.74
+  },
+  {
+   "word": "outside",
+   "start": 61.74,
+   "end": 62.14
+  },
+  {
+   "word": "is",
+   "start": 62.14,
+   "end": 62.42
+  },
+  {
+   "word": "the",
+   "start": 62.42,
+   "end": 62.6
+  },
+  {
+   "word": "same.",
+   "start": 62.6,
+   "end": 62.92
+  },
+  {
+   "word": "That's",
+   "start": 63.36,
+   "end": 63.56
+  },
+  {
+   "word": "the",
+   "start": 63.56,
+   "end": 63.7
+  },
+  {
+   "word": "only",
+   "start": 63.7,
+   "end": 63.98
+  },
+  {
+   "word": "time",
+   "start": 63.98,
+   "end": 64.36
+  },
+  {
+   "word": "the",
+   "start": 64.36,
+   "end": 64.56
+  },
+  {
+   "word": "door",
+   "start": 64.56,
+   "end": 64.7
+  },
+  {
+   "word": "opens",
+   "start": 64.7,
+   "end": 65.0
+  },
+  {
+   "word": "easily.",
+   "start": 65.0,
+   "end": 65.4
+  },
+  {
+   "word": "So",
+   "start": 65.86,
+   "end": 66.02
+  },
+  {
+   "word": "relax.",
+   "start": 66.02,
+   "end": 66.32
+  },
+  {
+   "word": "That",
+   "start": 66.82,
+   "end": 67.02
+  },
+  {
+   "word": "door",
+   "start": 67.02,
+   "end": 67.3
+  },
+  {
+   "word": "isn't",
+   "start": 67.3,
+   "end": 67.76
+  },
+  {
+   "word": "going",
+   "start": 67.76,
+   "end": 67.94
+  },
+  {
+   "word": "anywhere.",
+   "start": 67.94,
+   "end": 68.42
+  }
+ ]
+}

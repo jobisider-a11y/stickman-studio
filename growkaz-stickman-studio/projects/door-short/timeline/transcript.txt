@@ -1,0 +1,21 @@
+[00:00.00 -> 00:04.12] Every so often, someone on a flight tries to open the door mid-air.
+[00:04.12 -> 00:06.26] And every time, nothing happens.
+[00:06.72 -> 00:08.36] Here's why you physically can't.
+[00:08.84 -> 00:11.42] At cruising altitude, the air outside is thin.
+[00:11.72 -> 00:14.38] So the cabin is pumped full of air, to keep you comfortable.
+[00:14.82 -> 00:20.20] That means the air inside is pushing outward, on every wall, every window, and every door.
+[00:20.66 -> 00:21.88] And that adds up fast.
+[00:22.44 -> 00:27.12] On a single passenger door, the cabin air can push outward with a force of several tons.
+[00:27.68 -> 00:30.10] That's like trying to lift a few cars with the handle.
+[00:30.66 -> 00:31.68] But here's the clever part.
+[00:32.10 -> 00:35.08] Most airliner doors are what engineers call plug doors.
+[00:35.62 -> 00:38.88] The door is bigger than the hole it sits in, like a cork in a bottle.
+[00:39.38 -> 00:44.26] To open it, the door first has to move inward, into the cabin, before it can swing out.
+[00:44.64 -> 00:48.10] But the pressure is pushing it outward, jamming it into its frame.
+[00:48.56 -> 00:50.92] The harder the air pushes, the tighter it seals.
+[00:51.46 -> 00:54.42] So even the strongest person on board can't win that fight.
+[00:54.67 -> 00:59.22] On many jets, the doors also lock automatically once the plane is moving fast enough.
+[00:59.78 -> 01:02.92] On the ground, the pressure inside and outside is the same.
+[01:03.36 -> 01:05.40] That's the only time the door opens easily.
+[01:05.86 -> 01:06.32] So relax.
+[01:06.82 -> 01:08.42] That door isn't going anywhere.

@@ -1,0 +1,1255 @@
+{
+ "title": "Why You Can't Open a Plane Door Mid-Flight",
+ "duration": 70.3,
+ "shots": [
+  {
+   "id": "d01",
+   "start": 0.0,
+   "end": 3.97,
+   "line": "Every so often, someone on a flight tries to open the door mid-air.",
+   "scene": "Someone tries to open the door mid-air",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.4
+   },
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "obj": "door",
+    "bg": "cabin",
+    "pull": "EXTRA",
+    "jiggle": "open",
+    "cam": {
+     "z": [
+      1.0,
+      1.04
+     ]
+    }
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "d02",
+   "start": 3.97,
+   "end": 6.57,
+   "line": "And every time, nothing happens.",
+   "scene": "Nothing happens",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "obj": "door",
+    "bg": "cabin",
+    "pull": "EXTRA",
+    "jiggle": 0.1,
+    "cam": {
+     "z": [
+      1.04,
+      1.1
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "NOTHING HAPPENS",
+      "at": "nothing",
+      "y": 0.12,
+      "size": 70,
+      "color": "cream",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "d03",
+   "start": 6.57,
+   "end": 8.69,
+   "line": "Here's why you physically can't.",
+   "scene": "Here's why you physically can't",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "WHY YOU",
+      "at": 0.05,
+      "y": 0.38,
+      "size": 120,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "PHYSICALLY CAN'T",
+      "at": "physically",
+      "y": 0.48,
+      "size": 90,
+      "color": "accent",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d04",
+   "start": 8.69,
+   "end": 11.57,
+   "line": "At cruising altitude, the air outside is thin.",
+   "scene": "At altitude the air outside is thin",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "wind",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "plane": {
+     "x": 0.2,
+     "x1": 0.6,
+     "y": 0.42,
+     "s": 0.5
+    },
+    "dots": 30,
+    "dotSpeed": 600,
+    "cam": {
+     "z": [
+      1.0,
+      1.04
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "OUTSIDE: THIN AIR",
+      "at": "thin",
+      "y": 0.14,
+      "size": 60,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "d05",
+   "start": 11.57,
+   "end": 14.67,
+   "line": "So the cabin is pumped full of air, to keep you comfortable.",
+   "scene": "The cabin is pumped full of air",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "powerup",
+     "gain": -16
+    }
+   ],
+   "params": {
+    "tpl": "cabin",
+    "outside": "night",
+    "paxExpr": "smile",
+    "cam": {
+     "z": [
+      1.0,
+      1.05
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "CABIN: PUMPED FULL OF AIR",
+      "at": "pumped",
+      "y": 0.14,
+      "size": 48,
+      "color": "gold"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "d06",
+   "start": 14.67,
+   "end": 20.51,
+   "line": "That means the air inside is pushing outward, on every wall, every window, and every door.",
+   "scene": "Air inside pushes outward on every wall, window, door",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 5.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "ring",
+      "x": 0.5,
+      "y": 0.42,
+      "r": 300,
+      "w": 10,
+      "at": 0
+     },
+     {
+      "k": "dots",
+      "x": 0.32,
+      "y": 0.32,
+      "w": 0.36,
+      "h": 0.2,
+      "n": 60,
+      "size": 6,
+      "at": 0
+     },
+     {
+      "k": "arrow",
+      "x1": 0.7,
+      "y1": 0.42,
+      "x2": 0.86,
+      "y2": 0.42,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.3,
+      "y1": 0.42,
+      "x2": 0.14,
+      "y2": 0.42,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.5,
+      "y1": 0.53,
+      "x2": 0.5,
+      "y2": 0.62,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.5,
+      "y1": 0.31,
+      "x2": 0.5,
+      "y2": 0.21999999999999997,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.64,
+      "y1": 0.497,
+      "x2": 0.752,
+      "y2": 0.5599999999999999,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.36,
+      "y1": 0.497,
+      "x2": 0.248,
+      "y2": 0.5599999999999999,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.64,
+      "y1": 0.34299999999999997,
+      "x2": 0.752,
+      "y2": 0.28,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.36,
+      "y1": 0.34299999999999997,
+      "x2": 0.248,
+      "y2": 0.28,
+      "w": 7,
+      "at": "outward",
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "WALLS",
+      "x": 0.2,
+      "y": 0.72,
+      "at": "wall",
+      "size": 40,
+      "color": "cream"
+     },
+     {
+      "k": "text",
+      "s": "WINDOWS",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "window",
+      "size": 40,
+      "color": "cream"
+     },
+     {
+      "k": "text",
+      "s": "DOORS",
+      "x": 0.8,
+      "y": 0.72,
+      "at": "door",
+      "size": 40,
+      "color": "gold"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d07",
+   "start": 20.51,
+   "end": 22.29,
+   "line": "And that adds up fast.",
+   "scene": "It adds up fast",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "box",
+      "x": 0.3,
+      "y": 0.2,
+      "w": 0.4,
+      "h": 0.44,
+      "at": 0,
+      "fill": 0.2,
+      "color": "gold",
+      "label": "ONE DOOR"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.365,
+      "y1": 0.3,
+      "x2": 0.365,
+      "y2": 0.26,
+      "w": 5,
+      "at": 0.15,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.455,
+      "y1": 0.3,
+      "x2": 0.455,
+      "y2": 0.26,
+      "w": 5,
+      "at": 0.22,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.545,
+      "y1": 0.3,
+      "x2": 0.545,
+      "y2": 0.26,
+      "w": 5,
+      "at": 0.29000000000000004,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.635,
+      "y1": 0.3,
+      "x2": 0.635,
+      "y2": 0.26,
+      "w": 5,
+      "at": 0.36,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.365,
+      "y1": 0.38,
+      "x2": 0.365,
+      "y2": 0.34,
+      "w": 5,
+      "at": 0.43000000000000005,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.455,
+      "y1": 0.38,
+      "x2": 0.455,
+      "y2": 0.34,
+      "w": 5,
+      "at": 0.5,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.545,
+      "y1": 0.38,
+      "x2": 0.545,
+      "y2": 0.34,
+      "w": 5,
+      "at": 0.5700000000000001,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.635,
+      "y1": 0.38,
+      "x2": 0.635,
+      "y2": 0.34,
+      "w": 5,
+      "at": 0.64,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.365,
+      "y1": 0.45999999999999996,
+      "x2": 0.365,
+      "y2": 0.42000000000000004,
+      "w": 5,
+      "at": 0.7100000000000001,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.455,
+      "y1": 0.45999999999999996,
+      "x2": 0.455,
+      "y2": 0.42000000000000004,
+      "w": 5,
+      "at": 0.7800000000000001,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.545,
+      "y1": 0.45999999999999996,
+      "x2": 0.545,
+      "y2": 0.42000000000000004,
+      "w": 5,
+      "at": 0.8500000000000001,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.635,
+      "y1": 0.45999999999999996,
+      "x2": 0.635,
+      "y2": 0.42000000000000004,
+      "w": 5,
+      "at": 0.92,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.365,
+      "y1": 0.54,
+      "x2": 0.365,
+      "y2": 0.5,
+      "w": 5,
+      "at": 0.9900000000000001,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.455,
+      "y1": 0.54,
+      "x2": 0.455,
+      "y2": 0.5,
+      "w": 5,
+      "at": 1.06,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.545,
+      "y1": 0.54,
+      "x2": 0.545,
+      "y2": 0.5,
+      "w": 5,
+      "at": 1.1300000000000001,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.635,
+      "y1": 0.54,
+      "x2": 0.635,
+      "y2": 0.5,
+      "w": 5,
+      "at": 1.2,
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "ADDS UP FAST",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "fast",
+      "size": 60,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d08",
+   "start": 22.29,
+   "end": 27.53,
+   "line": "On a single passenger door, the cabin air can push outward with a force of several tons.",
+   "scene": "Several tons of force on a single door",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 4.4,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "box",
+      "x": 0.35,
+      "y": 0.2,
+      "w": 0.3,
+      "h": 0.42,
+      "at": 0,
+      "fill": 0.2,
+      "color": "gold",
+      "label": ""
+     },
+     {
+      "k": "arrow",
+      "x1": 0.15,
+      "y1": 0.41,
+      "x2": 0.32,
+      "y2": 0.41,
+      "w": 16,
+      "at": "push",
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "SEVERAL",
+      "x": 0.5,
+      "y": 0.66,
+      "at": "several",
+      "size": 70,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "TONS",
+      "x": 0.5,
+      "y": 0.74,
+      "at": "tons",
+      "size": 110,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d09",
+   "start": 27.53,
+   "end": 30.51,
+   "line": "That's like trying to lift a few cars with the handle.",
+   "scene": "Like lifting a few cars with the handle",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "icon",
+      "name": "car",
+      "x": 0.5,
+      "y": 0.28,
+      "r": 110,
+      "at": 0.2,
+      "ring": false,
+      "color": "text"
+     },
+     {
+      "k": "icon",
+      "name": "car",
+      "x": 0.5,
+      "y": 0.4,
+      "r": 110,
+      "at": 0.6,
+      "ring": false,
+      "color": "text"
+     },
+     {
+      "k": "icon",
+      "name": "car",
+      "x": 0.5,
+      "y": 0.52,
+      "r": 110,
+      "at": 1.0,
+      "ring": false,
+      "color": "text"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.38,
+        0.64
+       ],
+       [
+        0.62,
+        0.64
+       ]
+      ],
+      "w": 14,
+      "at": 0.2,
+      "color": "gold"
+     },
+     {
+      "k": "text",
+      "s": "WITH THE HANDLE?",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "handle",
+      "size": 56,
+      "color": "gold"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d10",
+   "start": 30.51,
+   "end": 35.47,
+   "line": "But here's the clever part. Most airliner doors are what engineers call plug doors.",
+   "scene": "The clever part: plug doors",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 2.0,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "plugdoor",
+      "x": 0.5,
+      "y": 0.42,
+      "at": 0
+     },
+     {
+      "k": "text",
+      "s": "THE CLEVER PART",
+      "x": 0.5,
+      "y": 0.08,
+      "at": 0.1,
+      "size": 48,
+      "color": "cream"
+     },
+     {
+      "k": "text",
+      "s": "PLUG DOORS",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "plug",
+      "size": 90,
+      "color": "gold",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d11",
+   "start": 35.47,
+   "end": 39.23,
+   "line": "The door is bigger than the hole it sits in, like a cork in a bottle.",
+   "scene": "Bigger than its hole, like a cork in a bottle",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "plugdoor",
+      "x": 0.5,
+      "y": 0.42,
+      "at": 0
+     },
+     {
+      "k": "text",
+      "s": "DOOR > HOLE",
+      "x": 0.5,
+      "y": 0.08,
+      "at": "bigger",
+      "size": 64,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "icon",
+      "name": "bottle",
+      "x": 0.82,
+      "y": 0.68,
+      "r": 70,
+      "at": "cork",
+      "ring": false,
+      "color": "text"
+     },
+     {
+      "k": "text",
+      "s": "LIKE A CORK",
+      "x": 0.4,
+      "y": 0.72,
+      "at": "cork",
+      "size": 50,
+      "color": "cream"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d12",
+   "start": 39.23,
+   "end": 44.49,
+   "line": "To open it, the door first has to move inward, into the cabin, before it can swing out.",
+   "scene": "To open, it must first move inward",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "plugdoor",
+      "x": 0.5,
+      "y": 0.42,
+      "at": 0,
+      "inward": "inward"
+     },
+     {
+      "k": "text",
+      "s": "STEP 1: MOVE INWARD",
+      "x": 0.5,
+      "y": 0.08,
+      "at": "inward",
+      "size": 50,
+      "color": "accent"
+     },
+     {
+      "k": "text",
+      "s": "...THEN SWING OUT",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "swing",
+      "size": 50,
+      "color": "cream"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d13",
+   "start": 44.49,
+   "end": 48.41,
+   "line": "But the pressure is pushing it outward, jamming it into its frame.",
+   "scene": "Pressure pushes it outward, jamming it into the frame",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "plugdoor",
+      "x": 0.5,
+      "y": 0.42,
+      "at": 0,
+      "press": "pushing"
+     },
+     {
+      "k": "text",
+      "s": "JAMMED INTO ITS FRAME",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "jamming",
+      "size": 52,
+      "color": "warn"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d14",
+   "start": 48.41,
+   "end": 51.31,
+   "line": "The harder the air pushes, the tighter it seals.",
+   "scene": "The harder it pushes, the tighter it seals",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "powerup",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "plugdoor",
+      "x": 0.5,
+      "y": 0.42,
+      "at": 0,
+      "press": 0,
+      "harder": "harder"
+     },
+     {
+      "k": "text",
+      "s": "HARDER PUSH",
+      "x": 0.5,
+      "y": 0.08,
+      "at": "harder",
+      "size": 56,
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "= TIGHTER SEAL",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "tighter",
+      "size": 64,
+      "color": "good",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d15",
+   "start": 51.31,
+   "end": 54.52,
+   "line": "So even the strongest person on board can't win that fight.",
+   "scene": "Even the strongest person can't win",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "insert",
+    "obj": "door",
+    "bg": "cabin",
+    "pull": "EXTRA",
+    "jiggle": 0.1,
+    "cam": {
+     "z": [
+      1.1,
+      1.15
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "CAN'T WIN THAT FIGHT",
+      "at": "win",
+      "y": 0.12,
+      "size": 60,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "d16",
+   "start": 54.52,
+   "end": 59.63,
+   "line": "On many jets, the doors also lock automatically once the plane is moving fast enough.",
+   "scene": "Many doors lock automatically at speed",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 3.0,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "gauge",
+      "x": 0.5,
+      "y": 0.36,
+      "r": 200,
+      "v0": 0.1,
+      "v": 0.8,
+      "at": 0.2,
+      "over": 3,
+      "label": "SPEED"
+     },
+     {
+      "k": "icon",
+      "name": "lock",
+      "x": 0.5,
+      "y": 0.6,
+      "r": 60,
+      "at": "lock",
+      "color": "gold",
+      "ring": false
+     },
+     {
+      "k": "text",
+      "s": "AUTO-LOCK",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "automatically",
+      "size": 60,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "ON MANY JETS",
+      "x": 0.5,
+      "y": 0.12,
+      "at": "many",
+      "size": 44,
+      "color": "cream"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d17",
+   "start": 59.63,
+   "end": 65.71,
+   "line": "On the ground, the pressure inside and outside is the same. That's the only time the door opens easily.",
+   "scene": "On the ground: same pressure, the door opens easily",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": 4.0,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "plugdoor",
+      "x": 0.5,
+      "y": 0.42,
+      "at": 0,
+      "equal": "same",
+      "inward": "only",
+      "open": "opens"
+     },
+     {
+      "k": "text",
+      "s": "ON THE GROUND",
+      "x": 0.5,
+      "y": 0.08,
+      "at": "ground",
+      "size": 56,
+      "color": "good"
+     },
+     {
+      "k": "text",
+      "s": "SAME PRESSURE = OPENS EASILY",
+      "x": 0.5,
+      "y": 0.72,
+      "at": "easily",
+      "size": 40,
+      "color": "good"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "d18",
+   "start": 65.71,
+   "end": 70.3,
+   "line": "So relax. That door isn't going anywhere.",
+   "scene": "Relax: that door isn't going anywhere",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "cabin",
+    "outside": "golden",
+    "paxExpr": "smirk",
+    "paxPose": "sitBack",
+    "cam": {
+     "z": [
+      1.3,
+      1.36
+     ],
+     "y": [
+      60,
+      60
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "SO RELAX.",
+      "at": "relax",
+      "y": 0.14,
+      "size": 80,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "IT ISN'T GOING ANYWHERE",
+      "at": "going",
+      "y": 0.22,
+      "size": 46,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

@@ -1,0 +1,26 @@
+{
+ "title": "Why You Can't Open a Plane Door Mid-Flight",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "arctic",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.txt",
+ "duration": 68.833,
+ "captions": true,
+ "bars": null,
+ "fadeIn": 0.5,
+ "fadeOut": 0.8,
+ "music": {
+  "enabled": false
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "hi": "#3de0ff",
+  "size": 82
+ }
+}
