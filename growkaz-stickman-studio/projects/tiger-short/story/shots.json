@@ -42,45 +42,45 @@
     "sr": {
      "model": "tiger",
      "x": 0.4,
-     "y": 0.4,
-     "s": 0.85,
+     "y": 0.42,
+     "s": 1.0,
      "pitch": -0.22,
      "burner": 1
     },
-    "fire": 0.0,
+    "fire": -0.5,
     "fireEnd": 4.3,
     "speed": true,
     "dots": 60,
     "dotSpeed": 1800,
     "cam": {
      "z": [
-      1.0,
-      1.06
+      1.04,
+      1.1
      ]
     },
     "ov": [
      {
       "k": "label",
       "text": "HE SHOT HIMSELF",
-      "at": 0,
-      "y": 0.12,
-      "size": 96,
-      "color": "gold",
+      "at": -1,
+      "y": 0.11,
+      "size": 112,
+      "color": "cream",
       "font": "title"
      },
      {
       "k": "label",
       "text": "DOWN",
-      "at": 0,
+      "at": -1,
       "y": 0.2,
-      "size": 130,
+      "size": 190,
       "color": "warn",
       "font": "title"
      },
      {
       "k": "badge",
       "text": "1956",
-      "at": 0.3,
+      "at": -1,
       "x": 0.84,
       "y": 0.68,
       "size": 64
