@@ -4,6 +4,8 @@
 - Length: 60-65 seconds. Never under 60 s. ~175-185 spoken words + a few 0.5-0.6 s pauses.
 - Format: 9:16, 1080p, word-by-word captions, SFX + ambience, no music.
 - Structure: hook in the first sentence, payoff/twist near the end, end on a strong last line. No "Follow for more" (the user removed it).
+- Frame 1 must grab: motion + stakes + a bold on-screen text hook from the very first frame (no static shots, no fade-in from black). Door Short opened on a still door: 75% swiped away, 20 views. SR-71 opened on a missile chase: 1,300 views.
+- Topics that work: famous aircraft, Cold War / military, records, "wait, what?" twists. Generic explainers (how X works) underperform.
 - The user approves each Short at full resolution (no half-res previews).
 
 ## Long-form
