@@ -1,0 +1,4 @@
+{"title":"test","duration":6,"shots":[
+{"id":"t01","start":0,"end":2,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"sky","mood":"day","deckY":1.1,"sr":{"model":"tiger","x":0.5,"y":0.42,"s":0.95,"pitch":-0.25,"burner":1},"fire":0,"speed":true}},
+{"id":"t02","start":2,"end":4,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"sky","mood":"golden","deckY":1.1,"sr":{"model":"tiger","x":0.5,"y":0.42,"s":0.95,"dmg":1}}},
+{"id":"t03","start":4,"end":6,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"bp","items":[{"k":"sr71","model":"tiger","x":0.5,"y":0.4,"s":0.9,"at":0}]}}]}
