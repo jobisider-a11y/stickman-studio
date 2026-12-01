@@ -10,4 +10,5 @@ export const WARREN = { top: 'labcoat', face: 'glasses', head: 'none' };        
 export const WARREN_KID = { top: 'tshirt', color: '#3a6ea5', face: 'glasses', head: 'none', kid: true };
 export const OFFICIAL = { top: 'suit', color: '#3a3430', head: 'fedora', headColor: '#2a2018' };
 export const SRPILOT = { top: 'tracksuit', color: '#ff8a1f', head: 'hood', headColor: '#e8e2d0' };  // SR-71 pilot in a pressure suit
-export const WHO = { SRPILOT, WARREN, WARREN_KID, OFFICIAL, PAX, PILOT, PILOT2, MECH, CREW, EXTRA, EXTRA2 };
+export const TPILOT = { top: 'tracksuit', color: '#d8642a', head: 'hood', headColor: '#e8eef0' };  // 1950s test pilot: orange flight suit, white helmet
+export const WHO = { TPILOT, SRPILOT, WARREN, WARREN_KID, OFFICIAL, PAX, PILOT, PILOT2, MECH, CREW, EXTRA, EXTRA2 };

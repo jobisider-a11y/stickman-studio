@@ -1,0 +1,960 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "In",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "nineteen",
+   "start": 0.2,
+   "end": 0.9
+  },
+  {
+   "word": "fifty-six,",
+   "start": 0.9,
+   "end": 1.6
+  },
+  {
+   "word": "a",
+   "start": 1.6,
+   "end": 1.68
+  },
+  {
+   "word": "test",
+   "start": 1.68,
+   "end": 1.88
+  },
+  {
+   "word": "pilot",
+   "start": 1.88,
+   "end": 2.18
+  },
+  {
+   "word": "fired",
+   "start": 2.18,
+   "end": 2.64
+  },
+  {
+   "word": "his",
+   "start": 2.64,
+   "end": 2.86
+  },
+  {
+   "word": "cannons",
+   "start": 2.86,
+   "end": 3.2
+  },
+  {
+   "word": "during",
+   "start": 3.2,
+   "end": 3.54
+  },
+  {
+   "word": "a",
+   "start": 3.54,
+   "end": 3.76
+  },
+  {
+   "word": "supersonic",
+   "start": 3.76,
+   "end": 4.36
+  },
+  {
+   "word": "dive.",
+   "start": 4.36,
+   "end": 4.68
+  },
+  {
+   "word": "Eleven",
+   "start": 5.36,
+   "end": 5.46
+  },
+  {
+   "word": "seconds",
+   "start": 5.46,
+   "end": 5.8
+  },
+  {
+   "word": "later,",
+   "start": 5.8,
+   "end": 6.16
+  },
+  {
+   "word": "he",
+   "start": 6.46,
+   "end": 6.58
+  },
+  {
+   "word": "flew",
+   "start": 6.58,
+   "end": 6.74
+  },
+  {
+   "word": "straight",
+   "start": 6.74,
+   "end": 7.26
+  },
+  {
+   "word": "into",
+   "start": 7.26,
+   "end": 7.56
+  },
+  {
+   "word": "his",
+   "start": 7.56,
+   "end": 7.74
+  },
+  {
+   "word": "own",
+   "start": 7.74,
+   "end": 8.04
+  },
+  {
+   "word": "bullets.",
+   "start": 8.04,
+   "end": 8.46
+  },
+  {
+   "word": "His",
+   "start": 9.16,
+   "end": 9.3
+  },
+  {
+   "word": "name",
+   "start": 9.3,
+   "end": 9.52
+  },
+  {
+   "word": "was",
+   "start": 9.52,
+   "end": 9.76
+  },
+  {
+   "word": "Tom",
+   "start": 9.76,
+   "end": 10.12
+  },
+  {
+   "word": "Attridge,",
+   "start": 10.12,
+   "end": 10.56
+  },
+  {
+   "word": "and",
+   "start": 10.94,
+   "end": 10.96
+  },
+  {
+   "word": "he",
+   "start": 10.96,
+   "end": 11.04
+  },
+  {
+   "word": "was",
+   "start": 11.04,
+   "end": 11.16
+  },
+  {
+   "word": "testing",
+   "start": 11.16,
+   "end": 11.46
+  },
+  {
+   "word": "the",
+   "start": 11.46,
+   "end": 11.64
+  },
+  {
+   "word": "cannons",
+   "start": 11.64,
+   "end": 11.94
+  },
+  {
+   "word": "on",
+   "start": 11.94,
+   "end": 12.16
+  },
+  {
+   "word": "a",
+   "start": 12.16,
+   "end": 12.32
+  },
+  {
+   "word": "brand-new",
+   "start": 12.32,
+   "end": 12.86
+  },
+  {
+   "word": "Grumman",
+   "start": 12.86,
+   "end": 13.26
+  },
+  {
+   "word": "F",
+   "start": 13.26,
+   "end": 13.427
+  },
+  {
+   "word": "eleven",
+   "start": 13.427,
+   "end": 13.593
+  },
+  {
+   "word": "F",
+   "start": 13.593,
+   "end": 13.76
+  },
+  {
+   "word": "Tiger,",
+   "start": 13.76,
+   "end": 14.22
+  },
+  {
+   "word": "off",
+   "start": 14.22,
+   "end": 14.58
+  },
+  {
+   "word": "the",
+   "start": 14.58,
+   "end": 14.7
+  },
+  {
+   "word": "coast",
+   "start": 14.7,
+   "end": 14.88
+  },
+  {
+   "word": "of",
+   "start": 14.88,
+   "end": 15.04
+  },
+  {
+   "word": "New",
+   "start": 15.04,
+   "end": 15.18
+  },
+  {
+   "word": "York.",
+   "start": 15.18,
+   "end": 15.46
+  },
+  {
+   "word": "At",
+   "start": 15.98,
+   "end": 16.08
+  },
+  {
+   "word": "around",
+   "start": 16.08,
+   "end": 16.32
+  },
+  {
+   "word": "twenty",
+   "start": 16.32,
+   "end": 16.67
+  },
+  {
+   "word": "thousand",
+   "start": 16.67,
+   "end": 17.02
+  },
+  {
+   "word": "feet,",
+   "start": 17.02,
+   "end": 17.3
+  },
+  {
+   "word": "he",
+   "start": 17.54,
+   "end": 17.62
+  },
+  {
+   "word": "tipped",
+   "start": 17.62,
+   "end": 17.86
+  },
+  {
+   "word": "into",
+   "start": 17.86,
+   "end": 18.08
+  },
+  {
+   "word": "a",
+   "start": 18.08,
+   "end": 18.3
+  },
+  {
+   "word": "shallow",
+   "start": 18.3,
+   "end": 18.54
+  },
+  {
+   "word": "dive,",
+   "start": 18.54,
+   "end": 18.96
+  },
+  {
+   "word": "lit",
+   "start": 19.2,
+   "end": 19.38
+  },
+  {
+   "word": "the",
+   "start": 19.38,
+   "end": 19.58
+  },
+  {
+   "word": "afterburner,",
+   "start": 19.58,
+   "end": 20.22
+  },
+  {
+   "word": "and",
+   "start": 20.34,
+   "end": 20.52
+  },
+  {
+   "word": "fired",
+   "start": 20.52,
+   "end": 20.78
+  },
+  {
+   "word": "two",
+   "start": 20.78,
+   "end": 21.14
+  },
+  {
+   "word": "long",
+   "start": 21.14,
+   "end": 21.56
+  },
+  {
+   "word": "bursts",
+   "start": 21.56,
+   "end": 21.92
+  },
+  {
+   "word": "at",
+   "start": 21.92,
+   "end": 22.14
+  },
+  {
+   "word": "the",
+   "start": 22.14,
+   "end": 22.28
+  },
+  {
+   "word": "empty",
+   "start": 22.28,
+   "end": 22.5
+  },
+  {
+   "word": "ocean",
+   "start": 22.5,
+   "end": 22.78
+  },
+  {
+   "word": "below.",
+   "start": 22.78,
+   "end": 23.14
+  },
+  {
+   "word": "Then",
+   "start": 23.72,
+   "end": 23.94
+  },
+  {
+   "word": "he",
+   "start": 24.14,
+   "end": 24.36
+  },
+  {
+   "word": "kept",
+   "start": 24.36,
+   "end": 24.54
+  },
+  {
+   "word": "diving,",
+   "start": 24.54,
+   "end": 24.92
+  },
+  {
+   "word": "faster",
+   "start": 25.72,
+   "end": 25.72
+  },
+  {
+   "word": "and",
+   "start": 25.72,
+   "end": 26.26
+  },
+  {
+   "word": "faster.",
+   "start": 26.26,
+   "end": 26.6
+  },
+  {
+   "word": "Here's",
+   "start": 27.16,
+   "end": 27.54
+  },
+  {
+   "word": "what",
+   "start": 27.54,
+   "end": 27.68
+  },
+  {
+   "word": "nobody",
+   "start": 27.68,
+   "end": 28.1
+  },
+  {
+   "word": "thought",
+   "start": 28.1,
+   "end": 28.44
+  },
+  {
+   "word": "about.",
+   "start": 28.44,
+   "end": 28.72
+  },
+  {
+   "word": "Once",
+   "start": 29.22,
+   "end": 29.38
+  },
+  {
+   "word": "those",
+   "start": 29.38,
+   "end": 29.6
+  },
+  {
+   "word": "shells",
+   "start": 29.6,
+   "end": 29.8
+  },
+  {
+   "word": "leave",
+   "start": 29.8,
+   "end": 30.06
+  },
+  {
+   "word": "the",
+   "start": 30.06,
+   "end": 30.24
+  },
+  {
+   "word": "gun,",
+   "start": 30.24,
+   "end": 30.52
+  },
+  {
+   "word": "air",
+   "start": 30.96,
+   "end": 31.0
+  },
+  {
+   "word": "resistance",
+   "start": 31.0,
+   "end": 31.36
+  },
+  {
+   "word": "slows",
+   "start": 31.36,
+   "end": 31.7
+  },
+  {
+   "word": "them",
+   "start": 31.7,
+   "end": 31.94
+  },
+  {
+   "word": "down,",
+   "start": 31.94,
+   "end": 32.26
+  },
+  {
+   "word": "and",
+   "start": 32.52,
+   "end": 32.64
+  },
+  {
+   "word": "gravity",
+   "start": 32.64,
+   "end": 33.0
+  },
+  {
+   "word": "curves",
+   "start": 33.0,
+   "end": 33.36
+  },
+  {
+   "word": "them",
+   "start": 33.36,
+   "end": 33.6
+  },
+  {
+   "word": "toward",
+   "start": 33.6,
+   "end": 33.8
+  },
+  {
+   "word": "the",
+   "start": 33.8,
+   "end": 34.02
+  },
+  {
+   "word": "sea.",
+   "start": 34.02,
+   "end": 34.26
+  },
+  {
+   "word": "His",
+   "start": 34.86,
+   "end": 35.0
+  },
+  {
+   "word": "jet",
+   "start": 35.0,
+   "end": 35.26
+  },
+  {
+   "word": "was",
+   "start": 35.26,
+   "end": 35.48
+  },
+  {
+   "word": "still",
+   "start": 35.48,
+   "end": 35.84
+  },
+  {
+   "word": "speeding",
+   "start": 35.84,
+   "end": 36.2
+  },
+  {
+   "word": "up,",
+   "start": 36.2,
+   "end": 36.52
+  },
+  {
+   "word": "on",
+   "start": 36.78,
+   "end": 36.9
+  },
+  {
+   "word": "a",
+   "start": 36.9,
+   "end": 37.0
+  },
+  {
+   "word": "path",
+   "start": 37.0,
+   "end": 37.26
+  },
+  {
+   "word": "that",
+   "start": 37.26,
+   "end": 37.5
+  },
+  {
+   "word": "crossed",
+   "start": 37.5,
+   "end": 37.78
+  },
+  {
+   "word": "right",
+   "start": 37.78,
+   "end": 38.16
+  },
+  {
+   "word": "through",
+   "start": 38.16,
+   "end": 38.44
+  },
+  {
+   "word": "theirs.",
+   "start": 38.44,
+   "end": 38.74
+  },
+  {
+   "word": "Eleven",
+   "start": 39.42,
+   "end": 39.62
+  },
+  {
+   "word": "seconds",
+   "start": 39.62,
+   "end": 39.96
+  },
+  {
+   "word": "later,",
+   "start": 39.96,
+   "end": 40.32
+  },
+  {
+   "word": "something",
+   "start": 40.64,
+   "end": 40.9
+  },
+  {
+   "word": "smashed",
+   "start": 40.9,
+   "end": 41.4
+  },
+  {
+   "word": "into",
+   "start": 41.4,
+   "end": 41.72
+  },
+  {
+   "word": "his",
+   "start": 41.72,
+   "end": 41.86
+  },
+  {
+   "word": "windshield.",
+   "start": 41.86,
+   "end": 42.28
+  },
+  {
+   "word": "Another",
+   "start": 42.82,
+   "end": 43.12
+  },
+  {
+   "word": "round",
+   "start": 43.12,
+   "end": 43.38
+  },
+  {
+   "word": "hit",
+   "start": 43.38,
+   "end": 43.54
+  },
+  {
+   "word": "the",
+   "start": 43.54,
+   "end": 43.7
+  },
+  {
+   "word": "nose.",
+   "start": 43.7,
+   "end": 44.0
+  },
+  {
+   "word": "Another",
+   "start": 44.48,
+   "end": 44.8
+  },
+  {
+   "word": "went",
+   "start": 44.8,
+   "end": 45.2
+  },
+  {
+   "word": "into",
+   "start": 45.2,
+   "end": 45.4
+  },
+  {
+   "word": "the",
+   "start": 45.4,
+   "end": 45.54
+  },
+  {
+   "word": "engine.",
+   "start": 45.54,
+   "end": 45.92
+  },
+  {
+   "word": "He",
+   "start": 46.42,
+   "end": 46.66
+  },
+  {
+   "word": "hadn't",
+   "start": 46.66,
+   "end": 46.9
+  },
+  {
+   "word": "hit",
+   "start": 46.9,
+   "end": 47.02
+  },
+  {
+   "word": "a",
+   "start": 47.02,
+   "end": 47.18
+  },
+  {
+   "word": "bird.",
+   "start": 47.18,
+   "end": 47.4
+  },
+  {
+   "word": "He",
+   "start": 47.88,
+   "end": 48.04
+  },
+  {
+   "word": "had",
+   "start": 48.04,
+   "end": 48.12
+  },
+  {
+   "word": "caught",
+   "start": 48.12,
+   "end": 48.4
+  },
+  {
+   "word": "up",
+   "start": 48.4,
+   "end": 48.58
+  },
+  {
+   "word": "to",
+   "start": 48.58,
+   "end": 48.78
+  },
+  {
+   "word": "his",
+   "start": 48.78,
+   "end": 48.94
+  },
+  {
+   "word": "own",
+   "start": 48.94,
+   "end": 49.2
+  },
+  {
+   "word": "shells.",
+   "start": 49.2,
+   "end": 49.62
+  },
+  {
+   "word": "With",
+   "start": 50.32,
+   "end": 50.48
+  },
+  {
+   "word": "his",
+   "start": 50.48,
+   "end": 50.62
+  },
+  {
+   "word": "engine",
+   "start": 50.62,
+   "end": 50.9
+  },
+  {
+   "word": "losing",
+   "start": 50.9,
+   "end": 51.08
+  },
+  {
+   "word": "power,",
+   "start": 51.08,
+   "end": 51.58
+  },
+  {
+   "word": "Attridge",
+   "start": 51.96,
+   "end": 52.16
+  },
+  {
+   "word": "limped",
+   "start": 52.16,
+   "end": 52.6
+  },
+  {
+   "word": "toward",
+   "start": 52.6,
+   "end": 52.84
+  },
+  {
+   "word": "the",
+   "start": 52.84,
+   "end": 53.04
+  },
+  {
+   "word": "airfield",
+   "start": 53.04,
+   "end": 53.42
+  },
+  {
+   "word": "and",
+   "start": 53.42,
+   "end": 53.7
+  },
+  {
+   "word": "crash-landed",
+   "start": 53.7,
+   "end": 54.4
+  },
+  {
+   "word": "in",
+   "start": 54.4,
+   "end": 54.52
+  },
+  {
+   "word": "the",
+   "start": 54.52,
+   "end": 54.64
+  },
+  {
+   "word": "trees,",
+   "start": 54.64,
+   "end": 54.92
+  },
+  {
+   "word": "just",
+   "start": 54.92,
+   "end": 55.38
+  },
+  {
+   "word": "short",
+   "start": 55.38,
+   "end": 55.66
+  },
+  {
+   "word": "of",
+   "start": 55.66,
+   "end": 55.8
+  },
+  {
+   "word": "the",
+   "start": 55.8,
+   "end": 55.88
+  },
+  {
+   "word": "runway.",
+   "start": 55.88,
+   "end": 56.14
+  },
+  {
+   "word": "The",
+   "start": 56.74,
+   "end": 56.92
+  },
+  {
+   "word": "jet",
+   "start": 56.92,
+   "end": 57.14
+  },
+  {
+   "word": "was",
+   "start": 57.14,
+   "end": 57.44
+  },
+  {
+   "word": "wrecked.",
+   "start": 57.44,
+   "end": 57.88
+  },
+  {
+   "word": "But",
+   "start": 58.42,
+   "end": 58.5
+  },
+  {
+   "word": "Attridge",
+   "start": 58.5,
+   "end": 58.9
+  },
+  {
+   "word": "survived.",
+   "start": 58.9,
+   "end": 59.34
+  },
+  {
+   "word": "And",
+   "start": 59.9,
+   "end": 60.02
+  },
+  {
+   "word": "he",
+   "start": 60.02,
+   "end": 60.16
+  },
+  {
+   "word": "earned",
+   "start": 60.16,
+   "end": 60.3
+  },
+  {
+   "word": "a",
+   "start": 60.3,
+   "end": 60.48
+  },
+  {
+   "word": "title",
+   "start": 60.48,
+   "end": 60.76
+  },
+  {
+   "word": "no",
+   "start": 60.76,
+   "end": 61.14
+  },
+  {
+   "word": "pilot",
+   "start": 61.14,
+   "end": 61.52
+  },
+  {
+   "word": "ever",
+   "start": 61.52,
+   "end": 61.9
+  },
+  {
+   "word": "wants:",
+   "start": 61.9,
+   "end": 62.36
+  },
+  {
+   "word": "the",
+   "start": 62.82,
+   "end": 62.98
+  },
+  {
+   "word": "first",
+   "start": 62.98,
+   "end": 63.28
+  },
+  {
+   "word": "jet",
+   "start": 63.28,
+   "end": 63.54
+  },
+  {
+   "word": "pilot",
+   "start": 63.54,
+   "end": 63.88
+  },
+  {
+   "word": "to",
+   "start": 63.88,
+   "end": 64.22
+  },
+  {
+   "word": "shoot",
+   "start": 64.22,
+   "end": 64.48
+  },
+  {
+   "word": "himself",
+   "start": 64.48,
+   "end": 64.8
+  },
+  {
+   "word": "down.",
+   "start": 64.8,
+   "end": 65.16
+  }
+ ]
+}

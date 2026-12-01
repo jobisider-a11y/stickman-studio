@@ -3,7 +3,7 @@ import { seg, circle, poly, glow, alpha } from '/engine/core.js';
 export function tiger(g, x, y, s = 1, o = {}) {
   const { t = 0, rim = '#7ff0ff', burner = 0, fire = 0, pitch = 0, facing = 1, dmg = 0 } = o, blue = '#1f3f78', dark = '#142a52', lite = '#3a64a8';
   g.save(); g.translate(x, y); g.rotate(-pitch * facing); g.scale(facing * s, s);
-  if (dmg > 0) for (let i = 0; i < 16; i++) { const u = ((t * 1.4 + i / 16) % 1); circle(g, 60 - u * 700, -10 - u * 60 + Math.sin(i * 3.1) * 20 * u, 18 + u * 70, alpha('#2a2e34', 0.5 * dmg * (1 - u))); }
+  if (dmg > 0) for (let i = 0; i < 16; i++) { const u = ((t * 1.4 + i / 16) % 1); circle(g, 60 - u * 700, -10 - u * 60 + Math.sin(i * 3.1) * 20 * u, 18 + u * 70, alpha('#9aa4b0', 0.45 * dmg * (1 - u))); }
   if (burner > 0) { for (let i = 0; i < 5; i++) { g.globalAlpha = 0.22 * burner; circle(g, -400 - i * 30, 4, 26 + i * 6, i % 2 ? '#ffb040' : '#ff6a20'); } g.globalAlpha = 1; glow(g, -410, 4, 150, '#ff8a30', 0.6 * burner); }
   poly(g, [[-60, 10], [-250, 70], [-300, 66], [-170, 10]], dark);                                                           // far wing
   poly(g, [[-380, -18], [-120, -30], [150, -30], [300, -20], [420, 0], [300, 18], [100, 26], [-200, 24], [-380, 16]], blue); // fuselage

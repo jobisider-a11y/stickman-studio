@@ -3,7 +3,7 @@ import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shotlib import S, W, HERE
 import shots_tiger  # noqa: F401  (registers the shots)
-TOTAL = 70.6
+TOTAL = 67.0
 d = {"title": "The Jet That Shot Itself Down", "duration": TOTAL, "shots": [], "music": [], "sfx": []}
 for i, s in enumerate(S):
     end = S[i + 1]['start'] if i + 1 < len(S) else TOTAL

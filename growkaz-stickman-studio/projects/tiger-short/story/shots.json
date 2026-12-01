@@ -1,4 +1,1513 @@
-{"title":"test","duration":6,"shots":[
-{"id":"t01","start":0,"end":2,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"sky","mood":"day","deckY":1.1,"sr":{"model":"tiger","x":0.5,"y":0.42,"s":0.95,"pitch":-0.25,"burner":1},"fire":0,"speed":true}},
-{"id":"t02","start":2,"end":4,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"sky","mood":"golden","deckY":1.1,"sr":{"model":"tiger","x":0.5,"y":0.42,"s":0.95,"dmg":1}}},
-{"id":"t03","start":4,"end":6,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"bp","items":[{"k":"sr71","model":"tiger","x":0.5,"y":0.4,"s":0.9,"at":0}]}}]}
+{
+ "title": "The Jet That Shot Itself Down",
+ "duration": 67.0,
+ "shots": [
+  {
+   "id": "t01",
+   "start": 0.0,
+   "end": 5.21,
+   "line": "In nineteen fifty-six, a test pilot fired his cannons during a supersonic dive.",
+   "scene": "HOOK: Tiger in a supersonic dive, cannons blazing",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "gunfire",
+     "gain": -8
+    },
+    {
+     "at": 1.2,
+     "name": "gunfire",
+     "gain": -9
+    },
+    {
+     "at": 2.4,
+     "name": "gunfire",
+     "gain": -9
+    },
+    {
+     "at": 3.6,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.4,
+     "y": 0.4,
+     "s": 0.85,
+     "pitch": -0.22,
+     "burner": 1
+    },
+    "fire": 0.0,
+    "fireEnd": 4.3,
+    "speed": true,
+    "dots": 60,
+    "dotSpeed": 1800,
+    "cam": {
+     "z": [
+      1.0,
+      1.06
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "HE SHOT HIMSELF",
+      "at": 0,
+      "y": 0.12,
+      "size": 96,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "DOWN",
+      "at": 0,
+      "y": 0.2,
+      "size": 130,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "badge",
+      "text": "1956",
+      "at": 0.3,
+      "x": 0.84,
+      "y": 0.68,
+      "size": 64
+     },
+     {
+      "k": "label",
+      "text": "SUPERSONIC DIVE",
+      "at": "supersonic",
+      "y": 0.62,
+      "size": 56,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "t02",
+   "start": 5.21,
+   "end": 9.01,
+   "line": "Eleven seconds later, he flew straight into his own bullets.",
+   "scene": "Eleven seconds later he flies into his own bullets",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.5,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 2.8,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 3.0,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.4,
+     "y": 0.42,
+     "s": 0.9,
+     "pitch": -0.15,
+     "burner": 1
+    },
+    "hit": "bullets",
+    "speed": true,
+    "cam": {
+     "z": [
+      1.0,
+      1.08
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "11 SECONDS LATER...",
+      "at": 0,
+      "y": 0.13,
+      "size": 60,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "INTO HIS OWN BULLETS",
+      "at": "bullets",
+      "y": 0.62,
+      "size": 66,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "flash",
+      "at": "bullets",
+      "color": "#ffe0a0",
+      "over": 0.35
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "t03",
+   "start": 9.01,
+   "end": 12.17,
+   "line": "His name was Tom Attridge, and he was testing the cannons on",
+   "scene": "Test pilot Tom Attridge",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "ding",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "TPILOT",
+    "bg": "dark",
+    "expr": "smile",
+    "dx": 0,
+    "ov": [
+     {
+      "k": "label",
+      "text": "TOM ATTRIDGE",
+      "at": "tom",
+      "y": 0.14,
+      "size": 80,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "GRUMMAN TEST PILOT",
+      "at": "testing",
+      "y": 0.71,
+      "size": 52,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "t04",
+   "start": 12.17,
+   "end": 15.83,
+   "line": "a brand-new Grumman F eleven F Tiger, off the coast of New York.",
+   "scene": "Brand-new Grumman F11F Tiger, cannons in the nose",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "sr71",
+      "model": "tiger",
+      "x": 0.5,
+      "y": 0.4,
+      "s": 0.9,
+      "at": 0
+     },
+     {
+      "k": "text",
+      "s": "GRUMMAN F11F TIGER",
+      "x": 0.5,
+      "y": 0.14,
+      "at": "grumman",
+      "size": 64,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "20MM CANNONS",
+      "x": 0.55,
+      "y": 0.56,
+      "at": 0.3,
+      "size": 48,
+      "color": "warn"
+     },
+     {
+      "k": "arrow",
+      "x1": 0.56,
+      "y1": 0.53,
+      "x2": 0.6,
+      "y2": 0.43,
+      "at": 0.3,
+      "w": 6,
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "OFF THE COAST OF NEW YORK",
+      "x": 0.5,
+      "y": 0.66,
+      "at": "coast",
+      "size": 40,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "t05",
+   "start": 15.83,
+   "end": 20.19,
+   "line": "At around twenty thousand feet, he tipped into a shallow dive, lit the afterburner,",
+   "scene": "At 20,000 ft he tips into a dive and lights the afterburner",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": 3.7,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.45,
+     "x1": 0.55,
+     "y": 0.36,
+     "y1": 0.44,
+     "s": 0.85,
+     "pitch": -0.2
+    },
+    "burner": "afterburner",
+    "cam": {
+     "z": [
+      1.0,
+      1.05
+     ]
+    },
+    "ov": [
+     {
+      "k": "readout",
+      "label": "ALTITUDE",
+      "value": "20,000 FT",
+      "at": "twenty",
+      "x": 0.5,
+      "y": 0.14,
+      "size": 70,
+      "color": "gold"
+     },
+     {
+      "k": "label",
+      "text": "SHALLOW DIVE",
+      "at": "shallow",
+      "y": 0.6,
+      "size": 56,
+      "color": "accent"
+     },
+     {
+      "k": "label",
+      "text": "AFTERBURNER ON",
+      "at": "afterburner",
+      "y": 0.67,
+      "size": 56,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "t06",
+   "start": 20.19,
+   "end": 23.57,
+   "line": "and fired two long bursts at the empty ocean below.",
+   "scene": "Two long bursts at the empty ocean",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "gunfire",
+     "gain": -7
+    },
+    {
+     "at": 1.4,
+     "name": "gunfire",
+     "gain": -7
+    },
+    {
+     "at": 2.5,
+     "name": "gunfire",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.32,
+     "y": 0.36,
+     "s": 0.8,
+     "pitch": -0.25,
+     "burner": 1
+    },
+    "fire": "fired",
+    "fireEnd": "below",
+    "speed": true,
+    "cam": {
+     "z": [
+      1.05,
+      1.0
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "TWO LONG BURSTS",
+      "at": "two",
+      "y": 0.12,
+      "size": 80,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "AT THE EMPTY OCEAN",
+      "at": "ocean",
+      "y": 0.2,
+      "size": 48,
+      "color": "cream"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "t07",
+   "start": 23.57,
+   "end": 27.01,
+   "line": "Then he kept diving, faster and faster.",
+   "scene": "He keeps diving, faster and faster",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.45,
+     "x1": 0.56,
+     "y": 0.38,
+     "y1": 0.46,
+     "s": 0.85,
+     "pitch": -0.3,
+     "burner": 1
+    },
+    "speed": true,
+    "dots": 90,
+    "dotSpeed": 2800,
+    "cam": {
+     "z": [
+      1.0,
+      1.1
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "FASTER",
+      "at": "faster",
+      "y": 0.12,
+      "size": 100,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "AND FASTER",
+      "at": 2.6,
+      "y": 0.2,
+      "size": 100,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "t08",
+   "start": 27.01,
+   "end": 29.07,
+   "line": "Here's what nobody thought about.",
+   "scene": "What nobody thought about",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "WHAT NOBODY",
+      "at": 0.1,
+      "y": 0.34,
+      "size": 110,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "THOUGHT ABOUT",
+      "at": "thought",
+      "y": 0.43,
+      "size": 110,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "qmark",
+      "at": "about",
+      "x": 0.5,
+      "y": 0.58,
+      "size": 200,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "t09",
+   "start": 29.07,
+   "end": 34.71,
+   "line": "Once those shells leave the gun, air resistance slows them down, and gravity curves them toward the sea.",
+   "scene": "Shells slow down (air resistance) and curve down (gravity)",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "sr71",
+      "model": "tiger",
+      "x": 0.1,
+      "y": 0.2,
+      "s": 0.22,
+      "at": 0
+     },
+     {
+      "k": "path",
+      "pts": [
+       [
+        0.2,
+        0.2
+       ],
+       [
+        0.36,
+        0.225
+       ],
+       [
+        0.5,
+        0.265
+       ],
+       [
+        0.62,
+        0.325
+       ],
+       [
+        0.71,
+        0.4
+       ],
+       [
+        0.78,
+        0.48
+       ],
+       [
+        0.83,
+        0.57
+       ],
+       [
+        0.86,
+        0.66
+       ]
+      ],
+      "at": "leave",
+      "over": 4.0,
+      "color": "gold",
+      "w": 6,
+      "dashed": true
+     },
+     {
+      "k": "text",
+      "s": "THE SHELLS",
+      "x": 0.42,
+      "y": 0.17,
+      "at": "shells",
+      "size": 40,
+      "color": "gold"
+     },
+     {
+      "k": "text",
+      "s": "AIR RESISTANCE = SLOWER",
+      "x": 0.5,
+      "y": 0.6,
+      "at": "resistance",
+      "size": 44,
+      "color": "accent"
+     },
+     {
+      "k": "text",
+      "s": "GRAVITY = CURVE DOWN",
+      "x": 0.5,
+      "y": 0.67,
+      "at": "gravity",
+      "size": 44,
+      "color": "warn"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "t10",
+   "start": 34.71,
+   "end": 39.27,
+   "line": "His jet was still speeding up, on a path that crossed right through theirs.",
+   "scene": "His jet keeps speeding up on a path that crosses theirs",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": 2.8,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "path",
+      "pts": [
+       [
+        0.2,
+        0.2
+       ],
+       [
+        0.36,
+        0.225
+       ],
+       [
+        0.5,
+        0.265
+       ],
+       [
+        0.62,
+        0.325
+       ],
+       [
+        0.71,
+        0.4
+       ],
+       [
+        0.78,
+        0.48
+       ],
+       [
+        0.83,
+        0.57
+       ],
+       [
+        0.86,
+        0.66
+       ]
+      ],
+      "at": 0,
+      "over": 0.01,
+      "color": "gold",
+      "w": 6,
+      "dashed": true
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.15,
+        0.22
+       ],
+       [
+        0.9,
+        0.555
+       ]
+      ],
+      "at": "speeding",
+      "w": 4,
+      "color": "accent",
+      "dashed": true
+     },
+     {
+      "k": "sr71",
+      "model": "tiger",
+      "x": 0.12,
+      "x1": 0.73,
+      "y": 0.21,
+      "y1": 0.475,
+      "s": 0.22,
+      "pitch": -0.66,
+      "burner": 1,
+      "at": "speeding",
+      "over": 3.0
+     },
+     {
+      "k": "text",
+      "s": "HIS JET: STILL SPEEDING UP",
+      "x": 0.5,
+      "y": 0.1,
+      "at": "speeding",
+      "size": 44,
+      "color": "accent"
+     },
+     {
+      "k": "text",
+      "s": "COLLISION COURSE",
+      "x": 0.5,
+      "y": 0.66,
+      "at": "crossed",
+      "size": 70,
+      "color": "warn",
+      "font": "title"
+     }
+    ],
+    "ov": [
+     {
+      "k": "mark",
+      "x": 0.755,
+      "y": 0.483,
+      "at": "crossed",
+      "color": "warn"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "t11",
+   "start": 39.27,
+   "end": 42.67,
+   "line": "Eleven seconds later, something smashed into his windshield.",
+   "scene": "Eleven seconds later: rounds smash into the jet",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.5,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 1.55,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 2.1,
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.4,
+     "y": 0.42,
+     "s": 1.05,
+     "pitch": -0.15,
+     "burner": 1
+    },
+    "hit": "smashed",
+    "speed": true,
+    "cam": {
+     "z": [
+      1.05,
+      1.12
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "11 SECONDS LATER",
+      "at": 0,
+      "y": 0.13,
+      "size": 66,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "SMASH!",
+      "at": "smashed",
+      "y": 0.62,
+      "size": 120,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "flash",
+      "at": "smashed",
+      "color": "#ffe0a0",
+      "over": 0.3
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "t12",
+   "start": 42.67,
+   "end": 46.27,
+   "line": "Another round hit the nose. Another went into the engine.",
+   "scene": "Hits: windshield, nose, engine",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 1.05,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "sr71",
+      "model": "tiger",
+      "x": 0.5,
+      "y": 0.4,
+      "s": 0.9,
+      "at": 0
+     },
+     {
+      "k": "text",
+      "s": "DIRECT HITS",
+      "x": 0.5,
+      "y": 0.12,
+      "at": 0,
+      "size": 70,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "WINDSHIELD",
+      "x": 0.66,
+      "y": 0.3,
+      "at": 0,
+      "size": 40,
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "NOSE",
+      "x": 0.86,
+      "y": 0.45,
+      "at": "nose",
+      "size": 40,
+      "color": "warn"
+     },
+     {
+      "k": "text",
+      "s": "ENGINE",
+      "x": 0.5,
+      "y": 0.47,
+      "at": "engine",
+      "size": 40,
+      "color": "warn"
+     }
+    ],
+    "ov": [
+     {
+      "k": "mark",
+      "x": 0.69,
+      "y": 0.359,
+      "at": 0,
+      "color": "warn"
+     },
+     {
+      "k": "mark",
+      "x": 0.83,
+      "y": 0.4,
+      "at": "nose",
+      "color": "warn"
+     },
+     {
+      "k": "mark",
+      "x": 0.571,
+      "y": 0.385,
+      "at": "engine",
+      "color": "warn"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "t13",
+   "start": 46.27,
+   "end": 50.17,
+   "line": "He hadn't hit a bird. He had caught up to his own shells.",
+   "scene": "Not a bird: his own shells",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.25,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.9,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "A BIRD?",
+      "at": "bird",
+      "y": 0.3,
+      "size": 100,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "NO.",
+      "at": 1.25,
+      "y": 0.37,
+      "size": 90,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "HIS OWN",
+      "at": "caught",
+      "y": 0.46,
+      "size": 110,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "SHELLS",
+      "at": "shells",
+      "y": 0.56,
+      "size": 150,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "flash",
+      "at": "shells",
+      "color": "#ffe0a0",
+      "over": 0.3
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "t14",
+   "start": 50.17,
+   "end": 53.55,
+   "line": "With his engine losing power, Attridge limped toward the airfield and",
+   "scene": "Engine losing power, limping toward the airfield",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "glitch",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "wind",
+     "gain": -14
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.35,
+     "x1": 0.6,
+     "y": 0.38,
+     "y1": 0.46,
+     "s": 0.8,
+     "pitch": -0.05,
+     "dmg": 1,
+     "burner": 0
+    },
+    "cam": {
+     "z": [
+      1.0,
+      1.05
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "ENGINE LOSING POWER",
+      "at": "losing",
+      "y": 0.13,
+      "size": 60,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "LIMPING HOME",
+      "at": "limped",
+      "y": 0.21,
+      "size": 50,
+      "color": "cream"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "t15",
+   "start": 53.55,
+   "end": 56.59,
+   "line": "crash-landed in the trees, just short of the runway.",
+   "scene": "Crash-lands in the trees, just short of the runway",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.6,
+        0.56
+       ],
+       [
+        0.98,
+        0.56
+       ]
+      ],
+      "at": 0,
+      "w": 12,
+      "color": "text"
+     },
+     {
+      "k": "text",
+      "s": "RUNWAY",
+      "x": 0.79,
+      "y": 0.6,
+      "at": 0,
+      "size": 38,
+      "color": "text"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.14,
+        0.56
+       ],
+       [
+        0.18,
+        0.52
+       ],
+       [
+        0.22,
+        0.56
+       ],
+       [
+        0.26,
+        0.515
+       ],
+       [
+        0.3,
+        0.56
+       ],
+       [
+        0.34,
+        0.52
+       ],
+       [
+        0.38,
+        0.56
+       ],
+       [
+        0.42,
+        0.515
+       ],
+       [
+        0.46,
+        0.56
+       ],
+       [
+        0.5,
+        0.52
+       ],
+       [
+        0.54,
+        0.56
+       ]
+      ],
+      "at": 0,
+      "w": 5,
+      "color": "good"
+     },
+     {
+      "k": "text",
+      "s": "TREES",
+      "x": 0.34,
+      "y": 0.6,
+      "at": 0,
+      "size": 38,
+      "color": "good"
+     },
+     {
+      "k": "path",
+      "pts": [
+       [
+        0.04,
+        0.22
+       ],
+       [
+        0.2,
+        0.33
+       ],
+       [
+        0.33,
+        0.45
+       ],
+       [
+        0.44,
+        0.53
+       ]
+      ],
+      "at": 0.1,
+      "over": 0.7,
+      "color": "warn",
+      "w": 5,
+      "dashed": true
+     },
+     {
+      "k": "sr71",
+      "model": "tiger",
+      "x": 0.04,
+      "x1": 0.43,
+      "y": 0.22,
+      "y1": 0.52,
+      "s": 0.2,
+      "pitch": -0.7,
+      "at": 0.1,
+      "over": 0.8
+     },
+     {
+      "k": "x",
+      "x": 0.45,
+      "y": 0.52,
+      "at": "trees",
+      "r": 70
+     },
+     {
+      "k": "text",
+      "s": "CRASH-LANDED",
+      "x": 0.5,
+      "y": 0.12,
+      "at": 0.1,
+      "size": 80,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "JUST SHORT OF THE RUNWAY",
+      "x": 0.5,
+      "y": 0.68,
+      "at": "short",
+      "size": 46,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "t16",
+   "start": 56.59,
+   "end": 59.75,
+   "line": "The jet was wrecked. But Attridge survived.",
+   "scene": "The jet was wrecked. But Attridge survived.",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "THE JET: WRECKED",
+      "at": "wrecked",
+      "y": 0.34,
+      "size": 80,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "THE PILOT: SURVIVED",
+      "at": "survived",
+      "y": 0.46,
+      "size": 80,
+      "color": "good",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  },
+  {
+   "id": "t17",
+   "start": 59.75,
+   "end": 62.67,
+   "line": "And he earned a title no pilot ever wants:",
+   "scene": "He earned a title no pilot wants",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "TPILOT",
+    "bg": "dark",
+    "expr": "smirk",
+    "dx": 0,
+    "ov": [
+     {
+      "k": "label",
+      "text": "A TITLE NO PILOT",
+      "at": "title",
+      "y": 0.13,
+      "size": 64,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "EVER WANTS",
+      "at": "ever",
+      "y": 0.2,
+      "size": 64,
+      "color": "gold",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "t18",
+   "start": 62.67,
+   "end": 67.0,
+   "line": "the first jet pilot to shoot himself down.",
+   "scene": "The first jet pilot to shoot himself down",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -6
+    },
+    {
+     "at": 2.2,
+     "name": "shimmer",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "tiger",
+     "x": 0.38,
+     "x1": 0.6,
+     "y": 0.46,
+     "y1": 0.5,
+     "s": 0.8,
+     "pitch": -0.1,
+     "dmg": 1,
+     "burner": 0
+    },
+    "cam": {
+     "z": [
+      1.0,
+      1.06
+     ]
+    },
+    "ov": [
+     {
+      "k": "title",
+      "lines": [
+       "THE FIRST JET PILOT",
+       "TO SHOOT HIMSELF DOWN"
+      ],
+      "at": "first",
+      "y": 0.17
+     },
+     {
+      "k": "badge",
+      "text": "1956",
+      "at": 0.5,
+      "x": 0.84,
+      "y": 0.68,
+      "size": 60
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

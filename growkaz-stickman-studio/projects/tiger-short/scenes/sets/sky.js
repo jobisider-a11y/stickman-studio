@@ -24,7 +24,7 @@ export function sky(g, t, cam, o = {}) {
   layer(g, cam, 0.08, (g) => {
     backdrop(g, M.sky);
     if (o.stars ?? night) FX.stars(g, t, { count: 200, area: [-E.W, -E.H, E.W * 3, E.H * 1.4], color: '#ffffff' });
-    if (night) FX.moon(g, CX + V(520, 260), E.H * V(0.2, 0.18), 40); else FX.sun(g, CX + (o.sunX ?? V(-420, -200)), DY - (o.sunY ?? 40), 70, '#fff4dc', M.key, 6);
+    if (night) if (!o.noMoon) FX.moon(g, CX + V(520, 260), E.H * V(0.2, 0.18), 40); else FX.sun(g, CX + (o.sunX ?? V(-420, -200)), DY - (o.sunY ?? 40), 70, '#fff4dc', M.key, 6);
     if (!night) FX.godRays(g, CX + (o.sunX ?? V(-420, -200)), DY - (o.sunY ?? 40), { count: 10, angle: -Math.PI / 2, spread: Math.PI * 1.3, len: 1800, a: 0.05, t, color: M.key });
   });
   layer(g, cam, 0.25, (g) => {

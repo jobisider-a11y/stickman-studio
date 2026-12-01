@@ -287,6 +287,14 @@ def buzz(dur=1.5, seed=35, **_):
     return normalize(np.stack([x * l, x * r], 1).astype(np.float32), -6)
 
 
+@sfx("rapid cannon burst (20 mm, ~20 rounds/s)", 1.2)
+def gunfire(dur=1.2, seed=31, pitch=1.0, **_):
+    n = secs(dur); x = np.zeros(n); step = secs(0.05)
+    for k, st in enumerate(range(0, n - secs(0.12), step)):
+        m = secs(0.12); x[st:st + m] += (_thump(m, 140 * pitch, 50 * pitch, 0.03, 0.9, seed + k) + bp(noise(m, seed + k), 600, 5000) * expdec(m, 0.015) * 0.9) * (0.85 + 0.15 * ((k * 7) % 3))
+    return normalize(reverb(x, 0.6, 0.12, seed), -1)
+
+
 def make(name, **kw):
     if name not in LIB: raise KeyError(f"unknown sfx '{name}'. Available: {', '.join(LIB)}")
     k = {"dur": LIB[name]["dur"], **{a: b for a, b in kw.items() if b is not None}}
