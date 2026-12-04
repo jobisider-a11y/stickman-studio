@@ -1,0 +1,3 @@
+{"title":"talkdown test","duration":4,"shots":[
+{"id":"h01","start":0,"end":2,"line":"","scene":"hook","bars":null,"in":{"type":"cut"},"sfx":[],"params":{},"vignette":true},
+{"id":"p01","start":2,"end":4,"line":"","scene":"panic","bars":null,"in":{"type":"cut"},"sfx":[],"params":{},"vignette":true}]}
