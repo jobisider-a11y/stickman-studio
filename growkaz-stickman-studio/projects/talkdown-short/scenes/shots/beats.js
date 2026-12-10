@@ -113,3 +113,4 @@ reg('b16', (g, t, info) => { const a = cue(info, 'panic', 0.25); bg(g, t, 0.35 *
   head(g, 'PANIC', 0.17, 150, AMBER.hot, pop(t, a), { glow: 'rgba(255,138,31,.55)' }); head(g, 'ON THE MIC', 0.255, 110, '#ffffff', pop(t, a + 0.12)); });
 // 17 hard snap back to the cockpit at 30,000 FT (loops into b01)
 reg('b17', (g, t) => { cockpitScene(g, t + 0.0); head(g, '30,000 FT', 0.21, 130, BLUE.ice, 1, { glow: 'rgba(154,242,255,.4)' }); });
+export { cockpitScene };
