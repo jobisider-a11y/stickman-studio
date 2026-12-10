@@ -91,8 +91,8 @@ reg('b12', (g, t, info) => { bg(g, t); rule(g, 3, 'FLY FIRST', pop(t, cue(info, 
 const FL = [[0.06, 0.4], [0.3, 0.38], [0.36, 0.41], [0.42, 0.47], [0.47, 0.56], [0.52, 0.64], [0.55, 0.72], [0.52, 0.75], [0.46, 0.72], [0.4, 0.64], [0.37, 0.55], [0.33, 0.49], [0.27, 0.47], [0.2, 0.46], [0.06, 0.48]];
 reg('b13', (g, t, info) => { g.fillStyle = linGrad(g, 0, 0, 0, E.H, ['#04121e', '#0a2a40', '#04121e']); g.fillRect(0, 0, E.W, E.H); poly(g, FL.map(([a, b]) => [X(a), Y(b)]), '#16384f'); seg(g, [...FL, FL[0]].map(([a, b]) => [X(a), Y(b)]), 4, alpha(BLUE.ice, 0.7));
   circle(g, X(0.5), Y(0.6), 12, BLUE.gold); text(g, 'PALM BEACH', X(0.5) - 20, Y(0.6) - 40, { size: 32, color: BLUE.gold, font: FONTS.ui, weight: 900, align: 'right' });
-  const u = ease.inOut(clamp(t / info.dur)), px = lerp(X(0.8), X(0.53), u), py = lerp(Y(0.66), Y(0.6), u); g.save(); g.setLineDash([16, 12]); seg(g, [[X(0.8), Y(0.66)], [px, py]], 4, BLUE.ice); g.restore(); planeIcon(g, px, py, 0.4, '#ffffff');
-  caravan(g, X(0.42), Y(0.28), 0.62, { t, pitch: 0.03 }); head(g, '2022 · FLORIDA', 0.17, 100, '#ffffff', pop(t, cue(info, 'twenty', 0.3))); });
+  const u = ease.inOut(clamp(t / info.dur)), px = lerp(X(0.8), X(0.53), u), py = lerp(Y(0.66), Y(0.6), u); g.save(); g.setLineDash([16, 12]); seg(g, [[X(0.8), Y(0.66)], [px, py]], 4, BLUE.ice); g.restore(); g.save(); g.translate(px, py); g.scale(-1, 1); planeIcon(g, 0, 0, 0.4, '#ffffff'); g.restore();
+  g.save(); g.translate(X(0.42), Y(0.28)); g.scale(-1, 1); caravan(g, 0, 0, 0.62, { t, pitch: 0.03 }); g.restore(); head(g, '2022 · FLORIDA', 0.17, 100, '#ffffff', pop(t, cue(info, 'twenty', 0.3))); });
 // 14 calm glideslope onto the centerline: 0 HOURS -> LANDED
 reg('b14', (g, t, info) => { bg(g, t); const GY = Y(0.68), P0 = [X(0.02), Y(0.38)], TD = [X(0.4), GY], S = 0.6;
   rr(g, X(0.3), GY - 4, X(0.8), 26, 4); g.fillStyle = '#1c2a36'; g.fill(); for (let x = X(0.3) + 14; x < X(0.36); x += 18) seg(g, [[x, GY + 2], [x, GY + 18]], 6, '#e8eef2');
