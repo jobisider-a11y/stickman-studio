@@ -1,14 +1,16 @@
 {
- "title": "Talk-Down Test",
+ "title": "The Talk-Down",
  "aspect": "9:16",
  "resolution": "1080p",
- "fps": 24,
+ "fps": 30,
  "style": "arctic",
- "duration": 6,
- "captions": false,
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.txt",
+ "duration": 66,
+ "captions": true,
  "bars": null,
  "fadeIn": 0,
- "fadeOut": 0.8,
+ "fadeOut": 0,
  "music": {
   "enabled": false
  },
