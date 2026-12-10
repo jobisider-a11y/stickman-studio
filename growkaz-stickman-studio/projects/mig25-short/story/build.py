@@ -1,9 +1,9 @@
-# build.py: assemble story/shots.json for the Gimli Short. Usage: python3 story/build.py
+# build.py: assemble story/shots.json for the MiG-25 Short. Usage: python3 story/build.py
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from shotlib import S, W, HERE
 import shots_mig25  # noqa: F401  (registers the shots)
-TOTAL = 67.0
+TOTAL = 64.8
 d = {"title": "The Stolen MiG-25", "duration": TOTAL, "shots": [], "music": [], "sfx": []}
 for i, s in enumerate(S):
     end = S[i + 1]['start'] if i + 1 < len(S) else TOTAL

@@ -12,3 +12,5 @@ export const OFFICIAL = { top: 'suit', color: '#3a3430', head: 'fedora', headCol
 export const SRPILOT = { top: 'tracksuit', color: '#ff8a1f', head: 'hood', headColor: '#e8e2d0' };  // SR-71 pilot in a pressure suit
 export const TPILOT = { top: 'tracksuit', color: '#d8642a', head: 'hood', headColor: '#e8eef0' };  // 1950s test pilot: orange flight suit, white helmet
 export const WHO = { TPILOT, SRPILOT, WARREN, WARREN_KID, OFFICIAL, PAX, PILOT, PILOT2, MECH, CREW, EXTRA, EXTRA2 };
+export const BELENKO = { top: 'suit', color: '#4f5a3c', head: 'cap', headColor: '#3e4a2e' };  // Soviet pilot Viktor Belenko: olive uniform + cap
+WHO.BELENKO = BELENKO;

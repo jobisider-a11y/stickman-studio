@@ -1,0 +1,925 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "word": "Soviet",
+   "start": 0.18,
+   "end": 0.52
+  },
+  {
+   "word": "pilot",
+   "start": 0.52,
+   "end": 0.9
+  },
+  {
+   "word": "stole",
+   "start": 0.9,
+   "end": 1.24
+  },
+  {
+   "word": "his",
+   "start": 1.24,
+   "end": 1.5
+  },
+  {
+   "word": "country's",
+   "start": 1.5,
+   "end": 1.96
+  },
+  {
+   "word": "most",
+   "start": 1.96,
+   "end": 2.12
+  },
+  {
+   "word": "secret",
+   "start": 2.12,
+   "end": 2.6
+  },
+  {
+   "word": "fighter",
+   "start": 2.6,
+   "end": 2.98
+  },
+  {
+   "word": "jet,",
+   "start": 2.98,
+   "end": 3.26
+  },
+  {
+   "word": "and",
+   "start": 3.26,
+   "end": 3.58
+  },
+  {
+   "word": "flew",
+   "start": 3.58,
+   "end": 3.78
+  },
+  {
+   "word": "it",
+   "start": 3.78,
+   "end": 3.92
+  },
+  {
+   "word": "straight",
+   "start": 3.92,
+   "end": 4.28
+  },
+  {
+   "word": "to",
+   "start": 4.28,
+   "end": 4.5
+  },
+  {
+   "word": "Japan.",
+   "start": 4.5,
+   "end": 4.84
+  },
+  {
+   "word": "The",
+   "start": 5.52,
+   "end": 5.62
+  },
+  {
+   "word": "jet",
+   "start": 5.62,
+   "end": 5.86
+  },
+  {
+   "word": "was",
+   "start": 5.86,
+   "end": 6.14
+  },
+  {
+   "word": "the",
+   "start": 6.14,
+   "end": 6.32
+  },
+  {
+   "word": "MiG",
+   "start": 6.32,
+   "end": 6.58
+  },
+  {
+   "word": "twenty-five.",
+   "start": 6.58,
+   "end": 7.76
+  },
+  {
+   "word": "Western",
+   "start": 7.76,
+   "end": 8.04
+  },
+  {
+   "word": "radar",
+   "start": 8.04,
+   "end": 8.36
+  },
+  {
+   "word": "had",
+   "start": 8.36,
+   "end": 8.56
+  },
+  {
+   "word": "tracked",
+   "start": 8.56,
+   "end": 8.86
+  },
+  {
+   "word": "it",
+   "start": 8.86,
+   "end": 9.02
+  },
+  {
+   "word": "near",
+   "start": 9.02,
+   "end": 9.18
+  },
+  {
+   "word": "Mach",
+   "start": 9.18,
+   "end": 9.46
+  },
+  {
+   "word": "three,",
+   "start": 9.46,
+   "end": 9.94
+  },
+  {
+   "word": "and",
+   "start": 9.94,
+   "end": 10.28
+  },
+  {
+   "word": "it",
+   "start": 10.28,
+   "end": 10.44
+  },
+  {
+   "word": "terrified",
+   "start": 10.44,
+   "end": 11.0
+  },
+  {
+   "word": "the",
+   "start": 11.0,
+   "end": 11.28
+  },
+  {
+   "word": "West.",
+   "start": 11.28,
+   "end": 11.54
+  },
+  {
+   "word": "Some",
+   "start": 12.06,
+   "end": 12.22
+  },
+  {
+   "word": "called",
+   "start": 12.22,
+   "end": 12.46
+  },
+  {
+   "word": "it",
+   "start": 12.46,
+   "end": 12.66
+  },
+  {
+   "word": "a",
+   "start": 12.66,
+   "end": 12.8
+  },
+  {
+   "word": "super-fighter.",
+   "start": 12.8,
+   "end": 13.94
+  },
+  {
+   "word": "It",
+   "start": 13.94,
+   "end": 14.02
+  },
+  {
+   "word": "helped",
+   "start": 14.02,
+   "end": 14.24
+  },
+  {
+   "word": "push",
+   "start": 14.24,
+   "end": 14.48
+  },
+  {
+   "word": "America",
+   "start": 14.48,
+   "end": 14.84
+  },
+  {
+   "word": "to",
+   "start": 14.84,
+   "end": 15.14
+  },
+  {
+   "word": "build",
+   "start": 15.14,
+   "end": 15.3
+  },
+  {
+   "word": "the",
+   "start": 15.3,
+   "end": 15.44
+  },
+  {
+   "word": "F",
+   "start": 15.44,
+   "end": 15.62
+  },
+  {
+   "word": "fifteen.",
+   "start": 15.62,
+   "end": 17.18
+  },
+  {
+   "word": "September",
+   "start": 17.18,
+   "end": 17.18
+  },
+  {
+   "word": "sixth,",
+   "start": 17.18,
+   "end": 17.973
+  },
+  {
+   "word": "nineteen",
+   "start": 17.973,
+   "end": 18.767
+  },
+  {
+   "word": "seventy-six.",
+   "start": 18.767,
+   "end": 19.56
+  },
+  {
+   "word": "Lieutenant",
+   "start": 19.56,
+   "end": 19.82
+  },
+  {
+   "word": "Viktor",
+   "start": 19.82,
+   "end": 20.28
+  },
+  {
+   "word": "Belenko",
+   "start": 20.28,
+   "end": 20.74
+  },
+  {
+   "word": "takes",
+   "start": 20.74,
+   "end": 21.04
+  },
+  {
+   "word": "off",
+   "start": 21.04,
+   "end": 21.34
+  },
+  {
+   "word": "on",
+   "start": 21.34,
+   "end": 21.54
+  },
+  {
+   "word": "what",
+   "start": 21.54,
+   "end": 21.66
+  },
+  {
+   "word": "looks",
+   "start": 21.66,
+   "end": 21.96
+  },
+  {
+   "word": "like",
+   "start": 21.96,
+   "end": 22.18
+  },
+  {
+   "word": "a",
+   "start": 22.18,
+   "end": 22.3
+  },
+  {
+   "word": "training",
+   "start": 22.3,
+   "end": 22.6
+  },
+  {
+   "word": "flight.",
+   "start": 22.6,
+   "end": 22.92
+  },
+  {
+   "word": "Then",
+   "start": 23.38,
+   "end": 23.64
+  },
+  {
+   "word": "he",
+   "start": 23.64,
+   "end": 23.94
+  },
+  {
+   "word": "drops",
+   "start": 23.94,
+   "end": 24.18
+  },
+  {
+   "word": "low,",
+   "start": 24.18,
+   "end": 24.56
+  },
+  {
+   "word": "just",
+   "start": 24.82,
+   "end": 25.12
+  },
+  {
+   "word": "above",
+   "start": 25.12,
+   "end": 25.38
+  },
+  {
+   "word": "the",
+   "start": 25.38,
+   "end": 25.54
+  },
+  {
+   "word": "waves,",
+   "start": 25.54,
+   "end": 25.88
+  },
+  {
+   "word": "below",
+   "start": 26.12,
+   "end": 26.4
+  },
+  {
+   "word": "the",
+   "start": 26.4,
+   "end": 26.58
+  },
+  {
+   "word": "radar,",
+   "start": 26.58,
+   "end": 26.96
+  },
+  {
+   "word": "and",
+   "start": 27.22,
+   "end": 27.3
+  },
+  {
+   "word": "races",
+   "start": 27.3,
+   "end": 27.72
+  },
+  {
+   "word": "east.",
+   "start": 27.72,
+   "end": 28.02
+  },
+  {
+   "word": "Nearly",
+   "start": 28.56,
+   "end": 28.82
+  },
+  {
+   "word": "out",
+   "start": 28.82,
+   "end": 29.08
+  },
+  {
+   "word": "of",
+   "start": 29.08,
+   "end": 29.22
+  },
+  {
+   "word": "fuel,",
+   "start": 29.22,
+   "end": 29.48
+  },
+  {
+   "word": "he",
+   "start": 29.76,
+   "end": 29.86
+  },
+  {
+   "word": "slams",
+   "start": 29.86,
+   "end": 30.22
+  },
+  {
+   "word": "down",
+   "start": 30.22,
+   "end": 30.58
+  },
+  {
+   "word": "at",
+   "start": 30.58,
+   "end": 30.72
+  },
+  {
+   "word": "a",
+   "start": 30.72,
+   "end": 30.88
+  },
+  {
+   "word": "small",
+   "start": 30.88,
+   "end": 31.12
+  },
+  {
+   "word": "airport",
+   "start": 31.12,
+   "end": 31.5
+  },
+  {
+   "word": "in",
+   "start": 31.5,
+   "end": 31.68
+  },
+  {
+   "word": "Hakodate,",
+   "start": 31.68,
+   "end": 32.18
+  },
+  {
+   "word": "overshoots",
+   "start": 32.58,
+   "end": 33.0
+  },
+  {
+   "word": "the",
+   "start": 33.0,
+   "end": 33.2
+  },
+  {
+   "word": "runway,",
+   "start": 33.2,
+   "end": 33.44
+  },
+  {
+   "word": "and",
+   "start": 33.82,
+   "end": 33.9
+  },
+  {
+   "word": "asks",
+   "start": 33.9,
+   "end": 34.16
+  },
+  {
+   "word": "for",
+   "start": 34.16,
+   "end": 34.4
+  },
+  {
+   "word": "asylum",
+   "start": 34.4,
+   "end": 34.78
+  },
+  {
+   "word": "in",
+   "start": 34.78,
+   "end": 35.06
+  },
+  {
+   "word": "America.",
+   "start": 35.06,
+   "end": 35.46
+  },
+  {
+   "word": "For",
+   "start": 36.04,
+   "end": 36.16
+  },
+  {
+   "word": "the",
+   "start": 36.16,
+   "end": 36.3
+  },
+  {
+   "word": "first",
+   "start": 36.3,
+   "end": 36.52
+  },
+  {
+   "word": "time,",
+   "start": 36.52,
+   "end": 36.9
+  },
+  {
+   "word": "the",
+   "start": 37.16,
+   "end": 37.28
+  },
+  {
+   "word": "West",
+   "start": 37.28,
+   "end": 37.56
+  },
+  {
+   "word": "gets",
+   "start": 37.56,
+   "end": 37.8
+  },
+  {
+   "word": "to",
+   "start": 37.8,
+   "end": 38.04
+  },
+  {
+   "word": "look",
+   "start": 38.04,
+   "end": 38.2
+  },
+  {
+   "word": "inside.",
+   "start": 38.2,
+   "end": 38.66
+  },
+  {
+   "word": "And",
+   "start": 39.28,
+   "end": 39.38
+  },
+  {
+   "word": "the",
+   "start": 39.38,
+   "end": 39.52
+  },
+  {
+   "word": "super-fighter",
+   "start": 39.52,
+   "end": 40.08
+  },
+  {
+   "word": "isn't",
+   "start": 40.08,
+   "end": 40.6
+  },
+  {
+   "word": "what",
+   "start": 40.6,
+   "end": 40.8
+  },
+  {
+   "word": "anyone",
+   "start": 40.8,
+   "end": 41.18
+  },
+  {
+   "word": "expected.",
+   "start": 41.18,
+   "end": 41.72
+  },
+  {
+   "word": "It's",
+   "start": 42.24,
+   "end": 42.44
+  },
+  {
+   "word": "built",
+   "start": 42.44,
+   "end": 42.58
+  },
+  {
+   "word": "mostly",
+   "start": 42.58,
+   "end": 42.98
+  },
+  {
+   "word": "from",
+   "start": 42.98,
+   "end": 43.24
+  },
+  {
+   "word": "heavy",
+   "start": 43.24,
+   "end": 43.54
+  },
+  {
+   "word": "steel,",
+   "start": 43.54,
+   "end": 44.06
+  },
+  {
+   "word": "much",
+   "start": 44.4,
+   "end": 44.5
+  },
+  {
+   "word": "of",
+   "start": 44.5,
+   "end": 44.64
+  },
+  {
+   "word": "it",
+   "start": 44.64,
+   "end": 44.8
+  },
+  {
+   "word": "welded",
+   "start": 44.8,
+   "end": 45.2
+  },
+  {
+   "word": "by",
+   "start": 45.2,
+   "end": 45.38
+  },
+  {
+   "word": "hand.",
+   "start": 45.38,
+   "end": 45.8
+  },
+  {
+   "word": "Its",
+   "start": 46.24,
+   "end": 46.36
+  },
+  {
+   "word": "radar",
+   "start": 46.36,
+   "end": 46.74
+  },
+  {
+   "word": "runs",
+   "start": 46.74,
+   "end": 47.0
+  },
+  {
+   "word": "on",
+   "start": 47.0,
+   "end": 47.24
+  },
+  {
+   "word": "vacuum",
+   "start": 47.24,
+   "end": 47.62
+  },
+  {
+   "word": "tubes,",
+   "start": 47.62,
+   "end": 48.08
+  },
+  {
+   "word": "like",
+   "start": 48.2,
+   "end": 48.28
+  },
+  {
+   "word": "an",
+   "start": 48.28,
+   "end": 48.4
+  },
+  {
+   "word": "old",
+   "start": 48.4,
+   "end": 48.56
+  },
+  {
+   "word": "TV.",
+   "start": 48.56,
+   "end": 48.86
+  },
+  {
+   "word": "And",
+   "start": 49.36,
+   "end": 49.5
+  },
+  {
+   "word": "pushing",
+   "start": 49.5,
+   "end": 49.76
+  },
+  {
+   "word": "past",
+   "start": 49.76,
+   "end": 50.06
+  },
+  {
+   "word": "its",
+   "start": 50.06,
+   "end": 50.28
+  },
+  {
+   "word": "speed",
+   "start": 50.28,
+   "end": 50.58
+  },
+  {
+   "word": "limits",
+   "start": 50.58,
+   "end": 50.94
+  },
+  {
+   "word": "risked",
+   "start": 50.94,
+   "end": 51.24
+  },
+  {
+   "word": "tearing",
+   "start": 51.24,
+   "end": 51.66
+  },
+  {
+   "word": "its",
+   "start": 51.66,
+   "end": 51.86
+  },
+  {
+   "word": "own",
+   "start": 51.86,
+   "end": 52.12
+  },
+  {
+   "word": "engines",
+   "start": 52.12,
+   "end": 52.5
+  },
+  {
+   "word": "apart.",
+   "start": 52.5,
+   "end": 52.86
+  },
+  {
+   "word": "It",
+   "start": 53.36,
+   "end": 53.48
+  },
+  {
+   "word": "was",
+   "start": 53.48,
+   "end": 53.58
+  },
+  {
+   "word": "never",
+   "start": 53.58,
+   "end": 53.86
+  },
+  {
+   "word": "a",
+   "start": 53.86,
+   "end": 54.08
+  },
+  {
+   "word": "super-fighter.",
+   "start": 54.08,
+   "end": 54.7
+  },
+  {
+   "word": "It",
+   "start": 54.7,
+   "end": 55.0
+  },
+  {
+   "word": "was",
+   "start": 55.0,
+   "end": 55.28
+  },
+  {
+   "word": "a",
+   "start": 55.28,
+   "end": 55.44
+  },
+  {
+   "word": "brute,",
+   "start": 55.44,
+   "end": 55.76
+  },
+  {
+   "word": "built",
+   "start": 56.04,
+   "end": 56.26
+  },
+  {
+   "word": "to",
+   "start": 56.26,
+   "end": 56.48
+  },
+  {
+   "word": "chase",
+   "start": 56.48,
+   "end": 56.7
+  },
+  {
+   "word": "bombers",
+   "start": 56.7,
+   "end": 57.06
+  },
+  {
+   "word": "fast,",
+   "start": 57.06,
+   "end": 57.52
+  },
+  {
+   "word": "not",
+   "start": 57.98,
+   "end": 58.02
+  },
+  {
+   "word": "to",
+   "start": 58.02,
+   "end": 58.16
+  },
+  {
+   "word": "dogfight.",
+   "start": 58.16,
+   "end": 58.66
+  },
+  {
+   "word": "Japan",
+   "start": 59.18,
+   "end": 59.44
+  },
+  {
+   "word": "took",
+   "start": 59.44,
+   "end": 59.68
+  },
+  {
+   "word": "it",
+   "start": 59.68,
+   "end": 59.8
+  },
+  {
+   "word": "apart,",
+   "start": 59.8,
+   "end": 60.12
+  },
+  {
+   "word": "shipped",
+   "start": 60.36,
+   "end": 60.62
+  },
+  {
+   "word": "it",
+   "start": 60.62,
+   "end": 60.78
+  },
+  {
+   "word": "back",
+   "start": 60.78,
+   "end": 60.96
+  },
+  {
+   "word": "in",
+   "start": 60.96,
+   "end": 61.1
+  },
+  {
+   "word": "crates,",
+   "start": 61.1,
+   "end": 61.36
+  },
+  {
+   "word": "and",
+   "start": 61.7,
+   "end": 61.78
+  },
+  {
+   "word": "sent",
+   "start": 61.78,
+   "end": 61.96
+  },
+  {
+   "word": "the",
+   "start": 61.96,
+   "end": 62.12
+  },
+  {
+   "word": "Soviets",
+   "start": 62.12,
+   "end": 62.48
+  },
+  {
+   "word": "the",
+   "start": 62.48,
+   "end": 62.76
+  },
+  {
+   "word": "bill.",
+   "start": 62.76,
+   "end": 62.96
+  }
+ ]
+}

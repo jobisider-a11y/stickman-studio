@@ -6,7 +6,7 @@
  "style": "arctic",
  "voiceover": "input/voiceover.mp3",
  "script": "input/script.txt",
- "duration": 66,
+ "duration": 64.8,
  "captions": true,
  "bars": null,
  "fadeIn": 0,

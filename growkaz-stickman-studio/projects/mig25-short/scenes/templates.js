@@ -225,8 +225,8 @@ T.runway = (g, t, info, p, cam) => {
   if (p.crowd) layer(g, cam, 0.85, (g) => { const r = rng(4); for (let i = 0; i < 14; i++) { const cx2 = X(V(0.72, 0.6) + r() * V(0.3, 0.36)) + (p.crowdX ?? 0), cyy = GY + 20; if (i % 4 === 0) { rr(g, cx2 - 50, cyy - 40, 100, 34, 10); g.fillStyle = ['#d64a33', '#3a6ea5', '#f2c21a', '#3fb950'][i % 4 === 0 ? (i / 4) % 4 : 0]; g.fill(); circle(g, cx2 - 30, cyy - 4, 10, '#0b141c'); circle(g, cx2 + 30, cyy - 4, 10, '#0b141c'); } else drawFigure(g, { x: cx2, y: cyy, s: V(0.55, 0.85), facing: -1, outfit: i % 3 ? WHO.EXTRA : WHO.EXTRA2, pose: t > (p.cheer != null ? at(p.cheer, info, 99) : 99) ? POSES.cheer : breathe(POSES.stand, t, 1, i), expr: 'surprised', rim: { color: M.rim, dir: [-0.6, -1] } }); } });
   const x = X(p.x ?? 0.45), cy = GY + 30 - 150 * s - alt;
   if (p.noPlane) { if (p.rain) FX.rain(g, t, { count: 160 }); return; }
-  layer(g, cam, 1, (g) => { if (alt < 30) for (const gx of (t > tcol ? [-40, -90] : [380, -40, -90])) { const wx = x + gx * s; seg(g, [[wx, cy + 40 * s], [wx, cy + 135 * s]], 7 * s, '#0b141c'); circle(g, wx, cy + 134 * s, 17 * s, '#0b141c'); }
-    airliner(g, x, cy, s, { t, body: mix(M.wall, M.ambient, 0.5), rim: M.rim, win: M.practical, pitch, contrail: 0 });
+  layer(g, cam, 1, (g) => { if (alt < 30 && !p.jet) for (const gx of (t > tcol ? [-40, -90] : [380, -40, -90])) { const wx = x + gx * s; seg(g, [[wx, cy + 40 * s], [wx, cy + 135 * s]], 7 * s, '#0b141c'); circle(g, wx, cy + 134 * s, 17 * s, '#0b141c'); }
+    if (p.jet) JETS[p.jet](g, x, cy + 70 * s, s * 0.9, { t, rim: M.rim, pitch, burner: p.jetBurner ?? 0 }); else airliner(g, x, cy, s, { t, body: mix(M.wall, M.ambient, 0.5), rim: M.rim, win: M.practical, pitch, contrail: 0 });
     if (t > tcol && t < tStop + 0.3) { const r2 = rng(Math.floor(t * 20)); for (let i = 0; i < 16; i++) { const ang = Math.PI * (0.95 + r2() * 0.3), d = 40 + r2() * 160; seg(g, [[x + 440 * s, cy + 50 * s], [x + 440 * s + Math.cos(ang) * d, cy + 50 * s + Math.sin(ang) * d * 0.5]], 3, alpha(i % 2 ? '#ffd040' : '#ff8a1f', 0.9)); } glow(g, x + 440 * s, cy + 50 * s, 120, '#ff8a1f', 0.6); }
     if (p.reverse != null && t > at(p.reverse, info, 1.5)) for (let j = 0; j < 6; j++) { const u = ((t * 3 + j / 6) % 1); seg(g, [[x + 120 * s - u * 120, cy + 50 * s - 40 * u], [x + 60 * s - u * 120, cy + 50 * s - 70 * u]], 3, alpha('#e8fbff', 0.5 * (1 - u))); }
     if (dt > 0.5 && alt < 40) FX.speedLines(g, t, { cx: x, cy, count: 30, a: 0.1 * clamp(dt / 2) }); });
@@ -271,6 +271,10 @@ T.sea = (g, t, info, p, cam) => {
     if (p.ship) { const sx = X(p.ship.x ?? 0.6) + t * 10, sy = wave(sx, 1); poly(g, [[sx - 160, sy - 50], [sx + 160, sy - 50], [sx + 120, sy + 6], [sx - 130, sy + 6]], '#1a2630'); rr(g, sx - 60, sy - 110, 120, 60, 6); g.fillStyle = '#c8d4dc'; g.fill(); seg(g, [[sx + 140, sy - 50], [sx + 260, sy + 40]], 3, alpha('#e8fbff', 0.6)); }
     if (p.tow) { const sx = X(p.ship?.x ?? 0.6) + t * 10, sy = wave(sx, 1), hx = sx - 420, hy = E.H * 0.95; seg(g, [[sx - 150, sy - 10], [sx - 300, sy + 120], [hx, hy]], 3, alpha('#e8c23a', 0.8)); rr(g, hx - 50, hy - 14, 100, 28, 12); g.fillStyle = '#e8c23a'; g.fill(); FX.rings(g, hx, hy, t, { count: 3, r0: 20, r1: 260, speed: 0.8, color: '#9af2ff', a: 0.4 }); } });
   for (let i = 0; i < (p.planes || 0); i++) { const px = ((t * 120 + i * 700) % (E.W + 600)) - 300; airliner(g, px, Y(0.25 + i * 0.08), 0.18, { t, body: shade(M.wall, 0.1), rim: M.rim, win: M.practical }); }
+  if (p.sr) { const sp = p.sr, k = ease.inOut(clamp(t / info.dur)), bx = X(lerp(sp.x ?? 0.4, sp.x1 ?? sp.x ?? 0.4, k)) + Math.sin(t * 3.1) * 4, by = Y(lerp(sp.y ?? 0.45, sp.y1 ?? sp.y ?? 0.45, k)) + Math.sin(t * 2.3) * 5, s2 = sp.s ?? 0.9;
+    layer(g, cam, 1, (g) => { const r = rng(Math.floor(t * 24)); for (let i = 0; i < 26; i++) { const u = r(), sx = bx - (200 + u * 700) * s2, sy = WL + 4 - r() * 70 * (1 - u * 0.6); circle(g, sx, sy, 4 + r() * 10, alpha('#e8fbff', 0.35 * (1 - u))); }
+      (JETS[sp.model] || sr71)(g, bx, by, s2, { t, rim: M.rim, burner: sp.burner ?? 0.6, pitch: sp.pitch ?? 0 }); });
+    if (p.speed) FX.speedLines(g, t, { count: 40, a: 0.12 }); }
   if (p.rain) FX.rain(g, t, { count: 160 });
 };
 // deep ocean: p {from, to (depth m), floor:bool, boxes:[{x,y,s,burnt}], auv:{x,x1,y,a,b, sonar}, rov:{x,y,lift:at}, debris}

@@ -1,15 +1,10 @@
 # Where we left off (pick up here)
 
 ## In progress: MiG-25 Short ("The Stolen MiG-25")
-- Script: growkaz-stickman-studio/scripts/shorts-batch2/mig25_elevenlabs.txt (184 words + pauses, ~61-63 s; revised Dec 10). Status: written, **waiting on voiceover**.
-- Next step for the user: generate it in ElevenLabs (John, Multilingual v2, stability ~50%, similarity ~75%) and upload **mig25.mp3**.
-- Next steps for Claude once mig25.mp3 arrives:
-  1. Copy to projects/mig25-short/input/voiceover.mp3, then run `python3 tools/transcribe.py --project projects/mig25-short --model small.en --lang en --script projects/mig25-short/input/script.txt`.
-  2. Write story/shots_mig25.py (pattern: projects/tiger-short/story/shots_tiger.py), set TOTAL in story/build.py to voice length + 1.5 s, then run `python3 story/build.py`.
-  3. Frame 1: MiG-25 low over the waves at night (sky tpl, sr=dict(model='mig25'), noMoon=True), with "HE STOLE A SECRET SOVIET JET" visible at at=-1.
-  4. Check a contact sheet, then render with `tools/render_chunked.sh mig25-short 1 0 <TOTAL>` and send for approval.
-  5. After approval: make the cover with `tools/make_thumb.sh mig25-short mig25-thumb thumbs/mig25.js <t>`, add upload text to upload/shorts-batch2.md, and push.
-- Already built: project scaffold (projects/mig25-short) and MiG-25 prop (scenes/props/mig25.js, registered in JETS).
+- Voiceover in (projects/mig25-short/input/voiceover.mp3, 63.2 s), transcribed, 18 shots built (story/shots_mig25.py, TOTAL 64.8).
+- Status: full 1080p render done/in progress via `tools/render_chunked.sh mig25-short 1 0 64.8` -> build/review_ch1.mp4, **waiting on user approval**.
+- After approval: cover with `tools/make_thumb.sh mig25-short mig25-thumb thumbs/mig25.js <t>`, upload text in upload/shorts-batch2.md, push.
+- Template additions (mig25-short only): `sea` tpl takes `sr` (jet skimming the waves + spray); `runway` tpl takes `jet='mig25'`. Cast: BELENKO.
 
 ## Done and posted / ready
 - Shorts batch 1: Gimli, Door, SR-71. Upload kit: upload/shorts-batch1.md.

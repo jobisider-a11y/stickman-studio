@@ -1,3 +1,1503 @@
-{"title":"test","duration":4,"shots":[
-{"id":"m01","start":0,"end":2,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"sky","mood":"night","noMoon":true,"deckY":0.8,"sr":{"model":"mig25","x":0.5,"y":0.42,"s":0.95,"burner":1},"speed":true}},
-{"id":"m02","start":2,"end":4,"line":"","scene":"test","bars":null,"in":{"type":"cut"},"sfx":[],"params":{"tpl":"bp","items":[{"k":"sr71","model":"mig25","x":0.5,"y":0.4,"s":0.9,"at":0}]}}]}
+{
+ "title": "The Stolen MiG-25",
+ "duration": 64.8,
+ "shots": [
+  {
+   "id": "m01",
+   "start": 0.0,
+   "end": 5.37,
+   "line": "A Soviet pilot stole his country's most secret fighter jet, and flew it straight to Japan.",
+   "scene": "HOOK: MiG-25 skimming the waves at night",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 0.1,
+     "name": "riser",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "whoosh",
+     "gain": -9
+    }
+   ],
+   "params": {
+    "tpl": "sea",
+    "mood": "night",
+    "wl": 0.62,
+    "sr": {
+     "model": "mig25",
+     "x": 0.42,
+     "x1": 0.62,
+     "y": 0.5,
+     "y1": 0.48,
+     "s": 0.9,
+     "burner": 1
+    },
+    "speed": true,
+    "cam": {
+     "z": [
+      1.08,
+      1.0
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "HE STOLE A",
+      "at": -1,
+      "y": 0.11,
+      "size": 100,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "SECRET SOVIET JET",
+      "at": -1,
+      "y": 0.185,
+      "size": 84,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "badge",
+      "text": "1976",
+      "at": -1,
+      "x": 0.84,
+      "y": 0.62,
+      "size": 64
+     },
+     {
+      "k": "label",
+      "text": "...TO JAPAN",
+      "at": "japan",
+      "y": 0.28,
+      "size": 80,
+      "color": "gold",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m02",
+   "start": 5.37,
+   "end": 7.61,
+   "line": "The jet was the MiG twenty-five.",
+   "scene": "The MiG-25 Foxbat, blueprint",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "sr71",
+      "model": "mig25",
+      "x": 0.52,
+      "y": 0.42,
+      "s": 0.95,
+      "at": 0
+     },
+     {
+      "k": "text",
+      "s": "MIG-25",
+      "x": 0.5,
+      "y": 0.13,
+      "at": "mig",
+      "size": 110,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "\"FOXBAT\"",
+      "x": 0.5,
+      "y": 0.2,
+      "at": "twenty-five",
+      "size": 56,
+      "color": "accent"
+     },
+     {
+      "k": "text",
+      "s": "TOP SECRET",
+      "x": 0.5,
+      "y": 0.62,
+      "at": 0.2,
+      "size": 60,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m03",
+   "start": 7.61,
+   "end": 11.91,
+   "line": "Western radar had tracked it near Mach three, and it terrified the West.",
+   "scene": "Western radar tracks it near Mach 3",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 1.3,
+     "name": "riser",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 2.7,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "mig25",
+     "x": 0.3,
+     "x1": 0.62,
+     "y": 0.44,
+     "y1": 0.42,
+     "s": 0.85,
+     "burner": 1
+    },
+    "speed": true,
+    "dots": 80,
+    "dotSpeed": 2600,
+    "cam": {
+     "z": [
+      1.0,
+      1.08
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "WESTERN RADAR:",
+      "at": "radar",
+      "y": 0.11,
+      "size": 56,
+      "color": "cream"
+     },
+     {
+      "k": "label",
+      "text": "NEAR MACH 3",
+      "at": "mach",
+      "y": 0.18,
+      "size": 120,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "THE WEST WAS TERRIFIED",
+      "at": "terrified",
+      "y": 0.66,
+      "size": 60,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m04",
+   "start": 11.91,
+   "end": 17.03,
+   "line": "Some called it a super-fighter. It helped push America to build the F fifteen.",
+   "scene": "A super-fighter? America builds the F-15",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "stinger",
+     "gain": -8
+    },
+    {
+     "at": 3.5,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "A \"SUPER-FIGHTER\"",
+      "at": "super-fighter",
+      "y": 0.32,
+      "size": 96,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "AMERICA RESPONDS:",
+      "at": "america",
+      "y": 0.45,
+      "size": 56,
+      "color": "cream"
+     },
+     {
+      "k": "label",
+      "text": "THE F-15",
+      "at": "fifteen",
+      "y": 0.54,
+      "size": 140,
+      "color": "accent",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m05",
+   "start": 17.03,
+   "end": 20.59,
+   "line": "September sixth, nineteen seventy-six. Lieutenant Viktor Belenko",
+   "scene": "Lt. Viktor Belenko, Soviet pilot",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "BELENKO",
+    "bg": "dark",
+    "expr": "neutral",
+    "dx": 0,
+    "ov": [
+     {
+      "k": "label",
+      "text": "SEPTEMBER 6, 1976",
+      "at": 0,
+      "y": 0.12,
+      "size": 72,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "LT. VIKTOR BELENKO",
+      "at": "lieutenant",
+      "y": 0.2,
+      "size": 70,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "SOVIET FIGHTER PILOT",
+      "at": "belenko",
+      "y": 0.255,
+      "size": 44,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m06",
+   "start": 20.59,
+   "end": 23.23,
+   "line": "takes off on what looks like a training flight.",
+   "scene": "Takeoff on a routine training flight",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "powerup",
+     "gain": -8
+    },
+    {
+     "at": 0.5,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "runway",
+    "mood": "night",
+    "jet": "mig25",
+    "jetBurner": 1,
+    "roll": 0,
+    "lift": "looks",
+    "x": 0.42,
+    "s": 1.0,
+    "cam": {
+     "z": [
+      1.0,
+      1.05
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "A \"TRAINING FLIGHT\"",
+      "at": "training",
+      "y": 0.14,
+      "size": 78,
+      "color": "cream",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m07",
+   "start": 23.23,
+   "end": 28.41,
+   "line": "Then he drops low, just above the waves, below the radar, and races east.",
+   "scene": "Drops to just above the waves, below the radar",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 2.8,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 3.9,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "sea",
+    "mood": "night",
+    "wl": 0.62,
+    "sr": {
+     "model": "mig25",
+     "x": 0.25,
+     "x1": 0.65,
+     "y": 0.3,
+     "y1": 0.5,
+     "s": 0.8,
+     "burner": 1,
+     "pitch": -0.04
+    },
+    "speed": true,
+    "cam": {
+     "z": [
+      1.0,
+      1.08
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "DROPS LOW",
+      "at": "drops",
+      "y": 0.12,
+      "size": 100,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "BELOW THE RADAR",
+      "at": "below",
+      "y": 0.2,
+      "size": 72,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "RACING EAST",
+      "at": "races",
+      "y": 0.68,
+      "size": 64,
+      "color": "accent",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m08",
+   "start": 28.41,
+   "end": 32.43,
+   "line": "Nearly out of fuel, he slams down at a small airport in Hakodate,",
+   "scene": "Map: across the Sea of Japan to Hakodate, fuel nearly gone",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.3,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 3.1,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.0,
+        0.52
+       ],
+       [
+        0.12,
+        0.42
+       ],
+       [
+        0.22,
+        0.34
+       ],
+       [
+        0.34,
+        0.24
+       ],
+       [
+        0.48,
+        0.14
+       ],
+       [
+        0.6,
+        0.04
+       ]
+      ],
+      "at": 0,
+      "w": 4,
+      "color": "text"
+     },
+     {
+      "k": "text",
+      "s": "USSR",
+      "x": 0.18,
+      "y": 0.2,
+      "at": 0,
+      "size": 60,
+      "color": "text",
+      "font": "title"
+     },
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.7,
+        0.98
+       ],
+       [
+        0.66,
+        0.78
+       ],
+       [
+        0.7,
+        0.64
+       ],
+       [
+        0.78,
+        0.52
+       ],
+       [
+        0.9,
+        0.44
+       ],
+       [
+        1.0,
+        0.4
+       ]
+      ],
+      "at": 0,
+      "w": 4,
+      "color": "text"
+     },
+     {
+      "k": "text",
+      "s": "JAPAN",
+      "x": 0.86,
+      "y": 0.62,
+      "at": 0,
+      "size": 60,
+      "color": "text",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "SEA OF JAPAN",
+      "x": 0.4,
+      "y": 0.6,
+      "at": 0,
+      "size": 40,
+      "color": "accent"
+     },
+     {
+      "k": "path",
+      "pts": [
+       [
+        0.2,
+        0.37
+       ],
+       [
+        0.4,
+        0.43
+       ],
+       [
+        0.58,
+        0.5
+       ],
+       [
+        0.71,
+        0.56
+       ]
+      ],
+      "at": 0.1,
+      "over": 3.0,
+      "color": "gold",
+      "w": 6,
+      "dashed": true
+     },
+     {
+      "k": "sr71",
+      "model": "mig25",
+      "x": 0.2,
+      "x1": 0.71,
+      "y": 0.37,
+      "y1": 0.56,
+      "s": 0.14,
+      "pitch": -0.35,
+      "burner": 1,
+      "at": 0.1,
+      "over": 3.0
+     },
+     {
+      "k": "text",
+      "s": "HAKODATE",
+      "x": 0.6,
+      "y": 0.66,
+      "at": "hakodate",
+      "size": 50,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "FUEL",
+      "x": 0.2,
+      "y": 0.7,
+      "at": 0,
+      "size": 44,
+      "color": "warn"
+     },
+     {
+      "k": "bar",
+      "x": 0.3,
+      "y": 0.7,
+      "w": 0.5,
+      "f0": 0.3,
+      "f": 0.04,
+      "at": 0,
+      "over": 3.2,
+      "color": "warn"
+     }
+    ],
+    "ov": [
+     {
+      "k": "mark",
+      "x": 0.71,
+      "y": 0.56,
+      "at": "hakodate",
+      "color": "gold"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m09",
+   "start": 32.43,
+   "end": 33.75,
+   "line": "overshoots the runway,",
+   "scene": "Slams down, overshoots the runway",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.25,
+     "name": "impact",
+     "gain": -4
+    },
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "runway",
+    "mood": "night",
+    "jet": "mig25",
+    "land": 0.25,
+    "stop": 1.3,
+    "x": 0.5,
+    "s": 1.0,
+    "cam": {
+     "z": [
+      1.05,
+      1.12
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "OVERSHOOTS",
+      "at": 0.2,
+      "y": 0.13,
+      "size": 110,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "THE RUNWAY",
+      "at": 0.4,
+      "y": 0.21,
+      "size": 80,
+      "color": "cream",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m10",
+   "start": 33.75,
+   "end": 35.89,
+   "line": "and asks for asylum in America.",
+   "scene": "Belenko asks for asylum in America",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "face",
+    "who": "BELENKO",
+    "bg": "dark",
+    "expr": "smile",
+    "dx": 0,
+    "ov": [
+     {
+      "k": "label",
+      "text": "ASYLUM",
+      "at": "asylum",
+      "y": 0.13,
+      "size": 130,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "IN AMERICA",
+      "at": "america",
+      "y": 0.22,
+      "size": 80,
+      "color": "cream",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m11",
+   "start": 35.89,
+   "end": 39.13,
+   "line": "For the first time, the West gets to look inside.",
+   "scene": "For the first time, the West looks inside",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -10
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "sr71",
+      "model": "mig25",
+      "x": 0.52,
+      "y": 0.44,
+      "s": 0.95,
+      "at": 0
+     },
+     {
+      "k": "text",
+      "s": "FOR THE FIRST TIME",
+      "x": 0.5,
+      "y": 0.13,
+      "at": 0,
+      "size": 74,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "THE WEST LOOKS INSIDE",
+      "x": 0.5,
+      "y": 0.66,
+      "at": "look",
+      "size": 56,
+      "color": "accent"
+     }
+    ],
+    "ov": [
+     {
+      "k": "mark",
+      "x": 0.6,
+      "y": 0.42,
+      "at": "look",
+      "color": "accent"
+     },
+     {
+      "k": "mark",
+      "x": 0.36,
+      "y": 0.41,
+      "at": "inside",
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m12",
+   "start": 39.13,
+   "end": 42.09,
+   "line": "And the super-fighter isn't what anyone expected.",
+   "scene": "The super-fighter isn't what anyone expected",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "THE \"SUPER-FIGHTER\"",
+      "at": 0.1,
+      "y": 0.34,
+      "size": 84,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "WAS NOT WHAT",
+      "at": "what",
+      "y": 0.44,
+      "size": 96,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "ANYONE EXPECTED",
+      "at": "anyone",
+      "y": 0.52,
+      "size": 96,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "qmark",
+      "at": "expected",
+      "x": 0.5,
+      "y": 0.67,
+      "size": 200,
+      "color": "accent"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m13",
+   "start": 42.09,
+   "end": 46.09,
+   "line": "It's built mostly from heavy steel, much of it welded by hand.",
+   "scene": "Heavy steel, welded by hand",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "impact",
+     "gain": -10
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 3.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "sr71",
+      "model": "mig25",
+      "x": 0.52,
+      "y": 0.42,
+      "s": 0.95,
+      "at": 0
+     },
+     {
+      "k": "text",
+      "s": "MOSTLY HEAVY STEEL",
+      "x": 0.5,
+      "y": 0.13,
+      "at": "steel",
+      "size": 78,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "WELDED BY HAND",
+      "x": 0.5,
+      "y": 0.64,
+      "at": "welded",
+      "size": 64,
+      "color": "warn",
+      "font": "title"
+     }
+    ],
+    "ov": [
+     {
+      "k": "mark",
+      "x": 0.42,
+      "y": 0.42,
+      "at": "welded",
+      "color": "warn"
+     },
+     {
+      "k": "mark",
+      "x": 0.62,
+      "y": 0.4,
+      "at": 3.0,
+      "color": "warn"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m14",
+   "start": 46.09,
+   "end": 49.21,
+   "line": "Its radar runs on vacuum tubes, like an old TV.",
+   "scene": "Radar runs on vacuum tubes, like an old TV",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.1,
+     "name": "hum",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "icon",
+      "name": "bulb",
+      "x": 0.5,
+      "y": 0.42,
+      "r": 150,
+      "at": "vacuum",
+      "color": "gold"
+     },
+     {
+      "k": "text",
+      "s": "ITS RADAR",
+      "x": 0.5,
+      "y": 0.13,
+      "at": 0,
+      "size": 70,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "VACUUM TUBES",
+      "x": 0.5,
+      "y": 0.2,
+      "at": "vacuum",
+      "size": 96,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "text",
+      "s": "LIKE AN OLD TV",
+      "x": 0.5,
+      "y": 0.68,
+      "at": "old",
+      "size": 60,
+      "color": "accent",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m15",
+   "start": 49.21,
+   "end": 53.21,
+   "line": "And pushing past its speed limits risked tearing its own engines apart.",
+   "scene": "Pushing past its speed limit tears the engines apart",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -8
+    },
+    {
+     "at": 1.9,
+     "name": "glitch",
+     "gain": -10
+    },
+    {
+     "at": 3.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "sky",
+    "mood": "night",
+    "noMoon": true,
+    "deckY": 1.1,
+    "sr": {
+     "model": "mig25",
+     "x": 0.35,
+     "x1": 0.6,
+     "y": 0.44,
+     "y1": 0.42,
+     "s": 0.85,
+     "burner": 1
+    },
+    "heat": "limits",
+    "speed": true,
+    "dots": 100,
+    "dotSpeed": 3200,
+    "cam": {
+     "z": [
+      1.0,
+      1.12
+     ]
+    },
+    "ov": [
+     {
+      "k": "label",
+      "text": "PAST THE LIMIT",
+      "at": "pushing",
+      "y": 0.13,
+      "size": 96,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "ENGINES TORN APART",
+      "at": "tearing",
+      "y": 0.66,
+      "size": 72,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "flash",
+      "at": "apart",
+      "color": "#ffb070",
+      "over": 0.35
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "m16",
+   "start": 53.21,
+   "end": 55.89,
+   "line": "It was never a super-fighter. It was a brute,",
+   "scene": "Never a super-fighter: a brute",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "impact",
+     "gain": -5
+    }
+   ],
+   "params": {
+    "tpl": "card",
+    "ov": [
+     {
+      "k": "label",
+      "text": "NEVER A",
+      "at": "never",
+      "y": 0.3,
+      "size": 90,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "SUPER-FIGHTER",
+      "at": "super-fighter",
+      "y": 0.39,
+      "size": 110,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "label",
+      "text": "A BRUTE",
+      "at": "brute",
+      "y": 0.55,
+      "size": 170,
+      "color": "warn",
+      "font": "title"
+     },
+     {
+      "k": "flash",
+      "at": "brute",
+      "color": "#ffe0a0",
+      "over": 0.3
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m17",
+   "start": 55.89,
+   "end": 59.03,
+   "line": "built to chase bombers fast, not to dogfight.",
+   "scene": "Built to chase bombers in a straight line, not dogfight",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 2.0,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 2.4,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "line",
+      "pts": [
+       [
+        0.05,
+        0.3
+       ],
+       [
+        0.95,
+        0.3
+       ]
+      ],
+      "at": 0,
+      "w": 4,
+      "color": "gold",
+      "dashed": true
+     },
+     {
+      "k": "sr71",
+      "model": "mig25",
+      "x": 0.12,
+      "x1": 0.75,
+      "y": 0.3,
+      "y1": 0.3,
+      "s": 0.35,
+      "burner": 1,
+      "at": 0,
+      "over": 1.8
+     },
+     {
+      "k": "text",
+      "s": "CHASE BOMBERS FAST",
+      "x": 0.5,
+      "y": 0.13,
+      "at": "chase",
+      "size": 72,
+      "color": "gold",
+      "font": "title"
+     },
+     {
+      "k": "path",
+      "pts": [
+       [
+        0.25,
+        0.48
+       ],
+       [
+        0.4,
+        0.38
+       ],
+       [
+        0.58,
+        0.44
+       ],
+       [
+        0.62,
+        0.56
+       ],
+       [
+        0.48,
+        0.6
+       ],
+       [
+        0.38,
+        0.52
+       ],
+       [
+        0.5,
+        0.42
+       ],
+       [
+        0.72,
+        0.46
+       ]
+      ],
+      "at": "not",
+      "over": 0.8,
+      "color": "accent",
+      "w": 5,
+      "dashed": true
+     },
+     {
+      "k": "x",
+      "x": 0.5,
+      "y": 0.5,
+      "at": "dogfight",
+      "r": 110
+     },
+     {
+      "k": "text",
+      "s": "NOT TO DOGFIGHT",
+      "x": 0.5,
+      "y": 0.66,
+      "at": "dogfight",
+      "size": 72,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": ""
+  },
+  {
+   "id": "m18",
+   "start": 59.03,
+   "end": 64.8,
+   "line": "Japan took it apart, shipped it back in crates, and sent the Soviets the bill.",
+   "scene": "Japan takes it apart, ships it back in crates, sends the bill",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 1.3,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.7,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 3.6,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "params": {
+    "tpl": "bp",
+    "items": [
+     {
+      "k": "box",
+      "x": 0.12,
+      "y": 0.3,
+      "w": 0.22,
+      "h": 0.11,
+      "at": "apart",
+      "label": "CRATE",
+      "color": "gold"
+     },
+     {
+      "k": "box",
+      "x": 0.39,
+      "y": 0.3,
+      "w": 0.22,
+      "h": 0.11,
+      "at": 1.0,
+      "label": "CRATE",
+      "color": "gold"
+     },
+     {
+      "k": "box",
+      "x": 0.66,
+      "y": 0.3,
+      "w": 0.22,
+      "h": 0.11,
+      "at": 1.2,
+      "label": "CRATE",
+      "color": "gold"
+     },
+     {
+      "k": "text",
+      "s": "SHIPPED BACK IN CRATES",
+      "x": 0.5,
+      "y": 0.16,
+      "at": "shipped",
+      "size": 64,
+      "color": "cream",
+      "font": "title"
+     },
+     {
+      "k": "paper",
+      "x": 0.5,
+      "y": 0.52,
+      "w": 0.55,
+      "h": 0.22,
+      "at": "sent",
+      "head": "THE BILL",
+      "sub": "TO: THE SOVIET UNION"
+     },
+     {
+      "k": "text",
+      "s": "...AND SENT THE BILL",
+      "x": 0.5,
+      "y": 0.68,
+      "at": "bill",
+      "size": 72,
+      "color": "warn",
+      "font": "title"
+     }
+    ]
+   },
+   "notes": "",
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   }
+  }
+ ],
+ "music": [],
+ "sfx": []
+}
