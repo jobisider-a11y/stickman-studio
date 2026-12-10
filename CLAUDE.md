@@ -7,6 +7,7 @@
 - Frame 1 must grab: motion + stakes + a bold on-screen text hook from the very first frame (no static shots, no fade-in from black). Door Short opened on a still door: 75% swiped away, 20 views. SR-71 opened on a missile chase: 24% swiped away, 1,300 views. Target: under 30% swipe-away. Tiger Short (jet firing + "HE SHOT HIMSELF DOWN" fully visible at frame 0, despite a date-first voice line): 21% swiped away, holding at 1,000 views.
 - Topics that work: famous aircraft, Cold War / military, records, "wait, what?" twists. Generic explainers (how X works) underperform.
 - The user approves each Short at full resolution (no half-res previews).
+- Cockpit: for any cockpit/flight-deck scene use the front-facing flight deck, growkaz-stickman-studio/projects/talkdown-short/scenes/sets/flightdeck.js (copy it into the new project's scenes/sets/). Call flightdeck(g, t, { warn, pax, z }): warn 0..1 amber alarm pulse, pax false hides the passenger. Pilots wear white shirts, epaulettes and headsets. Do not use the old side-view sets/cockpit.js or the yellow-cap PILOT outfit for new videos.
 - Centering: all on-screen text (headlines, tags, cards, captions) and the main subject must be horizontally centered on the frame (x = 50%, i.e. E.W / 2). Do not offset content left to dodge the right-side UI; keep it clear of the right-edge buttons by limiting width instead (centered text no wider than about 75% of the frame). Check centering on every test frame before rendering.
 
 ## Long-form
