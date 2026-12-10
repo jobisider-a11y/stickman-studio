@@ -53,6 +53,8 @@ Would you stay calm on the mic? 👇
 **Video:** projects/mig25-short/build/review_ch1.mp4 · **Cover (TikTok/Reels):** projects/mig25-thumb/out/thumbnail.png
 
 **Title (pick one)**
+- He Stole the Soviets' "Super-Fighter"… It Wasn't What Anyone Expected ✈️ #shorts (recommended)
+- He Flew a Secret Soviet Jet to Japan. Then the West Looked Inside ✈️🇯🇵 #shorts
 - He Stole a Secret Soviet Jet and Flew It to Japan ✈️🇯🇵 #shorts
 - The Soviet "Super-Fighter" Wasn't What Anyone Expected #shorts
 - This Pilot Stole the USSR's Most Secret Jet #shorts
