@@ -1,50 +1,34 @@
-# Talk-Down Short: revised visual guide
+# Talk-Down Short: FINAL production guide (approved by the user)
 
-Script: talkdown_elevenlabs.txt (193 words, ~65 s). Times below are estimates; final cuts snap to the real voiceover (talkdown.mp3).
+Script: talkdown_elevenlabs.txt (193 words, ~64-65 s, ElevenLabs "John"). Voiceover file: talkdown.mp3.
+Times are approximate; cuts snap to the real voiceover.
 
-## Visual rules (kept from the original guide, with notes)
-- 9:16, 1080x1920. Key action, diagrams and text sit between 15% and 78% of the height. The right 15% stays clear for YouTube's buttons. Captions sit at about 79% of the height.
-- Blue base (slate/aviation blue, off-white, ice-blue, muted gold) for calm, telemetry, the rules and the runway.
-- Amber/burnt-orange alert palette for panic, static, missed calls and the master warning.
-- A new visual beat every 3-4 s. Long sentences get split into two beats.
-- 2-5 bold words per graphic.
-- Subtle warm film grain over everything (added at the final render).
-- Frame 1 rule (channel): motion + stakes + bold text fully visible at frame 0.
+## 1. Master specs and safe zones
+- Canvas 1080 x 1920 (9:16), 30 fps.
+- Key visuals and callouts inside the 15%-75% vertical band; right 15% clear for Shorts UI; nothing in the caption strip just above the bottom 20%.
+- Blue telemetry base: calm setups, simulator tests, the three rules, the Florida landing.
+- Amber/orange alert shift: cockpit alarm pulse, panic overload, radio breakdown beats.
+- Subtle warm film/paper grain over the final render.
+- New visual meaning every 3-4 s; 2-5 bold words per graphic; motion starts on frame 1.
+- Ending: zero dead air, no fade-out, so replays loop into Beat 1.
 
-## Beats
-**Phase 1: Hook (0:00-0:10)**
-1. *"If both pilots passed out at thirty thousand feet..."* Cockpit: both pilots slumped with eyes closed, oxygen masks swaying, MASTER WARNING flashing, amber pulse, a shocked passenger grabbing the headset with radio waves rippling. Text from frame 0: **BOTH PILOTS ARE OUT** · 30,000 FT. *(Test frame 1.)*
-2. *"...using only a radio? It's called a talk-down."* Close-up of the passenger's shocked face; a radio-wave arc links them to a distant tower. Text: **A TALK-DOWN**.
-3. *"...the mistake that sinks most beginners has nothing to do with flying."* Controls with a check mark; a microphone with a question mark. Text: **IT'S NOT THE FLYING**.
-
-**Phase 2: Simulator tests (0:10-0:20)**
-4. *"In simulator tests, people with zero flight hours have tried it, coached over the radio."* Split card: simulator horizon on the left, radio waveform on the right. Badge: **0 FLIGHT HOURS**.
-5. *"Many struggle. Not because they can't push a button."* A hand presses a cockpit button cleanly. Check mark.
-6. *"Because under panic, they forget how to talk."* Shift to amber. A jagged PANIC pulse swallows a speech bubble.
-
-**Phase 3: Panic on the radio (0:20-0:31), amber**
-7. *"A controller says, 'Descend and maintain ten thousand, heading two-seven-zero.'"* ATC card: **DESCEND 10,000 | HDG 270**.
-8. *"The beginner keys the mic late, rambles, or freezes."* Scared, sweating face behind a jagged waveform; tags pop in on the words: **LATE** · **RAMBLING** · **FROZEN**. *(Test frame 2.)*
-9. *"Meanwhile, the plane keeps going, and nobody is flying it."* Outside view: the airliner sails on into the night. Text: **NOBODY IS FLYING IT**.
-
-**Phase 4: The three rules (0:31-0:45), snap back to blue**
-10. *"The people who pull it off follow three rules."* Clean blue card: **3 RULES**.
-11. *"One: listen before you key the mic."* Badge **LISTEN FIRST**: a pause icon, then a calm wave lights up.
-12. *"Two: keep it short. Who you are, where you are, what you need."* Badge **KEEP IT SHORT**: a tangled scribble collapses into three blocks, **WHO · WHERE · WHAT YOU NEED**.
-13. *"Three: fly the airplane first. Pilots have a saying: aviate, navigate, communicate."* Badge **FLY FIRST**: the aircraft is shown big and the mic small. Then **AVIATE → NAVIGATE → COMMUNICATE** stacks up 1-2-3.
-
-**Phase 5: It really happened (0:45-0:56)**
-14. *"It has happened for real. In twenty twenty-two..."* Card: **IT HAPPENED · 2022 · FLORIDA**.
-15. *"...a passenger with zero flight hours landed a small plane in Florida, talked down by a controller, one calm instruction at a time."* A small single-engine turboprop lines up on the runway centerline; a calm waveform links it to the control tower. Text: **0 HOURS → LANDED**.
-
-**Phase 6: Punchline + loop (0:56-1:05)**
-16. *"When everything goes wrong at thirty thousand feet, the most dangerous thing in the cockpit isn't the controls."* Back in the cockpit; the controls dim. Text: **NOT THE CONTROLS**.
-17. *"It's panic on the mic."* Final punch card: **PANIC ON THE MIC**, then a snap to **30,000 FT** so the loop lands on the opening hook.
-
-## Changes from the original guide
-- Timings re-based on the revised 65 s script (the original's 58 s was under the 60 s minimum).
-- Opening changed from a calm cruising airliner to the cockpit emergency (frame-1 rule).
-- The CRASH-rate beat was dropped (no source backs it); replaced by "many struggle".
-- The "altitude bleeding off" ticker became "nobody is flying it".
-- New beat: the real 2022 Florida talk-down (Cessna Caravan, Palm Beach).
-- New beat: "aviate, navigate, communicate".
+## 2. Beat-by-beat timeline (~65 s)
+| # | Time | Palette | Visual | Text |
+|---|---|---|---|---|
+| 1 | 0:00-0:04 | Blue + amber pulse | HOOK, frame 1: cockpit, both pilots slumped, oxygen masks swaying, enlarged passenger (red hoodie) grabbing the radio, pulsing cyan radio waves, flashing amber glow. No MASTER WARNING badge. | BOTH PILOTS ARE OUT / 30,000 FT |
+| 2 | 0:04-0:07 | Blue + amber pulse | Push-in on the passenger with the headset; radio-wave arc down to an ATC tower icon. | A TALK-DOWN |
+| 3 | 0:07-0:10 | Blue | Split: yoke/rudder icon crossed out next to a glowing microphone. | IT'S NOT THE FLYING |
+| 4 | 0:10-0:14 | Blue | Split telemetry card: sim cockpit view + ATC radar wave. | 0 FLIGHT HOURS |
+| 5 | 0:14-0:17 | Blue | Hand pressing a cockpit button cleanly, green/cyan check mark. | EASY TO PRESS |
+| 6 | 0:17-0:20 | Shift to amber | Background goes amber; jagged panic pulse swallows a speech bubble. | PANIC ON THE RADIO |
+| 7 | 0:20-0:24 | Amber | Top telemetry card with the instruction over an incoming radio wave. | ATC: DESCEND 10,000 \| HDG 270 |
+| 8 | 0:24-0:28 | Amber | Sweating, wide-eyed character behind a spiky erratic waveform (text above caption zone). | STATIC / OVERLAP, then LATE · RAMBLING · FROZEN |
+| 9 | 0:28-0:31 | Amber | Exterior: jet cruising steadily through clouds, unattended cockpit glow. | NOBODY IS FLYING IT |
+| 10 | 0:31-0:35 | Snap to blue | Rule 1: pause/ear icon lights before a steady cyan transmission wave. | 1. LISTEN FIRST |
+| 11 | 0:35-0:40 | Blue | Rule 2: three stacked blocks appear one by one with the voice. | 2. KEEP IT SHORT (WHO · WHERE · NEED) |
+| 12 | 0:40-0:45 | Blue | Rule 3: wing-level aircraft icon, then compass arrow, then radio wave. | 3. FLY FIRST (AVIATE → NAVIGATE → COMMUNICATE) |
+| 13 | 0:45-0:50 | Blue | Single-engine turboprop (Cessna Caravan silhouette) over the Florida coastline. | 2022 · FLORIDA |
+| 14 | 0:50-0:56 | Blue | Calm ATC glideslope line guiding the turboprop onto the runway centerline. | 0 HOURS → LANDED |
+| 15 | 0:56-1:00 | Blue | Cockpit throttle/yoke dimmed in the background. | NOT THE CONTROLS |
+| 16 | 1:00-1:04 | Blue + amber accent | Bold punch card with a sharp red/amber mic-waveform spike. | PANIC ON THE MIC |
+| 17 | 1:04-1:05 | Blue + amber pulse | Hard snap back to the 30,000 FT cockpit frame; no dead air. | 30,000 FT |
