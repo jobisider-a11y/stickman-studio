@@ -23,4 +23,5 @@
 ## Workflow
 - Save to GitHub (jobisider-a11y/stickman-studio) after every chapter or Short.
 - Rendered videos are not in git; tell the user to download them.
+- Repo size: after each push, check `git count-objects -vH` (size-pack). If it passes ~700 MB, remind the user they are nearing GitHub's ~1 GB recommended limit and suggest moving voiceover mp3s to Git LFS. Never commit a file over 50 MB.
 - Facts: accurate, hedged where uncertain; respectful tone for real accidents.
