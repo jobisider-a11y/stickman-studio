@@ -1,7 +1,7 @@
 # Where we left off (pick up here)
 
 ## In progress: MiG-25 Short ("The Stolen MiG-25")
-- Script: growkaz-stickman-studio/scripts/shorts-batch2/mig25_elevenlabs.txt (191 words, ~65 s). Status: written, **waiting on voiceover**.
+- Script: growkaz-stickman-studio/scripts/shorts-batch2/mig25_elevenlabs.txt (184 words + pauses, ~61-63 s; revised Dec 10). Status: written, **waiting on voiceover**.
 - Next step for the user: generate it in ElevenLabs (John, Multilingual v2, stability ~50%, similarity ~75%) and upload **mig25.mp3**.
 - Next steps for Claude once mig25.mp3 arrives:
   1. Copy to projects/mig25-short/input/voiceover.mp3, then run `python3 tools/transcribe.py --project projects/mig25-short --model small.en --lang en --script projects/mig25-short/input/script.txt`.
