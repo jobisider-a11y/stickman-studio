@@ -83,9 +83,12 @@ export function endScreen(g, t, o = {}) {
 export function captions(g, globalT, o = {}) {
   const words = E.words; if (!words.length) return; const { y = V(E.H - 150, E.H * 0.79), size = V(58, 74), max = 4, color = '#ffffff', hi = S().ui.gold } = o;
   let i = -1; for (let k = words.length - 1; k >= 0; k--) if (globalT >= words[k].start - 0.05) { if (globalT <= words[k].end + 0.35) i = k; break; } if (i < 0) return;
-  const st = Math.floor(i / max) * max, group = words.slice(st, st + max); const strs = group.map(w => w.word.trim().toUpperCase());
+  let st = Math.floor(i / max) * max, group = words.slice(st, st + max);
+  if (o.smart) {   // phrase groups that never cross a sentence end and stay short enough to read
+    if (captions._w !== words) { captions._w = words; captions._g = []; let a = 0, ch = 0; words.forEach((w, k) => { const n = w.word.trim().length; if (k > a && (k - a >= max || ch + n > 18)) { a = k; ch = 0; } captions._g[k] = a; ch += n + 1; if (/[.?!:]["”]?$/.test(w.word.trim())) { a = k + 1; ch = 0; } }); }
+    st = captions._g[i]; let en = st; while (en < words.length && captions._g[en] === st) en++; group = words.slice(st, en); } const strs = group.map(w => w.word.trim().toUpperCase());
   const w0 = strs.map(s => measure(g, s, size)).reduce((a, b) => a + b, 0) + size * 0.3 * (strs.length - 1);
-  const sz = size * Math.min(1, (E.W * 0.88) / w0);   // shrink long phrases to fit the frame
+  const sz = size * Math.min(1, (E.W * (o.smart ? 0.74 : 0.88)) / w0);   // shrink long phrases to fit the frame
   const gap = sz * 0.3, widths = strs.map(s => measure(g, s, sz)), total = widths.reduce((a, b) => a + b, 0) + gap * (strs.length - 1);
   let x = E.W / 2 - total / 2; strs.forEach((s, k) => { const cur = st + k === i; const pop = cur ? 1 + 0.08 * ease.out(prog(globalT, group[k].start, group[k].start + 0.12)) : 1; g.save(); g.translate(x + widths[k] / 2, y); g.scale(pop, pop); text(g, s, 0, 0, { size: sz, color: cur ? hi : color, stroke: sz * 0.16, strokeColor: 'rgba(0,0,0,.85)' }); g.restore(); x += widths[k] + gap; });
 }

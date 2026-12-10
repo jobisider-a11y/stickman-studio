@@ -4,13 +4,14 @@
 # usage: tools/render_chunked.sh PROJECT N FROM TO   (times in seconds)
 P=$1; N=$2; FROM=$3; TO=$4; B=projects/$P/build; mkdir -p $B/segs
 cd "$(dirname "$0")/.."
-read -r F0 F1 <<< "$(python3 -c "print(round($FROM*24), round($TO*24))")"
+FPS=$(python3 -c "import json;print(json.load(open('projects/$P/config.json')).get('fps',24))")
+read -r F0 F1 <<< "$(python3 -c "print(round($FROM*$FPS), round($TO*$FPS))")"
 k=0; f=$F0; : > $B/segs/ch${N}_list.txt
 while [ $f -lt $F1 ]; do
-  e=$((f+1440)); [ $e -gt $F1 ] && e=$F1
+  e=$((f+FPS*60)); [ $e -gt $F1 ] && e=$F1
   out=$B/segs/ch${N}_$(printf %03d $k).mp4
   if [ ! -s $out ]; then
-    a=$(python3 -c "print($f/24)"); b=$(python3 -c "print($e/24)")
+    a=$(python3 -c "print($f/$FPS)"); b=$(python3 -c "print($e/$FPS)")
     node render.mjs --project projects/$P --from $a --to $b --out $out.tmp.mp4 > $B/segs/ch${N}_$k.log 2>&1 && mv $out.tmp.mp4 $out
     [ -s $out ] || { echo "chunk $k failed"; exit 1; }
     echo "ch$N chunk $k done ($f-$e), errors: $(grep -c 'SHOT ERROR' $B/segs/ch${N}_$k.log)"

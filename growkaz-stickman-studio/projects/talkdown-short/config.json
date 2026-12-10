@@ -6,7 +6,7 @@
  "style": "arctic",
  "voiceover": "input/voiceover.mp3",
  "script": "input/script.txt",
- "duration": 66,
+ "duration": 68.62,
  "captions": true,
  "bars": null,
  "fadeIn": 0,
@@ -21,6 +21,7 @@
  "loudness": -14,
  "captionStyle": {
   "hi": "#3de0ff",
-  "size": 82
+  "size": 82,
+  "smart": true
  }
 }

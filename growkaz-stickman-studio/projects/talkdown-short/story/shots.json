@@ -1,12 +1,12 @@
 {
  "title": "The Talk-Down",
- "duration": 65.0,
+ "duration": 68.62,
  "shots": [
   {
    "id": "b01",
    "start": 0.0,
-   "end": 4.0,
-   "line": "",
+   "end": 6.26,
+   "line": "If both pilots passed out at thirty thousand feet, could someone from economy land the jet using only a radio?",
    "scene": "HOOK cockpit: pilots out, passenger on radio",
    "bars": null,
    "in": {
@@ -33,9 +33,9 @@
   },
   {
    "id": "b02",
-   "start": 4.0,
-   "end": 7.0,
-   "line": "",
+   "start": 6.26,
+   "end": 7.94,
+   "line": "It's called a talk-down.",
    "scene": "push-in passenger + radio arc to tower",
    "bars": null,
    "in": {
@@ -62,9 +62,9 @@
   },
   {
    "id": "b03",
-   "start": 7.0,
-   "end": 10.0,
-   "line": "",
+   "start": 7.94,
+   "end": 11.88,
+   "line": "And the mistake that sinks most beginners has nothing to do with flying.",
    "scene": "yoke crossed out vs mic",
    "bars": null,
    "in": {
@@ -82,9 +82,9 @@
   },
   {
    "id": "b04",
-   "start": 10.0,
-   "end": 14.0,
-   "line": "",
+   "start": 11.88,
+   "end": 18.12,
+   "line": "In simulator tests, people with zero flight hours have tried it, coached over the radio. Many struggle.",
    "scene": "sim + radio split: 0 FLIGHT HOURS",
    "bars": null,
    "in": {
@@ -111,9 +111,9 @@
   },
   {
    "id": "b05",
-   "start": 14.0,
-   "end": 17.0,
-   "line": "",
+   "start": 18.12,
+   "end": 19.96,
+   "line": "Not because they can't push a button.",
    "scene": "button press + check",
    "bars": null,
    "in": {
@@ -136,9 +136,9 @@
   },
   {
    "id": "b06",
-   "start": 17.0,
-   "end": 20.0,
-   "line": "",
+   "start": 19.96,
+   "end": 22.9,
+   "line": "Because under panic, they forget how to talk.",
    "scene": "amber: panic swallows speech bubble",
    "bars": null,
    "in": {
@@ -161,9 +161,9 @@
   },
   {
    "id": "b07",
-   "start": 20.0,
-   "end": 24.0,
-   "line": "",
+   "start": 22.9,
+   "end": 27.22,
+   "line": "A controller says, \"Descend and maintain ten thousand, heading two-seven-zero.\"",
    "scene": "ATC card: DESCEND 10,000 | HDG 270",
    "bars": null,
    "in": {
@@ -185,9 +185,9 @@
   },
   {
    "id": "b08",
-   "start": 24.0,
-   "end": 28.0,
-   "line": "",
+   "start": 27.22,
+   "end": 31.26,
+   "line": "The beginner keys the mic late, rambles, or freezes.",
    "scene": "scared face, jagged waveform, LATE RAMBLING FROZEN",
    "bars": null,
    "in": {
@@ -220,9 +220,9 @@
   },
   {
    "id": "b09",
-   "start": 28.0,
-   "end": 31.0,
-   "line": "",
+   "start": 31.26,
+   "end": 34.78,
+   "line": "Meanwhile, the plane keeps going, and nobody is flying it.",
    "scene": "exterior jet, nobody flying",
    "bars": null,
    "in": {
@@ -244,9 +244,9 @@
   },
   {
    "id": "b10",
-   "start": 31.0,
-   "end": 35.0,
-   "line": "",
+   "start": 34.78,
+   "end": 40.16,
+   "line": "The people who pull it off follow three rules. One: listen before you key the mic.",
    "scene": "3 RULES -> 1 LISTEN FIRST",
    "bars": null,
    "in": {
@@ -269,9 +269,9 @@
   },
   {
    "id": "b11",
-   "start": 35.0,
-   "end": 40.0,
-   "line": "",
+   "start": 40.16,
+   "end": 44.54,
+   "line": "Two: keep it short. Who you are, where you are, what you need.",
    "scene": "2 KEEP IT SHORT: WHO WHERE NEED",
    "bars": null,
    "in": {
@@ -304,9 +304,9 @@
   },
   {
    "id": "b12",
-   "start": 40.0,
-   "end": 45.0,
-   "line": "",
+   "start": 44.54,
+   "end": 51.08,
+   "line": "Three: fly the airplane first. Pilots have a saying: aviate, navigate, communicate.",
    "scene": "3 FLY FIRST: aviate navigate communicate",
    "bars": null,
    "in": {
@@ -339,9 +339,9 @@
   },
   {
    "id": "b13",
-   "start": 45.0,
-   "end": 50.0,
-   "line": "",
+   "start": 51.08,
+   "end": 55.5,
+   "line": "It has happened for real. In twenty twenty-two, a passenger with zero flight hours",
    "scene": "2022 FLORIDA map + Caravan",
    "bars": null,
    "in": {
@@ -368,9 +368,9 @@
   },
   {
    "id": "b14",
-   "start": 50.0,
-   "end": 56.0,
-   "line": "",
+   "start": 55.5,
+   "end": 61.22,
+   "line": "landed a small plane in Florida, talked down by a controller, one calm instruction at a time.",
    "scene": "glideslope to centerline: 0 HOURS -> LANDED",
    "bars": null,
    "in": {
@@ -392,9 +392,9 @@
   },
   {
    "id": "b15",
-   "start": 56.0,
-   "end": 60.0,
-   "line": "",
+   "start": 61.22,
+   "end": 66.78,
+   "line": "When everything goes wrong at thirty thousand feet, the most dangerous thing in the cockpit isn't the controls.",
    "scene": "dimmed controls: NOT THE CONTROLS",
    "bars": null,
    "in": {
@@ -416,9 +416,9 @@
   },
   {
    "id": "b16",
-   "start": 60.0,
-   "end": 63.6,
-   "line": "",
+   "start": 66.78,
+   "end": 68.07,
+   "line": "It's panic on the mic.",
    "scene": "punch card: PANIC ON THE MIC",
    "bars": null,
    "in": {
@@ -436,8 +436,8 @@
   },
   {
    "id": "b17",
-   "start": 63.6,
-   "end": 65.0,
+   "start": 68.07,
+   "end": 68.62,
    "line": "",
    "scene": "snap back to cockpit (loops into b01)",
    "bars": null,
