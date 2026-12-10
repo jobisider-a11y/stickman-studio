@@ -5,7 +5,7 @@ export const BLUE = { bg: ['#05121f', '#0b2740', '#040d17'], line: 'rgba(154,242
 export const AMBER = { bg: ['#1a0702', '#5c2408', '#120501'], hot: '#ff8a1f', red: '#ff4a2a' };
 // word cue: seconds into the shot when `word` is spoken (after the shot starts), else a fraction of the shot
 export function cue(info, word, frac = 0.3) { if (word) { const w = wordTime(word, info.shot.start - 0.2); if (w != null && w - info.shot.start < info.dur + 0.3) return Math.max(0, w - info.shot.start); } return frac * info.dur; }
-export const pop = (t, a, d = 0.3) => ease.outBack(prog(t, a, a + d));
+export const pop = (t, a, d = 0.3) => { const p = prog(t, a, a + d); return p <= 0 ? 0 : ease.outBack(p); };
 export function bg(g, t, amber = 0) {
   g.fillStyle = linGrad(g, 0, 0, 0, E.H, BLUE.bg); g.fillRect(0, 0, E.W, E.H);
   for (let x = 0; x < E.W; x += 90) seg(g, [[x, 0], [x, E.H]], 1, BLUE.line); for (let y = 0; y < E.H; y += 90) seg(g, [[0, y], [E.W, y]], 1, BLUE.line);

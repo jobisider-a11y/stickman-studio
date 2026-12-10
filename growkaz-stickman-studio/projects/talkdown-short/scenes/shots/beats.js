@@ -82,6 +82,9 @@ reg('b11', (g, t, info) => { bg(g, t); rule(g, 2, 'KEEP IT SHORT', pop(t, cue(in
   [['WHO', 'who', 0.35], ['WHERE', 'where', 0.5], ['WHAT YOU NEED', 'need', 0.7]].forEach(([s, wd, fr], i) => { const k = pop(t, cue(info, wd, fr)); if (k <= 0) return; g.save(); g.translate(X(CX), Y(0.36 + i * 0.12)); g.scale(k, k); rr(g, -X(0.36), -60, X(0.72), 120, 22); g.fillStyle = 'rgba(14,42,66,.95)'; g.fill(); g.strokeStyle = BLUE.ice; g.lineWidth = 4; g.stroke(); text(g, s, 0, 4, { size: 64, color: '#ffffff', font: FONTS.title, weight: 700 }); g.restore(); }); });
 // 12 rule 3: FLY FIRST, AVIATE -> NAVIGATE -> COMMUNICATE
 reg('b12', (g, t, info) => { bg(g, t); rule(g, 3, 'FLY FIRST', pop(t, cue(info, 'fly', 0.1)));
+  { const av = cue(info, 'aviate', 0.55), a = 1 - clamp((t - av + 0.2) / 0.3); if (a > 0) { g.save(); g.globalAlpha = a; const cx = X(CX), cy = Y(0.48);
+    seg(g, [[X(0.06), cy + 40], [X(0.8), cy + 40]], 4, alpha(BLUE.ice, 0.5)); g.translate(cx, cy); g.rotate(0.28 * Math.cos(t * 2.2) * Math.exp(-t * 0.9)); planeIcon(g, 0, 0, 2.4, BLUE.gold); g.restore();
+    text(g, 'WINGS LEVEL', X(CX), Y(0.6), { size: 52, color: alpha(BLUE.text, 0.85 * a), font: FONTS.ui, weight: 900 }); } }
   [['AVIATE', 'aviate', 0.55, (x, y, k) => planeIcon(g, x, y, 1.0 * k, BLUE.gold)], ['NAVIGATE', 'navigate', 0.7, (x, y, k) => compass(g, x, y, 0.9 * k, BLUE.ice, Math.sin(t * 2) * 0.4)], ['COMMUNICATE', 'communicate', 0.85, (x, y, k) => wave(g, x - 90 * k, y, 180 * k, 30, t, { lw: 5 })]]
     .forEach(([s, wd, fr, icon], i) => { const k = pop(t, cue(info, wd, fr)), y = Y(0.37 + i * 0.13); if (k <= 0) return; icon(X(0.17), y, k); text(g, `${i + 1}. ${s}`, X(0.33), y + 4, { size: 66 * k, color: i === 0 ? BLUE.gold : '#ffffff', font: FONTS.title, weight: 700, align: 'left' }); if (i < 2) seg(g, [[X(0.17), y + 70], [X(0.17), y + Y(0.13) - 70]], 5, alpha(BLUE.ice, 0.5 * k)); }); });
 // 13 2022 · FLORIDA: stylised map, Bahamas -> Palm Beach track, Caravan
@@ -91,10 +94,16 @@ reg('b13', (g, t, info) => { g.fillStyle = linGrad(g, 0, 0, 0, E.H, ['#04121e', 
   const u = ease.inOut(clamp(t / info.dur)), px = lerp(X(0.8), X(0.53), u), py = lerp(Y(0.66), Y(0.6), u); g.save(); g.setLineDash([16, 12]); seg(g, [[X(0.8), Y(0.66)], [px, py]], 4, BLUE.ice); g.restore(); planeIcon(g, px, py, 0.4, '#ffffff');
   caravan(g, X(0.42), Y(0.28), 0.62, { t, pitch: 0.03 }); head(g, '2022 · FLORIDA', 0.17, 100, '#ffffff', pop(t, cue(info, 'twenty', 0.3))); });
 // 14 calm glideslope onto the centerline: 0 HOURS -> LANDED
-reg('b14', (g, t, info) => { bg(g, t); const vy = Y(0.5); poly(g, [[X(0.4), vy], [X(0.48), vy], [X(0.8), Y(0.74)], [X(0.08), Y(0.74)]], '#1c2a36'); for (let i = 0; i < 7; i++) { const a = i / 7, b = (i + 0.5) / 7, f = (u) => [lerp(X(0.44), X(0.44), u), lerp(vy, Y(0.74), u * u)]; seg(g, [f(a), f(b)], 4 + 10 * a, '#e8eef2'); }
-  const land = cue(info, 'instruction', 0.85), u = ease.out(clamp(t / Math.max(1, land))); g.save(); g.setLineDash([14, 12]); seg(g, [[X(0.06), Y(0.3)], [X(0.44), Y(0.66)]], 4, alpha('#4ade80', 0.8)); g.restore();
-  caravan(g, lerp(X(0.06), X(0.42), u), lerp(Y(0.3), Y(0.64), u), lerp(0.35, 0.6, u), { t, pitch: lerp(-0.25, 0.02, u) }); tower(g, X(0.78), Y(0.52), 0.55, BLUE.ice, t); wave(g, X(0.5), Y(0.4), X(0.24), 24, t, { lw: 4, color: '#4ade80' });
-  head(g, '0 HOURS', 0.17, 110, '#ffffff', pop(t, cue(info, 'zero', 0.15))); head(g, '→ LANDED', 0.245, 120, '#4ade80', pop(t, land), { glow: 'rgba(74,222,128,.4)' }); });
+reg('b14', (g, t, info) => { bg(g, t); const GY = Y(0.68), P0 = [X(0.02), Y(0.38)], TD = [X(0.4), GY], S = 0.6;
+  rr(g, X(0.3), GY - 4, X(0.8), 26, 4); g.fillStyle = '#1c2a36'; g.fill(); for (let x = X(0.3) + 14; x < X(0.36); x += 18) seg(g, [[x, GY + 2], [x, GY + 18]], 6, '#e8eef2');
+  for (let x = X(0.42); x < E.W; x += 90) seg(g, [[x, GY + 10], [x + 45, GY + 10]], 5, '#e8eef2'); seg(g, [[0, GY + 22], [E.W, GY + 22]], 3, alpha(BLUE.ice, 0.35));
+  g.save(); g.setLineDash([16, 12]); seg(g, [P0, TD], 5, alpha('#4ade80', 0.85)); g.restore(); circle(g, TD[0], TD[1], 10, '#4ade80'); glow(g, TD[0], TD[1], 60, '#4ade80', 0.35);
+  text(g, '3° GLIDE PATH', X(0.03), Y(0.62), { size: 34, color: alpha('#4ade80', 0.9), font: FONTS.ui, weight: 900, align: 'left' });
+  const land = cue(info, 'instruction', 0.75), u = ease.inOut(clamp(t / Math.max(1, land))), roll = ease.out(clamp((t - land) / 1.6));
+  const wx = u < 1 ? lerp(P0[0], TD[0], u) : TD[0] + roll * X(0.07), wy = u < 1 ? lerp(P0[1], TD[1], u) : GY, flare = clamp((u - 0.85) / 0.15);
+  caravan(g, wx - 40 * S, wy - 122 * S, S, { t, pitch: 0.02 + 0.06 * flare * (1 - roll) }); if (t > land && t < land + 0.5) glow(g, wx, GY, 80, '#ffffff', 0.4 * (1 - (t - land) / 0.5));
+  tower(g, X(0.76), GY - 4, 0.5, BLUE.ice, t); for (let k = 0; k < 3; k++) { const r = 30 + ((t * 70 + k * 40) % 120); g.strokeStyle = alpha('#4ade80', 0.9 * (1 - r / 150)); g.lineWidth = 5; g.beginPath(); g.arc(X(0.76), GY - 250, r, Math.PI * 0.75, Math.PI * 1.25); g.stroke(); }
+  head(g, '0 HOURS', 0.17, 110, '#ffffff', pop(t, cue(info, 'zero', 0))); head(g, '→ LANDED', 0.245, 120, '#4ade80', pop(t, land), { glow: 'rgba(74,222,128,.4)' }); });
 // 15 cockpit controls dimmed: NOT THE CONTROLS
 reg('b15', (g, t, info) => { cockpitScene(g, t, { empty: true, z: 1.1 }); veil(g, '#020810', 0.55); yoke(g, X(CX), Y(0.55), 1.6, alpha(BLUE.text, 0.35)); const k = pop(t, cue(info, 'controls', 0.7)); if (k > 0) bigX(g, X(CX), Y(0.55), 1.5 * k, alpha(AMBER.red, 0.85));
   head(g, 'NOT THE', 0.18, 100, '#ffffff', pop(t, cue(info, "isn't", 0.6))); head(g, 'CONTROLS', 0.255, 130, BLUE.gold, k); });
