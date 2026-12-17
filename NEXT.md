@@ -10,7 +10,16 @@
 - Backup option for Tiger: stronger opening line in scripts/shorts-batch2/tiger_hook_elevenlabs.txt (not needed so far).
 
 ## Ideas queue (Shorts)
-U-2 shoot-down (1960), X-15, Concorde. Long-form idea: Tenerife 1977.
+Aviation: U-2 shoot-down (1960), X-15, Concorde. Long-form idea: Tenerife 1977.
+Engineering (Dec 2026, channel now mixes in engineering):
+- Citicorp Center (1977-78): a question about wind on its corners led the engineer to find the tower could fail in a big storm; welders secretly reinforced it at night.
+- Tacoma Narrows Bridge (1940): "Galloping Gertie" twisted itself apart in moderate wind (no human deaths).
+- Mars Climate Orbiter (1999): a unit mix-up (pound-force vs newtons) lost a ~$125M spacecraft.
+- de Havilland Comet (1954): the first jetliner, and metal fatigue at its window and hatch corners (aviation + engineering crossover; respectful tone).
+- London Millennium Bridge (2000): opened, wobbled under walking crowds, closed in two days.
+- Leaning Tower of Pisa: saved by removing soil from under the high side.
+- Kansai Airport: an airport built on an artificial island that keeps sinking.
+(Check facts and hedge before scripting.)
 
 ## Notes
 - Rendered videos and covers are not in git. Re-render them from the projects if needed.
