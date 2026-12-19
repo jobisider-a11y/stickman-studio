@@ -1,7 +1,7 @@
 # Tacoma Narrows Short: animation & production guide (1080x1920, 9:16, 3-4 s beats)
 Source: user's script + guide (Dec 19 2026). User script: tacoma_user.txt.
 Voiceover: tacoma_elevenlabs.txt (upload as tacoma.mp3). 172 spoken words + ~2.9 s of breaks
-(about 59 s at John's ~185 wpm, which is under the 60 s floor; see Open questions).
+(about 59 s at John's ~185 wpm; user chose to keep it as is, Dec 19 2026).
 
 Safe zones: primary visuals and text inside the 15%-75% vertical band; keep clear of the right-edge
 Shorts UI by limiting width (centered, no wider than ~75%), not by offsetting (CLAUDE.md centering rule);

@@ -1,7 +1,7 @@
 # Where we left off (pick up here)
 
 ## In progress
-- Tacoma Narrows Short (prepped Dec 19 2026): user's script + guide saved in growkaz-stickman-studio/scripts/shorts-batch3/ (tacoma_user.txt, tacoma_elevenlabs.txt, tacoma_guide.md). Waiting on the voiceover (tacoma.mp3). Spoken length ~59 s, under the 60 s floor: confirm with the user before building. Needs a grain overlay + new engkit pieces (deck cross-section, wine glass, loop icon).
+- Tacoma Narrows Short (prepped Dec 19 2026): user's script + guide saved in growkaz-stickman-studio/scripts/shorts-batch3/ (tacoma_user.txt, tacoma_elevenlabs.txt, tacoma_guide.md). Waiting on the voiceover (tacoma.mp3). Spoken length ~59 s; user chose to keep the script as is (no added line). Needs a grain overlay + new engkit pieces (deck cross-section, wine glass, loop icon).
 - Citicorp Short v2: script + guide ready (citicorp_v2_*), not built yet, no voiceover yet.
 
 ## Done and posted / ready
