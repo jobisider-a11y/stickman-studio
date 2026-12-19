@@ -1,0 +1,13 @@
+Almost everyone gets taught the exact same explanation for why this bridge tore itself apart in nineteen forty.  And it's wrong.
+
+Four months after opening, the Tacoma Narrows Bridge started twisting wildly in a steady, forty-mile-per-hour wind—and collapsed into the water below.
+
+For decades, textbooks called it resonance, like an opera singer hitting the one perfect note to shatter a wine glass.
+
+But steady wind doesn't pulse like a musical note. What actually killed the bridge was a vicious feedback loop called aeroelastic flutter.
+
+Because the bridge deck was built super thin and solid, the wind couldn't pass through it. As the road tilted slightly, it caught the wind like a giant wing, creating lift that twisted it even further.
+
+The twist fed the wind. The wind fed the twist. Every cycle pumped more energy into the steel until it snapped.
+
+Today, modern suspension bridges use open trusses so wind passes right through. Because the scariest forces in engineering don't need a hurricane—just the wrong shape in a steady breeze.

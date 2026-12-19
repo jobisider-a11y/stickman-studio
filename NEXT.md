@@ -1,7 +1,8 @@
 # Where we left off (pick up here)
 
 ## In progress
-- Nothing. Pick the next Short from the ideas queue.
+- Tacoma Narrows Short (prepped Dec 19 2026): user's script + guide saved in growkaz-stickman-studio/scripts/shorts-batch3/ (tacoma_user.txt, tacoma_elevenlabs.txt, tacoma_guide.md). Waiting on the voiceover (tacoma.mp3). Spoken length ~59 s, under the 60 s floor: confirm with the user before building. Needs a grain overlay + new engkit pieces (deck cross-section, wine glass, loop icon).
+- Citicorp Short v2: script + guide ready (citicorp_v2_*), not built yet, no voiceover yet.
 
 ## Done and posted / ready
 - MiG-25 Short ("The Stolen MiG-25"): approved Dec 10, ready to post. Title chosen: "He Stole the Soviets' \"Super-Fighter\"… It Wasn't What Anyone Expected ✈️ #shorts". After posting, log the swipe-away rate in CLAUDE.md. 64.8 s. Upload kit: upload/shorts-batch2.md. Cover: projects/mig25-thumb/out/thumbnail.png (re-render with `tools/make_thumb.sh mig25-short mig25-thumb thumbs/mig25.js 2`). Template additions (mig25-short only): `sea` tpl takes `sr` (jet skimming waves), `runway` tpl takes `jet='mig25'`; cast BELENKO.
