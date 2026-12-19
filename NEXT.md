@@ -5,12 +5,10 @@
   Beats: scenes/shots/beats.js + story/build.py (cue words). Helpers: scenes/props/tkit.js (centred layout). Cover: projects/tacoma-thumb/out/thumbnail.png (thumbs/tacoma.js). Upload text: upload/shorts-batch3.md.
   Kit additions (kits/engkit.js): ribbonBridge (3/4 twisting suspension bridge with stress/snap/collapse), deckSection (solid girder vs open truss), flow (streamlines, block + vortices / pass), wineGlass, loopIcon, textbook.
   Engine: config.film (warm grain + flicker) in engine/player.js. Note: the Citicorp session added config.grade (grain/paper) at the same time; two grain options now exist, could merge later.
-- Citicorp Short ("The Skyscraper That Could Have Fallen"): voiceover in (68.3 s), 21 word-synced beats built in projects/citicorp-short.
-  Script: scripts/shorts-batch3/citicorp_v2_elevenlabs.txt (approved Dec 19). Full 1080p render: build/review_ch1.mp4 (not in git), waiting on user approval.
-  Beats: scenes/shots/beats.js + story/build.py (cue words). Props: scenes/props/citikit.js (Citicorp elevation with x-ray chevron braces, church, plan view + wind, brace joint welded/bolted/plated, hurricane, East Coast radar map with Ella's track, calendar, magazine, calc sheet, lock badge, load bar).
-  Engine additions: config.grade overrides (grain, paper, tint, vignette) + paper texture overlay in engine/player.js; captionStyle.gap in engine/ui2d.js; new SFX weld, creak, radar, stamp in audio/sfx.py.
 
 ## Done and posted / ready
+- Citicorp Short ("The Skyscraper That Could Have Fallen"): approved Dec 19 2026, ready to post. 68.8 s (voiceover 68.3 s). Video: projects/citicorp-short/build/review_ch1.mp4 (not in git, user downloads). Cover: projects/citicorp-thumb/out/thumbnail.png (thumbs/citicorp.js). Upload text: upload/shorts-batch3.md. After posting, log the swipe-away rate in CLAUDE.md.
+  Beats: scenes/shots/beats.js + story/build.py (cue words). Props: scenes/props/citikit.js. Engine: config.grade overrides (grain, paper, tint, vignette), captionStyle.gap; SFX weld, creak, radar, stamp.
 - MiG-25 Short ("The Stolen MiG-25"): approved Dec 10, ready to post. Title chosen: "He Stole the Soviets' \"Super-Fighter\"… It Wasn't What Anyone Expected ✈️ #shorts". After posting, log the swipe-away rate in CLAUDE.md. 64.8 s. Upload kit: upload/shorts-batch2.md. Cover: projects/mig25-thumb/out/thumbnail.png (re-render with `tools/make_thumb.sh mig25-short mig25-thumb thumbs/mig25.js 2`). Template additions (mig25-short only): `sea` tpl takes `sr` (jet skimming waves), `runway` tpl takes `jet='mig25'`; cast BELENKO.
 - Shorts batch 1: Gimli, Door, SR-71. Upload kit: upload/shorts-batch1.md.
 - Tiger Short ("The Fighter Jet That Shot Itself Down"): posted. 21% swiped away at 1,000 views. Upload kit: upload/shorts-batch2.md.
