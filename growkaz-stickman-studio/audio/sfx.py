@@ -295,6 +295,35 @@ def gunfire(dur=1.2, seed=31, pitch=1.0, **_):
     return normalize(reverb(x, 0.6, 0.12, seed), -1)
 
 
+@sfx("arc welding: crackling sizzle with bright pops", 1.6)
+def weld(dur=1.6, seed=36, **_):
+    n = secs(dur); r = rng(seed); x = hp(noise(n, seed), 2500) * 0.25 * (0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 11 * t_axis(n))))
+    for _k in range(int(dur * 90)):
+        a = int(r.integers(0, n - 400)); m = int(r.integers(60, 400)); x[a:a + m] += hp(noise(m, int(r.integers(1e6))), 1800) * np.exp(-np.arange(m) / (m / 4)) * r.random()
+    x += sine(120, n) * 0.05
+    return normalize(fade(stereo(x, 0, 0.4), 0.02, 0.15), -4)
+
+
+@sfx("steel groan / structure creak under load", 2.2)
+def creak(dur=2.2, seed=37, pitch=1.0, **_):
+    n = secs(dur); t = t_axis(n); f = (70 + 25 * np.sin(2 * np.pi * 0.7 * t) + 10 * lp(noise(n, seed), 3) * 8) * pitch
+    x = bp(osc("saw", f, n), 150, 1400) * np.sin(np.pi * np.linspace(0, 1, n)) ** 1.2 * (0.7 + 0.3 * np.sin(2 * np.pi * 9 * t))
+    x += lp(noise(n, seed + 1, "brown"), 120) * 0.4
+    return normalize(reverb(stereo(x, 0, 0.5), 2.0, 0.3, seed), -3)
+
+
+@sfx("radar sweep ping (sonar-like)", 1.4)
+def radar(dur=1.4, seed=38, pitch=1.0, **_):
+    n = secs(dur); x = sine(1250 * pitch, n) * expdec(n, 0.18) * 0.7 + sine(2500 * pitch, n) * expdec(n, 0.05) * 0.2
+    return normalize(reverb(delay(stereo(x), 0.22, 0.3), 1.8, 0.35, seed), -6)
+
+
+@sfx("rubber stamp thud on paper", 0.4)
+def stamp(dur=0.4, seed=39, **_):
+    n = secs(dur); x = _thump(n, 220, 70, 0.05, 0.5, seed) + bp(noise(n, seed), 300, 2500) * expdec(n, 0.02) * 0.8
+    return normalize(reverb(x, 0.4, 0.1, seed), -2)
+
+
 def make(name, **kw):
     if name not in LIB: raise KeyError(f"unknown sfx '{name}'. Available: {', '.join(LIB)}")
     k = {"dur": LIB[name]["dur"], **{a: b for a, b in kw.items() if b is not None}}

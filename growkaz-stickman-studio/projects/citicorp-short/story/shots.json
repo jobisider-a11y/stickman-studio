@@ -1,0 +1,668 @@
+{
+ "title": "The Skyscraper That Could Have Fallen",
+ "duration": 68.81,
+ "shots": [
+  {
+   "id": "b01",
+   "start": 0.0,
+   "end": 4.98,
+   "line": "A fifty-nine-story skyscraper in Manhattan had a hidden flaw that could bring it down.",
+   "scene": "HOOK: Citicorp swaying in a night storm, braces glowing",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "thunder",
+     "gain": -10
+    },
+    {
+     "at": 0.02,
+     "name": "glitch",
+     "gain": -14
+    },
+    {
+     "at": 0.3,
+     "name": "creak",
+     "gain": -14
+    },
+    {
+     "at": 2.7,
+     "name": "thunder",
+     "gain": -14
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "id": "b02",
+   "start": 4.98,
+   "end": 8.2,
+   "line": "And a student's question is what exposed it.",
+   "scene": "a student's question: ? pops",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.66,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "b03",
+   "start": 8.2,
+   "end": 12.6,
+   "line": "In nineteen seventy-eight, Citicorp Center looked like an engineering triumph,",
+   "scene": "1978 daytime: Citicorp Center, 915 ft, triumph",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.4,
+     "name": "shimmer",
+     "gain": -16
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b04",
+   "start": 12.6,
+   "end": 16.68,
+   "line": "balanced on four massive stilts so a church could keep its corner.",
+   "scene": "base zoom: stilts in the middle, church under the corner",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "ding",
+     "gain": -18
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b05",
+   "start": 16.68,
+   "end": 20.42,
+   "line": "The standard wind checks only looked at wind hitting the walls head-on.",
+   "scene": "plan view: head-on wind checks",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 2.7,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 2.85,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 3.0,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 3.15,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "b06",
+   "start": 20.42,
+   "end": 24.28,
+   "line": "Then a student asked about wind hitting the corners at an angle.",
+   "scene": "plan view: 45\u00b0 corner wind lights amber",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "riser",
+     "gain": -14
+    },
+    {
+     "at": 2.2,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 3.0,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b07",
+   "start": 24.28,
+   "end": 27.08,
+   "line": "When chief engineer William LeMessurier ran the math again,",
+   "scene": "LeMessurier at his desk re-runs the math",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.3,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "b08",
+   "start": 27.08,
+   "end": 30.68,
+   "line": "the load on some braces jumped by about forty percent.",
+   "scene": "brace load bar jumps ~40%",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "creak",
+     "gain": -10
+    },
+    {
+     "at": 2.3,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "b09",
+   "start": 30.68,
+   "end": 32.72,
+   "line": "Worse, during construction,",
+   "scene": "WORSE: steel frame during construction",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -14
+    },
+    {
+     "at": 1.0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b10",
+   "start": 32.72,
+   "end": 35.68,
+   "line": "critical brace joints had been bolted instead of welded,",
+   "scene": "joint close-up: WELDED -> BOLTED",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "creak",
+     "gain": -14
+    }
+   ],
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "b11",
+   "start": 35.68,
+   "end": 37.82,
+   "line": "a change made without him knowing.",
+   "scene": "change order stamped APPROVED, engineer not told",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stamp",
+     "gain": -6
+    },
+    {
+     "at": 0.7,
+     "name": "whoosh",
+     "gain": -18
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "b12",
+   "start": 37.82,
+   "end": 41.34,
+   "line": "By his own estimate, a storm strong enough to bring it down could come about",
+   "scene": "storm: overloaded joints flash, tower sways",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "thunder",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "creak",
+     "gain": -8
+    },
+    {
+     "at": 2.5,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  },
+  {
+   "id": "b13",
+   "start": 41.34,
+   "end": 43.78,
+   "line": "once every sixteen years.",
+   "scene": "calendar flips to 16",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "counter",
+     "gain": -14
+    },
+    {
+     "at": 1.3,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "b14",
+   "start": 43.78,
+   "end": 45.96,
+   "line": "Nobody called a citywide panic.",
+   "scene": "normal morning street: no citywide panic",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "city",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b15",
+   "start": 45.96,
+   "end": 51.26,
+   "line": "Instead, crews worked through the night, welding thick steel plates over about two hundred joints,",
+   "scene": "night shift: plates welded over ~200 joints",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "weld",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "weld",
+     "gain": -8
+    },
+    {
+     "at": 3.3,
+     "name": "weld",
+     "gain": -10
+    },
+    {
+     "at": 4.6,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b16",
+   "start": 51.26,
+   "end": 53.76,
+   "line": "while Hurricane Ella headed up the coast.",
+   "scene": "radar map: Hurricane Ella heads up the coast",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "radar",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "riser",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "radar",
+     "gain": -12
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b17",
+   "start": 53.76,
+   "end": 56.24,
+   "line": "The fix held. The storm turned out to sea.",
+   "scene": "the fix held, Ella turns out to sea",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.25,
+     "name": "ding",
+     "gain": -10
+    },
+    {
+     "at": 1.5,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "b18",
+   "start": 56.24,
+   "end": 60.76,
+   "line": "And the public didn't learn the full story for seventeen years.",
+   "scene": "years tick 1978 -> 1995, the story comes out",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "counter",
+     "gain": -14
+    },
+    {
+     "at": 2.4,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "b19",
+   "start": 60.76,
+   "end": 64.62,
+   "line": "The scariest engineering failures aren't always bad math on paper.",
+   "scene": "the math checked out",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "params": {},
+   "notes": ""
+  },
+  {
+   "id": "b20",
+   "start": 64.62,
+   "end": 68.01,
+   "line": "They're the assumptions nobody checks until it's almost too late.",
+   "scene": "assumption note turns red -> CHECK YOUR ASSUMPTIONS",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -14
+    },
+    {
+     "at": 1.3,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 3.0,
+     "name": "stinger",
+     "gain": -14
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   }
+  },
+  {
+   "id": "b21",
+   "start": 68.01,
+   "end": 68.81,
+   "line": "",
+   "scene": "snap back to the storm hook (loops into b01)",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "thunder",
+     "gain": -12
+    }
+   ],
+   "params": {},
+   "notes": "",
+   "amb": {
+    "name": "rain",
+    "gain": -22
+   }
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

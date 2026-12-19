@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 4.68,
+  "text": "A fifty-nine-story skyscraper in Manhattan had a hidden flaw that could bring it down."
+ },
+ {
+  "i": 1,
+  "start": 5.08,
+  "end": 7.72,
+  "text": "And a student's question is what exposed it."
+ },
+ {
+  "i": 2,
+  "start": 8.3,
+  "end": 16.24,
+  "text": "In nineteen seventy-eight, Citicorp Center looked like an engineering triumph, balanced on four massive stilts so a church could keep its corner."
+ },
+ {
+  "i": 3,
+  "start": 16.78,
+  "end": 20.52,
+  "text": "The standard wind checks only looked at wind hitting the walls head-on."
+ },
+ {
+  "i": 4,
+  "start": 20.52,
+  "end": 23.88,
+  "text": "Then a student asked about wind hitting the corners at an angle."
+ },
+ {
+  "i": 5,
+  "start": 24.38,
+  "end": 30.78,
+  "text": "When chief engineer William LeMessurier ran the math again, the load on some braces jumped by about forty percent."
+ },
+ {
+  "i": 6,
+  "start": 30.78,
+  "end": 37.42,
+  "text": "Worse, during construction, critical brace joints had been bolted instead of welded, a change made without him knowing."
+ },
+ {
+  "i": 7,
+  "start": 37.92,
+  "end": 43.2,
+  "text": "By his own estimate, a storm strong enough to bring it down could come about once every sixteen years."
+ },
+ {
+  "i": 8,
+  "start": 43.88,
+  "end": 45.54,
+  "text": "Nobody called a citywide panic."
+ },
+ {
+  "i": 9,
+  "start": 46.06,
+  "end": 53.4,
+  "text": "Instead, crews worked through the night, welding thick steel plates over about two hundred joints, while Hurricane Ella headed up the coast."
+ },
+ {
+  "i": 10,
+  "start": 53.86,
+  "end": 54.58,
+  "text": "The fix held."
+ },
+ {
+  "i": 11,
+  "start": 54.94,
+  "end": 56.34,
+  "text": "The storm turned out to sea."
+ },
+ {
+  "i": 12,
+  "start": 56.34,
+  "end": 60.16,
+  "text": "And the public didn't learn the full story for seventeen years."
+ },
+ {
+  "i": 13,
+  "start": 60.86,
+  "end": 64.2,
+  "text": "The scariest engineering failures aren't always bad math on paper."
+ },
+ {
+  "i": 14,
+  "start": 64.72,
+  "end": 67.96,
+  "text": "They're the assumptions nobody checks until it's almost too late."
+ }
+]

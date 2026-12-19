@@ -1,8 +1,11 @@
 # Where we left off (pick up here)
 
 ## In progress
-- Tacoma Narrows Short (prepped Dec 19 2026): user's script + guide saved in growkaz-stickman-studio/scripts/shorts-batch3/ (tacoma_user.txt, tacoma_elevenlabs.txt, tacoma_guide.md). Waiting on the voiceover (tacoma.mp3). Spoken length ~59 s; user chose to keep the script as is (no added line). Needs a grain overlay + new engkit pieces (deck cross-section, wine glass, loop icon).
-- Citicorp Short v2: script + guide ready (citicorp_v2_*), not built yet, no voiceover yet.
+- Tacoma Narrows Short (prepped Dec 19 2026): user's script + guide saved in growkaz-stickman-studio/scripts/shorts-batch3/ (tacoma_user.txt, tacoma_elevenlabs.txt, tacoma_guide.md). Waiting on the voiceover (tacoma.mp3). Spoken length ~59 s; user chose to keep the script as is (no added line). Grain/paper overlay now exists (config.grade, see Citicorp). Needs new engkit pieces (deck cross-section, wine glass, loop icon).
+- Citicorp Short ("The Skyscraper That Could Have Fallen"): voiceover in (68.3 s), 21 word-synced beats built in projects/citicorp-short.
+  Script: scripts/shorts-batch3/citicorp_v2_elevenlabs.txt (approved Dec 19). Full 1080p render: build/review_ch1.mp4 (not in git), waiting on user approval.
+  Beats: scenes/shots/beats.js + story/build.py (cue words). Props: scenes/props/citikit.js (Citicorp elevation with x-ray chevron braces, church, plan view + wind, brace joint welded/bolted/plated, hurricane, East Coast radar map with Ella's track, calendar, magazine, calc sheet, lock badge, load bar).
+  Engine additions: config.grade overrides (grain, paper, tint, vignette) + paper texture overlay in engine/player.js; captionStyle.gap in engine/ui2d.js; new SFX weld, creak, radar, stamp in audio/sfx.py.
 
 ## Done and posted / ready
 - MiG-25 Short ("The Stolen MiG-25"): approved Dec 10, ready to post. Title chosen: "He Stole the Soviets' \"Super-Fighter\"… It Wasn't What Anyone Expected ✈️ #shorts". After posting, log the swipe-away rate in CLAUDE.md. 64.8 s. Upload kit: upload/shorts-batch2.md. Cover: projects/mig25-thumb/out/thumbnail.png (re-render with `tools/make_thumb.sh mig25-short mig25-thumb thumbs/mig25.js 2`). Template additions (mig25-short only): `sea` tpl takes `sr` (jet skimming waves), `runway` tpl takes `jet='mig25'`; cast BELENKO.

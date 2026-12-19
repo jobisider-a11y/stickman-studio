@@ -1,0 +1,15 @@
+[00:00.00 -> 00:04.68] A fifty-nine-story skyscraper in Manhattan had a hidden flaw that could bring it down.
+[00:05.08 -> 00:07.72] And a student's question is what exposed it.
+[00:08.30 -> 00:16.24] In nineteen seventy-eight, Citicorp Center looked like an engineering triumph, balanced on four massive stilts so a church could keep its corner.
+[00:16.78 -> 00:20.52] The standard wind checks only looked at wind hitting the walls head-on.
+[00:20.52 -> 00:23.88] Then a student asked about wind hitting the corners at an angle.
+[00:24.38 -> 00:30.78] When chief engineer William LeMessurier ran the math again, the load on some braces jumped by about forty percent.
+[00:30.78 -> 00:37.42] Worse, during construction, critical brace joints had been bolted instead of welded, a change made without him knowing.
+[00:37.92 -> 00:43.20] By his own estimate, a storm strong enough to bring it down could come about once every sixteen years.
+[00:43.88 -> 00:45.54] Nobody called a citywide panic.
+[00:46.06 -> 00:53.40] Instead, crews worked through the night, welding thick steel plates over about two hundred joints, while Hurricane Ella headed up the coast.
+[00:53.86 -> 00:54.58] The fix held.
+[00:54.94 -> 00:56.34] The storm turned out to sea.
+[00:56.34 -> 01:00.16] And the public didn't learn the full story for seventeen years.
+[01:00.86 -> 01:04.20] The scariest engineering failures aren't always bad math on paper.
+[01:04.72 -> 01:07.96] They're the assumptions nobody checks until it's almost too late.

@@ -1,0 +1,960 @@
+{
+ "source": "whisper:small.en+script",
+ "words": [
+  {
+   "word": "A",
+   "start": 0.0,
+   "end": 0.24
+  },
+  {
+   "word": "fifty-nine-story",
+   "start": 0.24,
+   "end": 1.1
+  },
+  {
+   "word": "skyscraper",
+   "start": 1.1,
+   "end": 1.74
+  },
+  {
+   "word": "in",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "word": "Manhattan",
+   "start": 1.92,
+   "end": 2.34
+  },
+  {
+   "word": "had",
+   "start": 2.34,
+   "end": 2.74
+  },
+  {
+   "word": "a",
+   "start": 2.74,
+   "end": 2.9
+  },
+  {
+   "word": "hidden",
+   "start": 2.9,
+   "end": 3.14
+  },
+  {
+   "word": "flaw",
+   "start": 3.14,
+   "end": 3.58
+  },
+  {
+   "word": "that",
+   "start": 3.58,
+   "end": 3.82
+  },
+  {
+   "word": "could",
+   "start": 3.82,
+   "end": 3.98
+  },
+  {
+   "word": "bring",
+   "start": 3.98,
+   "end": 4.16
+  },
+  {
+   "word": "it",
+   "start": 4.16,
+   "end": 4.32
+  },
+  {
+   "word": "down.",
+   "start": 4.32,
+   "end": 4.68
+  },
+  {
+   "word": "And",
+   "start": 5.08,
+   "end": 5.22
+  },
+  {
+   "word": "a",
+   "start": 5.22,
+   "end": 5.32
+  },
+  {
+   "word": "student's",
+   "start": 5.32,
+   "end": 5.74
+  },
+  {
+   "word": "question",
+   "start": 5.74,
+   "end": 6.14
+  },
+  {
+   "word": "is",
+   "start": 6.14,
+   "end": 6.52
+  },
+  {
+   "word": "what",
+   "start": 6.52,
+   "end": 6.8
+  },
+  {
+   "word": "exposed",
+   "start": 6.8,
+   "end": 7.34
+  },
+  {
+   "word": "it.",
+   "start": 7.34,
+   "end": 7.72
+  },
+  {
+   "word": "In",
+   "start": 8.3,
+   "end": 8.4
+  },
+  {
+   "word": "nineteen",
+   "start": 8.4,
+   "end": 9.01
+  },
+  {
+   "word": "seventy-eight,",
+   "start": 9.01,
+   "end": 9.62
+  },
+  {
+   "word": "Citicorp",
+   "start": 9.62,
+   "end": 9.96
+  },
+  {
+   "word": "Center",
+   "start": 9.96,
+   "end": 10.24
+  },
+  {
+   "word": "looked",
+   "start": 10.24,
+   "end": 10.64
+  },
+  {
+   "word": "like",
+   "start": 10.64,
+   "end": 10.92
+  },
+  {
+   "word": "an",
+   "start": 10.92,
+   "end": 11.08
+  },
+  {
+   "word": "engineering",
+   "start": 11.08,
+   "end": 11.66
+  },
+  {
+   "word": "triumph,",
+   "start": 11.66,
+   "end": 12.38
+  },
+  {
+   "word": "balanced",
+   "start": 12.7,
+   "end": 13.06
+  },
+  {
+   "word": "on",
+   "start": 13.06,
+   "end": 13.32
+  },
+  {
+   "word": "four",
+   "start": 13.32,
+   "end": 13.7
+  },
+  {
+   "word": "massive",
+   "start": 13.7,
+   "end": 14.2
+  },
+  {
+   "word": "stilts",
+   "start": 14.2,
+   "end": 14.64
+  },
+  {
+   "word": "so",
+   "start": 14.64,
+   "end": 14.94
+  },
+  {
+   "word": "a",
+   "start": 14.94,
+   "end": 15.08
+  },
+  {
+   "word": "church",
+   "start": 15.08,
+   "end": 15.32
+  },
+  {
+   "word": "could",
+   "start": 15.32,
+   "end": 15.56
+  },
+  {
+   "word": "keep",
+   "start": 15.56,
+   "end": 15.74
+  },
+  {
+   "word": "its",
+   "start": 15.74,
+   "end": 15.92
+  },
+  {
+   "word": "corner.",
+   "start": 15.92,
+   "end": 16.24
+  },
+  {
+   "word": "The",
+   "start": 16.78,
+   "end": 16.92
+  },
+  {
+   "word": "standard",
+   "start": 16.92,
+   "end": 17.28
+  },
+  {
+   "word": "wind",
+   "start": 17.28,
+   "end": 17.52
+  },
+  {
+   "word": "checks",
+   "start": 17.52,
+   "end": 17.8
+  },
+  {
+   "word": "only",
+   "start": 17.8,
+   "end": 18.14
+  },
+  {
+   "word": "looked",
+   "start": 18.14,
+   "end": 18.4
+  },
+  {
+   "word": "at",
+   "start": 18.4,
+   "end": 18.56
+  },
+  {
+   "word": "wind",
+   "start": 18.56,
+   "end": 18.78
+  },
+  {
+   "word": "hitting",
+   "start": 18.78,
+   "end": 19.04
+  },
+  {
+   "word": "the",
+   "start": 19.04,
+   "end": 19.22
+  },
+  {
+   "word": "walls",
+   "start": 19.22,
+   "end": 19.46
+  },
+  {
+   "word": "head-on.",
+   "start": 19.46,
+   "end": 20.52
+  },
+  {
+   "word": "Then",
+   "start": 20.52,
+   "end": 20.8
+  },
+  {
+   "word": "a",
+   "start": 21.04,
+   "end": 21.12
+  },
+  {
+   "word": "student",
+   "start": 21.12,
+   "end": 21.38
+  },
+  {
+   "word": "asked",
+   "start": 21.38,
+   "end": 21.72
+  },
+  {
+   "word": "about",
+   "start": 21.72,
+   "end": 22.0
+  },
+  {
+   "word": "wind",
+   "start": 22.0,
+   "end": 22.28
+  },
+  {
+   "word": "hitting",
+   "start": 22.28,
+   "end": 22.52
+  },
+  {
+   "word": "the",
+   "start": 22.52,
+   "end": 22.72
+  },
+  {
+   "word": "corners",
+   "start": 22.72,
+   "end": 23.08
+  },
+  {
+   "word": "at",
+   "start": 23.08,
+   "end": 23.32
+  },
+  {
+   "word": "an",
+   "start": 23.32,
+   "end": 23.5
+  },
+  {
+   "word": "angle.",
+   "start": 23.5,
+   "end": 23.88
+  },
+  {
+   "word": "When",
+   "start": 24.38,
+   "end": 24.5
+  },
+  {
+   "word": "chief",
+   "start": 24.5,
+   "end": 24.72
+  },
+  {
+   "word": "engineer",
+   "start": 24.72,
+   "end": 25.18
+  },
+  {
+   "word": "William",
+   "start": 25.18,
+   "end": 25.56
+  },
+  {
+   "word": "LeMessurier",
+   "start": 25.56,
+   "end": 26.18
+  },
+  {
+   "word": "ran",
+   "start": 26.18,
+   "end": 26.46
+  },
+  {
+   "word": "the",
+   "start": 26.46,
+   "end": 26.62
+  },
+  {
+   "word": "math",
+   "start": 26.62,
+   "end": 26.78
+  },
+  {
+   "word": "again,",
+   "start": 26.78,
+   "end": 27.18
+  },
+  {
+   "word": "the",
+   "start": 27.18,
+   "end": 27.6
+  },
+  {
+   "word": "load",
+   "start": 27.6,
+   "end": 27.84
+  },
+  {
+   "word": "on",
+   "start": 27.84,
+   "end": 28.0
+  },
+  {
+   "word": "some",
+   "start": 28.0,
+   "end": 28.26
+  },
+  {
+   "word": "braces",
+   "start": 28.26,
+   "end": 28.56
+  },
+  {
+   "word": "jumped",
+   "start": 28.56,
+   "end": 28.98
+  },
+  {
+   "word": "by",
+   "start": 28.98,
+   "end": 29.26
+  },
+  {
+   "word": "about",
+   "start": 29.26,
+   "end": 29.46
+  },
+  {
+   "word": "forty",
+   "start": 29.46,
+   "end": 30.12
+  },
+  {
+   "word": "percent.",
+   "start": 30.12,
+   "end": 30.78
+  },
+  {
+   "word": "Worse,",
+   "start": 30.78,
+   "end": 31.28
+  },
+  {
+   "word": "during",
+   "start": 31.66,
+   "end": 31.82
+  },
+  {
+   "word": "construction,",
+   "start": 31.82,
+   "end": 32.4
+  },
+  {
+   "word": "critical",
+   "start": 32.82,
+   "end": 33.06
+  },
+  {
+   "word": "brace",
+   "start": 33.06,
+   "end": 33.38
+  },
+  {
+   "word": "joints",
+   "start": 33.38,
+   "end": 33.62
+  },
+  {
+   "word": "had",
+   "start": 33.62,
+   "end": 33.84
+  },
+  {
+   "word": "been",
+   "start": 33.84,
+   "end": 34.0
+  },
+  {
+   "word": "bolted",
+   "start": 34.0,
+   "end": 34.42
+  },
+  {
+   "word": "instead",
+   "start": 34.42,
+   "end": 34.88
+  },
+  {
+   "word": "of",
+   "start": 34.88,
+   "end": 35.06
+  },
+  {
+   "word": "welded,",
+   "start": 35.06,
+   "end": 35.56
+  },
+  {
+   "word": "a",
+   "start": 35.78,
+   "end": 35.88
+  },
+  {
+   "word": "change",
+   "start": 35.88,
+   "end": 36.18
+  },
+  {
+   "word": "made",
+   "start": 36.18,
+   "end": 36.46
+  },
+  {
+   "word": "without",
+   "start": 36.46,
+   "end": 36.82
+  },
+  {
+   "word": "him",
+   "start": 36.82,
+   "end": 37.04
+  },
+  {
+   "word": "knowing.",
+   "start": 37.04,
+   "end": 37.42
+  },
+  {
+   "word": "By",
+   "start": 37.92,
+   "end": 38.06
+  },
+  {
+   "word": "his",
+   "start": 38.06,
+   "end": 38.22
+  },
+  {
+   "word": "own",
+   "start": 38.22,
+   "end": 38.42
+  },
+  {
+   "word": "estimate,",
+   "start": 38.42,
+   "end": 38.84
+  },
+  {
+   "word": "a",
+   "start": 39.1,
+   "end": 39.22
+  },
+  {
+   "word": "storm",
+   "start": 39.22,
+   "end": 39.5
+  },
+  {
+   "word": "strong",
+   "start": 39.5,
+   "end": 39.84
+  },
+  {
+   "word": "enough",
+   "start": 39.84,
+   "end": 40.02
+  },
+  {
+   "word": "to",
+   "start": 40.02,
+   "end": 40.2
+  },
+  {
+   "word": "bring",
+   "start": 40.2,
+   "end": 40.34
+  },
+  {
+   "word": "it",
+   "start": 40.34,
+   "end": 40.5
+  },
+  {
+   "word": "down",
+   "start": 40.5,
+   "end": 40.74
+  },
+  {
+   "word": "could",
+   "start": 40.74,
+   "end": 40.98
+  },
+  {
+   "word": "come",
+   "start": 40.98,
+   "end": 41.18
+  },
+  {
+   "word": "about",
+   "start": 41.18,
+   "end": 41.44
+  },
+  {
+   "word": "once",
+   "start": 41.44,
+   "end": 41.74
+  },
+  {
+   "word": "every",
+   "start": 41.74,
+   "end": 42.08
+  },
+  {
+   "word": "sixteen",
+   "start": 42.08,
+   "end": 42.7
+  },
+  {
+   "word": "years.",
+   "start": 42.7,
+   "end": 43.2
+  },
+  {
+   "word": "Nobody",
+   "start": 43.88,
+   "end": 44.14
+  },
+  {
+   "word": "called",
+   "start": 44.14,
+   "end": 44.44
+  },
+  {
+   "word": "a",
+   "start": 44.44,
+   "end": 44.64
+  },
+  {
+   "word": "citywide",
+   "start": 44.64,
+   "end": 45.08
+  },
+  {
+   "word": "panic.",
+   "start": 45.08,
+   "end": 45.54
+  },
+  {
+   "word": "Instead,",
+   "start": 46.06,
+   "end": 46.46
+  },
+  {
+   "word": "crews",
+   "start": 46.88,
+   "end": 46.98
+  },
+  {
+   "word": "worked",
+   "start": 46.98,
+   "end": 47.32
+  },
+  {
+   "word": "through",
+   "start": 47.32,
+   "end": 47.62
+  },
+  {
+   "word": "the",
+   "start": 47.62,
+   "end": 47.78
+  },
+  {
+   "word": "night,",
+   "start": 47.78,
+   "end": 48.02
+  },
+  {
+   "word": "welding",
+   "start": 48.22,
+   "end": 48.5
+  },
+  {
+   "word": "thick",
+   "start": 48.5,
+   "end": 48.84
+  },
+  {
+   "word": "steel",
+   "start": 48.84,
+   "end": 49.18
+  },
+  {
+   "word": "plates",
+   "start": 49.18,
+   "end": 49.5
+  },
+  {
+   "word": "over",
+   "start": 49.5,
+   "end": 49.8
+  },
+  {
+   "word": "about",
+   "start": 49.8,
+   "end": 50.04
+  },
+  {
+   "word": "two",
+   "start": 50.04,
+   "end": 50.36
+  },
+  {
+   "word": "hundred",
+   "start": 50.36,
+   "end": 50.68
+  },
+  {
+   "word": "joints,",
+   "start": 50.68,
+   "end": 51.36
+  },
+  {
+   "word": "while",
+   "start": 51.36,
+   "end": 51.7
+  },
+  {
+   "word": "Hurricane",
+   "start": 51.7,
+   "end": 52.12
+  },
+  {
+   "word": "Ella",
+   "start": 52.12,
+   "end": 52.54
+  },
+  {
+   "word": "headed",
+   "start": 52.54,
+   "end": 52.78
+  },
+  {
+   "word": "up",
+   "start": 52.78,
+   "end": 52.98
+  },
+  {
+   "word": "the",
+   "start": 52.98,
+   "end": 53.16
+  },
+  {
+   "word": "coast.",
+   "start": 53.16,
+   "end": 53.4
+  },
+  {
+   "word": "The",
+   "start": 53.86,
+   "end": 54.08
+  },
+  {
+   "word": "fix",
+   "start": 54.08,
+   "end": 54.24
+  },
+  {
+   "word": "held.",
+   "start": 54.24,
+   "end": 54.58
+  },
+  {
+   "word": "The",
+   "start": 54.94,
+   "end": 55.06
+  },
+  {
+   "word": "storm",
+   "start": 55.06,
+   "end": 55.42
+  },
+  {
+   "word": "turned",
+   "start": 55.42,
+   "end": 55.74
+  },
+  {
+   "word": "out",
+   "start": 55.74,
+   "end": 55.94
+  },
+  {
+   "word": "to",
+   "start": 55.94,
+   "end": 56.1
+  },
+  {
+   "word": "sea.",
+   "start": 56.1,
+   "end": 56.34
+  },
+  {
+   "word": "And",
+   "start": 56.34,
+   "end": 56.86
+  },
+  {
+   "word": "the",
+   "start": 56.86,
+   "end": 56.98
+  },
+  {
+   "word": "public",
+   "start": 56.98,
+   "end": 57.3
+  },
+  {
+   "word": "didn't",
+   "start": 57.3,
+   "end": 57.72
+  },
+  {
+   "word": "learn",
+   "start": 57.72,
+   "end": 57.86
+  },
+  {
+   "word": "the",
+   "start": 57.86,
+   "end": 58.02
+  },
+  {
+   "word": "full",
+   "start": 58.02,
+   "end": 58.26
+  },
+  {
+   "word": "story",
+   "start": 58.26,
+   "end": 58.64
+  },
+  {
+   "word": "for",
+   "start": 58.64,
+   "end": 58.9
+  },
+  {
+   "word": "seventeen",
+   "start": 58.9,
+   "end": 59.52
+  },
+  {
+   "word": "years.",
+   "start": 59.52,
+   "end": 60.16
+  },
+  {
+   "word": "The",
+   "start": 60.86,
+   "end": 60.96
+  },
+  {
+   "word": "scariest",
+   "start": 60.96,
+   "end": 61.48
+  },
+  {
+   "word": "engineering",
+   "start": 61.48,
+   "end": 61.88
+  },
+  {
+   "word": "failures",
+   "start": 61.88,
+   "end": 62.4
+  },
+  {
+   "word": "aren't",
+   "start": 62.4,
+   "end": 62.82
+  },
+  {
+   "word": "always",
+   "start": 62.82,
+   "end": 63.12
+  },
+  {
+   "word": "bad",
+   "start": 63.12,
+   "end": 63.44
+  },
+  {
+   "word": "math",
+   "start": 63.44,
+   "end": 63.68
+  },
+  {
+   "word": "on",
+   "start": 63.68,
+   "end": 63.9
+  },
+  {
+   "word": "paper.",
+   "start": 63.9,
+   "end": 64.2
+  },
+  {
+   "word": "They're",
+   "start": 64.72,
+   "end": 64.84
+  },
+  {
+   "word": "the",
+   "start": 64.84,
+   "end": 64.96
+  },
+  {
+   "word": "assumptions",
+   "start": 64.96,
+   "end": 65.36
+  },
+  {
+   "word": "nobody",
+   "start": 65.36,
+   "end": 65.9
+  },
+  {
+   "word": "checks",
+   "start": 65.9,
+   "end": 66.38
+  },
+  {
+   "word": "until",
+   "start": 66.38,
+   "end": 66.8
+  },
+  {
+   "word": "it's",
+   "start": 66.8,
+   "end": 67.04
+  },
+  {
+   "word": "almost",
+   "start": 67.04,
+   "end": 67.34
+  },
+  {
+   "word": "too",
+   "start": 67.34,
+   "end": 67.68
+  },
+  {
+   "word": "late.",
+   "start": 67.68,
+   "end": 67.96
+  }
+ ]
+}

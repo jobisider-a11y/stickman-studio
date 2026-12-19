@@ -7,7 +7,7 @@ import { captions } from './ui2d.js';
 const q = new URLSearchParams(location.search);
 const PROJ = '/project';
 const RES = { '720p': 720, '1080p': 1080, '1440p': 1440, '2160p': 2160, '4k': 2160 };
-let main, mg, bufA, bufB, glCanvas, grainTiles = [], three = null;
+let main, mg, bufA, bufB, glCanvas, grainTiles = [], paperTile = null, three = null;
 const errors = (window.ERRORS = []);
 const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; };
 
@@ -28,11 +28,15 @@ async function boot() {
   Object.assign(E, { vertical, W: vertical ? 1080 : 1920, H: vertical ? 1920 : 1080, fps: cfg.fps || 24, cfg, words: words.words || words, shots: story.shots, outW, outH });
   E.PX = outW / E.W;
   setStyle(q.get('style') || cfg.style || 'emerald');
+  if (cfg.grade) E.style = { ...E.style, grade: { ...E.style.grade, ...cfg.grade } };   // per-project grade overrides (grain, tint, paper, vignette)
   await loadFonts();
   main = document.getElementById('main'); main.width = outW; main.height = outH; mg = main.getContext('2d', { willReadFrequently: true });
   buildLUT();
   bufA = mk(outW, outH); bufB = mk(outW, outH);
   const gw = Math.ceil(outW / 2), gh = Math.ceil(outH / 2);
+  { const pw = Math.ceil(outW / 6), ph = Math.ceil(outH / 6), c = mk(pw, ph), x = c.getContext('2d'), id = x.createImageData(pw, ph); let s2 = 777;   // paper texture: soft blotches + fibres
+    for (let i = 0; i < id.data.length; i += 4) { s2 = (s2 * 1664525 + 1013904223) >>> 0; const px = (i / 4) % pw, py = ((i / 4) / pw) | 0, v = 128 + 60 * Math.sin(px * 0.11 + Math.sin(py * 0.07) * 2) * Math.sin(py * 0.05 + px * 0.013) + ((s2 >>> 24) - 128) * 0.35; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 255; }
+    x.putImageData(id, 0, 0); paperTile = c; }
   for (let k = 0; k < 4; k++) { const c = mk(gw, gh), x = c.getContext('2d'), id = x.createImageData(gw, gh); let s = 1234 + k * 999; for (let i = 0; i < id.data.length; i += 4) { s = (s * 1664525 + 1013904223) >>> 0; const v = s >>> 24; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 255; } x.putImageData(id, 0, 0); grainTiles.push(c); }
   const list = await (await fetch(`/__manifest`)).json();
   for (const f of list) { try { await import(f); } catch (e) { errors.push(`import ${f}: ${e.message}`); console.log('IMPORT ERROR', f, e.message); } }
@@ -104,6 +108,7 @@ window.renderFrame = function (f) {
   applyGrade(W, H);
   if (grade.tint) { mg.globalCompositeOperation = grade.tint[1]; mg.fillStyle = alpha(grade.tint[0], grade.tint[2]); mg.fillRect(0, 0, W, H); mg.globalCompositeOperation = 'source-over'; }
   if (shot.vignette !== false && grade.vignette > 0) { const v = mg.createRadialGradient(W / 2, H / 2, Math.min(W, H) * 0.35, W / 2, H / 2, Math.max(W, H) * 0.62); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(0,0,0,${grade.vignette})`); mg.fillStyle = v; mg.fillRect(0, 0, W, H); }
+  if (grade.paper > 0 && paperTile) { mg.save(); mg.globalAlpha = grade.paper; mg.globalCompositeOperation = 'soft-light'; mg.imageSmoothingEnabled = true; mg.drawImage(paperTile, 0, 0, W, H); mg.restore(); }
   if (grade.grain > 0) { mg.save(); mg.globalAlpha = grade.grain; mg.globalCompositeOperation = 'overlay'; mg.drawImage(grainTiles[f % 4], 0, 0, W, H); mg.restore(); }
   mg.setTransform(E.PX, 0, 0, E.PX, 0, 0);
   if (E.cfg.captions && shot.captions !== false) captions(mg, t, E.cfg.captionStyle || {});
