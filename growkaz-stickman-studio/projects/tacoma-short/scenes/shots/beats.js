@@ -15,6 +15,7 @@ function hook(g, t) { bg(g, t, 0.35 + 0.15 * Math.sin(t * 7)); wind(g, t); bridg
   textbook(g, X(CX), Y(0.69), 0.72); const k = pop(t, 0.12, 0.22); if (k > 0) bigX(g, X(CX), Y(0.69), 1.35 * k);
   head(g, 'EVERYONE GETS', 0.15, 110, '#ffffff'); head(g, 'THIS WRONG', 0.225, 150, AMBER.hot, 1, { glow: 'rgba(255,138,31,.55)' }); }
 reg('b01', (g, t) => hook(g, t));
+export { hook };
 
 // 2 1940 telemetry over the bridge profile, steady airflow; red pulse on "wrong"
 reg('b02', (g, t, info) => { bg(g, t); wind(g, t, { n: 5, a: 0.6 }); bridge(g, t, { twist: 0.12, freq: 1.4 });

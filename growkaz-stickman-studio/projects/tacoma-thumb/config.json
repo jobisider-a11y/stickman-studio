@@ -1,0 +1,30 @@
+{
+ "title": "thumb",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "arctic",
+ "duration": 6,
+ "captions": false,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": false
+ },
+ "sfx": {
+  "enabled": false
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "hi": "#3de0ff",
+  "size": 82,
+  "smart": true
+ },
+ "film": {
+  "grain": 0.09,
+  "warm": 0.14,
+  "tint": "#ffb070",
+  "flicker": 0.025
+ }
+}
