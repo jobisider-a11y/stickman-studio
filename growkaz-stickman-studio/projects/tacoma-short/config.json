@@ -1,0 +1,33 @@
+{
+ "title": "Tacoma Narrows",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "arctic",
+ "voiceover": "input/voiceover.mp3",
+ "script": "input/script.txt",
+ "duration": 58.201,
+ "captions": true,
+ "bars": null,
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": false
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14,
+ "captionStyle": {
+  "hi": "#3de0ff",
+  "size": 82,
+  "smart": true
+ },
+ "film": {
+  "grain": 0.09,
+  "warm": 0.14,
+  "tint": "#ffb070",
+  "flicker": 0.025
+ }
+}

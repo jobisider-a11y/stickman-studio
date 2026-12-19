@@ -1,0 +1,14 @@
+[00:00.00 -> 00:05.60] Almost everyone gets taught the exact same explanation for why this bridge tore itself apart in 1940.
+[00:06.14 -> 00:06.82] And it's wrong.
+[00:07.42 -> 00:14.92] Four months after opening, the Tacoma Narrows bridge started twisting wildly in a steady 40 mile per hour wind and collapsed into the water below.
+[00:15.46 -> 00:21.40] For decades, textbooks called it resonance, like an opera singer hitting the one perfect note to shatter a wine glass.
+[00:21.90 -> 00:24.46] But steady wind doesn't pulse like a musical note.
+[00:24.90 -> 00:29.26] What actually killed the bridge was a vicious feedback loop called aeroelastic flutter.
+[00:29.26 -> 00:34.00] Because the bridge deck was built super thin and solid, the wind couldn't pass through it.
+[00:34.30 -> 00:39.90] As the road tilted slightly, it caught the wind like a giant wing, creating lift that twisted it even further.
+[00:40.46 -> 00:41.72] The twist fed the wind.
+[00:42.08 -> 00:43.30] The wind fed the twist.
+[00:43.80 -> 00:47.02] Every cycle pumped more energy into the steel until it snapped.
+[00:47.74 -> 00:51.90] Today, modern suspension bridges use open trusses, so wind passes right through.
+[00:52.34 -> 00:55.28] Because the scariest forces in engineering don't need a hurricane.
+[00:55.28 -> 00:57.74] Just the wrong shape in a steady breeze.

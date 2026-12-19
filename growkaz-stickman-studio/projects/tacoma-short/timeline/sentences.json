@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 5.6,
+  "text": "Almost everyone gets taught the exact same explanation for why this bridge tore itself apart in 1940."
+ },
+ {
+  "i": 1,
+  "start": 6.14,
+  "end": 6.82,
+  "text": "And it's wrong."
+ },
+ {
+  "i": 2,
+  "start": 7.42,
+  "end": 14.92,
+  "text": "Four months after opening, the Tacoma Narrows bridge started twisting wildly in a steady 40 mile per hour wind and collapsed into the water below."
+ },
+ {
+  "i": 3,
+  "start": 15.46,
+  "end": 21.4,
+  "text": "For decades, textbooks called it resonance, like an opera singer hitting the one perfect note to shatter a wine glass."
+ },
+ {
+  "i": 4,
+  "start": 21.9,
+  "end": 24.46,
+  "text": "But steady wind doesn't pulse like a musical note."
+ },
+ {
+  "i": 5,
+  "start": 24.9,
+  "end": 29.26,
+  "text": "What actually killed the bridge was a vicious feedback loop called aeroelastic flutter."
+ },
+ {
+  "i": 6,
+  "start": 29.26,
+  "end": 34.0,
+  "text": "Because the bridge deck was built super thin and solid, the wind couldn't pass through it."
+ },
+ {
+  "i": 7,
+  "start": 34.3,
+  "end": 39.9,
+  "text": "As the road tilted slightly, it caught the wind like a giant wing, creating lift that twisted it even further."
+ },
+ {
+  "i": 8,
+  "start": 40.46,
+  "end": 41.72,
+  "text": "The twist fed the wind."
+ },
+ {
+  "i": 9,
+  "start": 42.08,
+  "end": 43.3,
+  "text": "The wind fed the twist."
+ },
+ {
+  "i": 10,
+  "start": 43.8,
+  "end": 47.02,
+  "text": "Every cycle pumped more energy into the steel until it snapped."
+ },
+ {
+  "i": 11,
+  "start": 47.74,
+  "end": 51.9,
+  "text": "Today, modern suspension bridges use open trusses, so wind passes right through."
+ },
+ {
+  "i": 12,
+  "start": 52.34,
+  "end": 55.28,
+  "text": "Because the scariest forces in engineering don't need a hurricane."
+ },
+ {
+  "i": 13,
+  "start": 55.28,
+  "end": 57.74,
+  "text": "Just the wrong shape in a steady breeze."
+ }
+]
