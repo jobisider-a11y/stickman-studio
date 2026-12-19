@@ -1,0 +1,13 @@
+A fifty-nine-story skyscraper in Manhattan had a hidden flaw that could bring it down. And a student's question is what exposed it. <break time="0.5s" />
+
+In nineteen seventy-eight, Citicorp Center looked like an engineering triumph, balanced on four massive stilts so a church could keep its corner. The standard wind checks only looked at wind hitting the walls head-on.
+
+Then a student asked about wind hitting the corners at an angle. When chief engineer William LeMessurier ran the math again, the load on some braces jumped by about forty percent. <break time="0.4s" />
+
+Worse, during construction, critical brace joints had been bolted instead of welded, a change made without him knowing. By his own estimate, a storm strong enough to bring it down could come about once every sixteen years. <break time="0.6s" />
+
+Nobody called a citywide panic. Instead, crews worked through the night, welding thick steel plates over about two hundred joints, while Hurricane Ella headed up the coast. <break time="0.4s" />
+
+The fix held. The storm turned out to sea. And the public didn't learn the full story for seventeen years. <break time="0.5s" />
+
+The scariest engineering failures aren't always bad math on paper. They're the assumptions nobody checks until it's almost too late.
