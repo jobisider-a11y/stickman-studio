@@ -1,12 +1,12 @@
 # Where we left off (pick up here)
 
 ## In progress
-- Tacoma Narrows Short ("Everyone Gets This Wrong"): voiceover in (58.2 s; user kept the script as is), 14 word-synced beats in projects/tacoma-short. Full 1080p render: build/review_ch1.mp4 (not in git), waiting on user approval.
+
+## Done and posted / ready
+- Tacoma Narrows Short ("Everyone Gets This Wrong"): APPROVED Dec 19 2026, ready to post. 58.2 s (user kept the script as is). Video: projects/tacoma-short/build/review_ch1.mp4 (not in git, user downloaded). After posting, log the swipe-away rate in CLAUDE.md.
   Beats: scenes/shots/beats.js + story/build.py (cue words). Helpers: scenes/props/tkit.js (centred layout). Cover: projects/tacoma-thumb/out/thumbnail.png (thumbs/tacoma.js). Upload text: upload/shorts-batch3.md.
   Kit additions (kits/engkit.js): ribbonBridge (3/4 twisting suspension bridge with stress/snap/collapse), deckSection (solid girder vs open truss), flow (streamlines, block + vortices / pass), wineGlass, loopIcon, textbook.
   Engine: config.film (warm grain + flicker) in engine/player.js. Note: the Citicorp session added config.grade (grain/paper) at the same time; two grain options now exist, could merge later.
-
-## Done and posted / ready
 - Citicorp Short ("The Skyscraper That Could Have Fallen"): approved Dec 19 2026, ready to post. 68.8 s (voiceover 68.3 s). Video: projects/citicorp-short/build/review_ch1.mp4 (not in git, user downloads). Cover: projects/citicorp-thumb/out/thumbnail.png (thumbs/citicorp.js). Upload text: upload/shorts-batch3.md. After posting, log the swipe-away rate in CLAUDE.md.
   Beats: scenes/shots/beats.js + story/build.py (cue words). Props: scenes/props/citikit.js. Engine: config.grade overrides (grain, paper, tint, vignette), captionStyle.gap; SFX weld, creak, radar, stamp.
 - MiG-25 Short ("The Stolen MiG-25"): approved Dec 10, ready to post. Title chosen: "He Stole the Soviets' \"Super-Fighter\"… It Wasn't What Anyone Expected ✈️ #shorts". After posting, log the swipe-away rate in CLAUDE.md. 64.8 s. Upload kit: upload/shorts-batch2.md. Cover: projects/mig25-thumb/out/thumbnail.png (re-render with `tools/make_thumb.sh mig25-short mig25-thumb thumbs/mig25.js 2`). Template additions (mig25-short only): `sea` tpl takes `sr` (jet skimming waves), `runway` tpl takes `jet='mig25'`; cast BELENKO.
