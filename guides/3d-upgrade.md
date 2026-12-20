@@ -34,3 +34,16 @@
 - EEVEE at 1080x1920: roughly 1-5 s per frame on Apple silicon -> ~30 min to 2.5 h per 60 s Short. Cycles is much slower.
 - Long renders favour a Mac with fans (MacBook Pro) and 16 GB+ RAM.
 - .blend files and renders stay OUT of git (repo size rule); keep them in a synced folder or external drive.
+
+## Notes from the "Claude + Blender documentary" tutorial (Fern / Atrium style)
+- Stack: Claude (as 3D artist, writing Blender Python) + Blender (engine) + ElevenLabs. Claude works in a local folder on the user's computer so it can run Blender and save renders.
+- Six visual types mixed per segment: cinematic 3D, animated maps, documents / typed paper, evidence boards / network charts, archival photos + footage, title + date cards. Not every line needs 3D.
+- Step 1: a "visual director" pass: split the script into segments and assign the best visual type to each (our beat guides already do this; extend them with a visual-type column).
+- Use ready-made models instead of modelling: Poly Haven (free), CGTrader / Sketchfab (check licence), AI model generators (Tripo, paid) from AI reference images when nothing fits.
+- Split the voiceover into parts (one mp3 per part/chapter) so syncing and fixes are easier (we already do this for long-form).
+- Build one part first, review camera speed/lighting/sync, give notes (e.g. "slower, smoother camera"), then do the rest in the same style.
+- Archival footage needs usage rights.
+
+## How this maps to us
+- Our studio already covers maps, cards, title/date cards, captions, SFX, word sync. Missing: document/typewriter, evidence-board/network, and archival-media templates, plus a `clip` template for Blender renders.
+- To let Claude drive Blender: either (a) attach the user's Mac folder to a cloud session (Remote Control) and run `Blender -b -P script.py` there, or (b) run Claude Code on the Mac directly. The cloud container has no GPU and only 4 cores, so it is fine for test frames, too slow for full 3D renders.
