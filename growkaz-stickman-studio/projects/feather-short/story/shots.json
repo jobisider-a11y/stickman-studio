@@ -1,0 +1,230 @@
+{
+ "title": "Feathering Propeller",
+ "duration": 45.76,
+ "shots": [
+  {
+   "id": "f01",
+   "start": 0.0,
+   "end": 7.2,
+   "scene": "HOOK: windmilling cutaway prop, drag arrows: DEAD PROP = HUGE DRAG",
+   "line": "When an engine dies on a twin-engine plane, leaving the propeller spinning can add drag almost equal to the entire airframe.",
+   "clip": {
+    "dir": "build/blender/hook",
+    "frames": 216,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "glitch",
+     "gain": -12
+    },
+    {
+     "at": 0.05,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 3.9,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "f02",
+   "start": 7.2,
+   "end": 17.72,
+   "scene": "governor X-ray: GOVERNOR + OIL PITCH",
+   "line": "A fixed blade only works well at one speed. A constant-speed prop fixes that using a governor, flyweights, springs, and oil pressure, to twist the blades as air loads change.",
+   "clip": {
+    "dir": "build/blender/gov",
+    "frames": 316,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 6.1,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 6.8,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 7.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "f03",
+   "start": 17.72,
+   "end": 26.4,
+   "scene": "blades turn edge-on: FEATHER = KNIFE EDGE",
+   "line": "Pull the prop lever back to feather, and the blades rotate edge-on into the airflow, often taking up to ten seconds, stopping the windmill and cutting the drag.",
+   "clip": {
+    "dir": "build/blender/feather",
+    "frames": 260,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.2,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 7.6,
+     "name": "ding",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "f04",
+   "start": 26.4,
+   "end": 33.14,
+   "scene": "split: OIL HOLDS / LOSS DRIVES",
+   "line": "On many piston twins, oil pressure actually holds the blades out of feather, so losing oil can drive them straight toward it.",
+   "clip": {
+    "dir": "build/blender/oil",
+    "frames": 202,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 4.3,
+     "name": "hit",
+     "gain": -9
+    },
+    {
+     "at": 4.5,
+     "name": "whoosh",
+     "gain": -13
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "f05",
+   "start": 33.14,
+   "end": 45.36,
+   "scene": "RPM falls, pins lock: TOO LATE TO FEATHER",
+   "line": "Catch the failure too late, though, and low RPM lets the anti-feather pins block the twist, leaving you fighting a brick in the sky. The smartest hardware doesn't just make thrust. It knows when to get out of the way.",
+   "clip": {
+    "dir": "build/blender/late",
+    "frames": 367,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "riser",
+     "gain": -14
+    },
+    {
+     "at": 3.99,
+     "name": "impact",
+     "gain": -7
+    },
+    {
+     "at": 4.4,
+     "name": "buzz",
+     "gain": -16
+    },
+    {
+     "at": 7.9,
+     "name": "heartbeat",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "f06",
+   "start": 45.36,
+   "end": 45.76,
+   "scene": "hard snap back to the hook frame",
+   "line": "",
+   "clip": {
+    "dir": "build/blender/hook",
+    "frames": 12,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

@@ -1,7 +1,11 @@
 # Where we left off (pick up here)
 
 ## In progress
-- NEXT: first 3D-hybrid Short (Blender objects + studio overlays). Start with guides/3d-hybrid-shorts.md (reference styles, pipeline, speeds, topic backlog). Topic not chosen yet. Test project: projects/gear-machine-3d (10 s, facts unverified).
+- Great Molasses Flood Short (Dec 24 2026): full 3D, 18 shots, 71.0 s, APPROVED by the user ("this is great"), ready to post; keeps the current voice. Video: growkaz-stickman-studio/projects/molasses-short/out/The_Great_Molasses_Flood_wm.mp4 (not in git).
+  3D scenes: blender/molasses.py (all shots) + blender/molasses_all.sh (resumable). New voice: replace input/voiceover.mp3, re-transcribe, delete timeline/whisper_raw.json, retime S in story/build.py and the frame counts in molasses_all.sh, then run projects/molasses-short/finish.sh (text, mix, watermark).
+- SHELVED, do not post: Feathering Propeller Short (Dec 24 2026, finished, 45.8 s, projects/feather-short). The user disliked staying on one 3D object the whole time and found it too hard to follow without prior knowledge. Keep the files. So the "single object on a plain gradient" style in guides/3d-hybrid-shorts.md is out; use 3D only as a short moment inside a normal Short.
+- Dropped topic: de Havilland Comet (script kept in growkaz-stickman-studio/scripts/shorts-batch4/).
+- Watermark: APPROVED. Run growkaz-stickman-studio/tools/watermark.sh VIDEO.mp4 last, on every finished video (position and see-through level stay at the defaults).
 
 ## Done and posted / ready
 - Tacoma Narrows Short ("Everyone Gets This Wrong"): APPROVED Dec 19 2026, ready to post. 58.2 s (user kept the script as is). Video: projects/tacoma-short/build/review_ch1.mp4 (not in git, user downloaded). After posting, log the swipe-away rate in CLAUDE.md.

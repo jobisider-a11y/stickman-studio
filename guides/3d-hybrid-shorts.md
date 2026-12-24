@@ -3,6 +3,8 @@
 This is the start point for the next YouTube Short made with real 3D. Read CLAUDE.md first (channel rules), then this guide.
 The pipeline was proven on a 10 s test: projects/gear-machine-3d.
 
+> **Update, Dec 24 2026:** the approved 3D format is now the **multi-scene story** (Great Molasses Flood: 18 different shots, about 4 s each, blender/molasses.py + molasses_all.sh, projects/molasses-short). The single-object style below was tried (propeller Short) and the user rejected it. About 2.7 s/frame at 24 samples: roughly 1 h 35 min for 2,125 frames.
+
 ## Reference styles (analysed Dec 23 2026; the videos are not in the repo)
 We make our own original videos in these styles. We never copy a creator's video, script or models.
 

@@ -1,0 +1,13 @@
+The world's first jet airliner passed its safety test so well, nobody saw what was coming. And the test itself was the reason. <break time="0.5s" />
+
+In nineteen fifty-two, the de Havilland Comet flew higher and faster than any airliner before it. Up there, the cabin has to be pumped full of air. So on every flight, its metal skin stretches, then relaxes.
+
+The next year, a test cabin was pumped up about eighteen thousand times before it cracked. Far beyond its planned life. <break time="0.5s" />
+
+Then, in nineteen fifty-four, two Comets broke apart in the air. Everyone on board was lost. <break time="0.6s" />
+
+Investigators pumped up another Comet's cabin in a giant water tank. After about three thousand flights, real and simulated, it tore open. The crack began near a window corner, where stress piles up. <break time="0.5s" />
+
+So why did the first cabin last so long? Earlier, it had been pumped to double pressure, to prove its strength. That stretched the metal at the corners, accidentally making it harder to crack. The passenger planes were never pushed that hard. <break time="0.6s" />
+
+The test hadn't proved the Comet was safe. It had made one cabin tougher than all the rest.

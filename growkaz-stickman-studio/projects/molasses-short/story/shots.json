@@ -1,0 +1,621 @@
+{
+ "title": "The Great Molasses Flood",
+ "duration": 71.0,
+ "shots": [
+  {
+   "id": "m01",
+   "start": 0.0,
+   "end": 4.55,
+   "scene": "HOOK: tank bursting: A TSUNAMI OF SYRUP",
+   "line": "In nineteen nineteen, a fifty-foot-tall steel tank in Boston burst open,",
+   "clip": {
+    "dir": "build/blender/burst",
+    "frames": 136,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -5
+    },
+    {
+     "at": 0.05,
+     "name": "creak",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "whoosh",
+     "gain": -13
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m02",
+   "start": 4.55,
+   "end": 8.85,
+   "scene": "wave races down the street: 35 MPH",
+   "line": "and unleashed a thirty-five-mile-per-hour tsunami of molasses.",
+   "clip": {
+    "dir": "build/blender/run",
+    "frames": 129,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -9
+    },
+    {
+     "at": 2.4,
+     "name": "slowmo",
+     "gain": -12
+    },
+    {
+     "at": 3.5,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m03",
+   "start": 8.85,
+   "end": 15.45,
+   "scene": "cutaway tank fills: 2 MILLION GALLONS",
+   "line": "The tank held over two million gallons of thick, sugary syrup, waiting to be turned into industrial alcohol.",
+   "clip": {
+    "dir": "build/blender/cut",
+    "frames": 198,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 0.8,
+     "name": "counter",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m04",
+   "start": 15.45,
+   "end": 18.9,
+   "scene": "tank shudders: IT GROANED",
+   "line": "For three years, it groaned every time it was filled. And",
+   "clip": {
+    "dir": "build/blender/groan",
+    "frames": 103,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "creak",
+     "gain": -6
+    },
+    {
+     "at": 2.3,
+     "name": "creak",
+     "gain": -9
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m05",
+   "start": 18.9,
+   "end": 22.65,
+   "scene": "kids collect drips",
+   "line": "it leaked so badly that local kids collected the drips.",
+   "clip": {
+    "dir": "build/blender/kids",
+    "frames": 112,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -14
+    },
+    {
+     "at": 2.5,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m06",
+   "start": 22.65,
+   "end": 27.75,
+   "scene": "PAINTED OVER THE LEAKS",
+   "line": "So the company fixed the problem, by painting the tank brown, to hide the stains.",
+   "clip": {
+    "dir": "build/blender/paint",
+    "frames": 153,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 1.7,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 3.2,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m07",
+   "start": 27.75,
+   "end": 31.1,
+   "scene": "thermometer 2F to 40F",
+   "line": "Then, on an unusually warm January afternoon,",
+   "clip": {
+    "dir": "build/blender/warm",
+    "frames": 101,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 0.9,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m08",
+   "start": 31.1,
+   "end": 35.2,
+   "scene": "seam splits: RIVETS SNAPPED",
+   "line": "the steel gave way. Rivets shot out like machine gun fire.",
+   "clip": {
+    "dir": "build/blender/rivets",
+    "frames": 123,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "creak",
+     "gain": -7
+    },
+    {
+     "at": 1.65,
+     "name": "gunfire",
+     "gain": -6
+    },
+    {
+     "at": 2.6,
+     "name": "gunfire",
+     "gain": -9
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m09",
+   "start": 35.2,
+   "end": 39.05,
+   "scene": "25 FT WALL",
+   "line": "A twenty-five-foot wall of molasses ripped through the North End,",
+   "clip": {
+    "dir": "build/blender/wall",
+    "frames": 115,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -7
+    },
+    {
+     "at": 1.4,
+     "name": "whoosh",
+     "gain": -11
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m10",
+   "start": 39.05,
+   "end": 41.05,
+   "scene": "house shoved off its foundation",
+   "line": "knocking buildings off their foundations, and",
+   "clip": {
+    "dir": "build/blender/shove",
+    "frames": 60,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "hit",
+     "gain": -7
+    },
+    {
+     "at": 0.2,
+     "name": "creak",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m11",
+   "start": 41.05,
+   "end": 44.0,
+   "scene": "elevated railway: TWISTED STEEL",
+   "line": "twisting the steel girders of an elevated railway.",
+   "clip": {
+    "dir": "build/blender/street",
+    "frames": 89,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 0.4,
+     "name": "creak",
+     "gain": -7
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m12",
+   "start": 44.0,
+   "end": 49.0,
+   "scene": "cold falls: temperature drops, THICKER",
+   "line": "Then the temperature dropped. The syrup cooled, and got thicker and thicker,",
+   "clip": {
+    "dir": "build/blender/after",
+    "frames": 150,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "freeze",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m13",
+   "start": 49.0,
+   "end": 52.2,
+   "scene": "people and a horse: WAIST-DEEP",
+   "line": "trapping people and horses in waist-deep glue.",
+   "clip": {
+    "dir": "build/blender/trapped",
+    "frames": 96,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -14
+    },
+    {
+     "at": 1.2,
+     "name": "heartbeat",
+     "gain": -13
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m14",
+   "start": 52.2,
+   "end": 54.2,
+   "scene": "21 candles: 21 PEOPLE DIED",
+   "line": "Twenty-one people died. And",
+   "clip": {
+    "dir": "build/blender/candles",
+    "frames": 60,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "ding",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m15",
+   "start": 54.2,
+   "end": 59.8,
+   "scene": "decades later the smell remains",
+   "line": "for decades, on hot summer days, people said the street still smelled of molasses.",
+   "clip": {
+    "dir": "build/blender/summer",
+    "frames": 168,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -19
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m16",
+   "start": 59.8,
+   "end": 65.5,
+   "scene": "HALF AS THICK AS IT SHOULD BE",
+   "line": "Investigators blamed the company. The steel was far too thin, and the tank was never properly tested.",
+   "clip": {
+    "dir": "build/blender/plates",
+    "frames": 171,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -13
+    },
+    {
+     "at": 2.6,
+     "name": "stamp",
+     "gain": -8
+    },
+    {
+     "at": 4.5,
+     "name": "stamp",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m17",
+   "start": 65.5,
+   "end": 68.4,
+   "scene": "slow crest",
+   "line": "Because a deadly flood doesn't always need water.",
+   "clip": {
+    "dir": "build/blender/crest",
+    "frames": 87,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "slowmo",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m18",
+   "start": 68.4,
+   "end": 70.7,
+   "scene": "THIN STEEL / IGNORED WARNINGS",
+   "line": "Just thin steel, and ignored warnings.",
+   "clip": {
+    "dir": "build/blender/loop",
+    "frames": 69,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "creak",
+     "gain": -8
+    },
+    {
+     "at": 1.0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  },
+  {
+   "id": "m19",
+   "start": 70.7,
+   "end": 71.0,
+   "scene": "hard snap back to the hook frame",
+   "line": "",
+   "clip": {
+    "dir": "build/blender/burst",
+    "frames": 9,
+    "ext": "jpg"
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -9
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "params": {}
+  }
+ ],
+ "music": [],
+ "sfx": []
+}

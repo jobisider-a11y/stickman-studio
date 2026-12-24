@@ -1,0 +1,11 @@
+When an engine dies on a twin-engine plane, leaving the propeller spinning can add drag almost equal to the entire airframe.
+
+A fixed blade only works well at one speed. A constant-speed prop fixes that using a governor—flyweights, springs, and oil pressure—to twist the blades as air loads change.
+
+Pull the prop lever back to feather, and the blades rotate edge-on into the airflow—often taking up to ten seconds—stopping the windmill and cutting the drag.
+
+On many piston twins, oil pressure actually holds the blades out of feather—so losing oil can drive them straight toward it.
+
+Catch the failure too late, though, and anti-feather pins or low RPM can block the twist—leaving you fighting a brick in the sky.
+
+The smartest hardware doesn't just make thrust. It knows when to get out of the way.

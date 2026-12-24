@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 6.8,
+  "text": "When an engine dies on a twin-engine plane, leaving the propeller spinning can add drag almost equal to the entire airframe."
+ },
+ {
+  "i": 1,
+  "start": 7.32,
+  "end": 9.8,
+  "text": "A fixed blade only works well at one speed."
+ },
+ {
+  "i": 2,
+  "start": 10.32,
+  "end": 17.32,
+  "text": "A constant-speed prop fixes that using a governor, flyweights, springs, and oil pressure, to twist the blades as air loads change."
+ },
+ {
+  "i": 3,
+  "start": 17.84,
+  "end": 25.98,
+  "text": "Pull the prop lever back to feather, and the blades rotate edge-on into the airflow, often taking up to ten seconds, stopping the windmill and cutting the drag."
+ },
+ {
+  "i": 4,
+  "start": 26.5,
+  "end": 32.92,
+  "text": "On many piston twins, oil pressure actually holds the blades out of feather, so losing oil can drive them straight toward it."
+ },
+ {
+  "i": 5,
+  "start": 33.29,
+  "end": 40.49,
+  "text": "Catch the failure too late, though, and low RPM lets the anti-feather pins block the twist, leaving you fighting a brick in the sky."
+ },
+ {
+  "i": 6,
+  "start": 41.143,
+  "end": 43.323,
+  "text": "The smartest hardware doesn't just make thrust."
+ },
+ {
+  "i": 7,
+  "start": 43.803,
+  "end": 45.283,
+  "text": "It knows when to get out of the way."
+ }
+]

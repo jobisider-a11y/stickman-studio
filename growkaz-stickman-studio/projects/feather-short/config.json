@@ -1,0 +1,52 @@
+{
+ "title": "Feathering Propeller",
+ "aspect": "9:16",
+ "resolution": "1080p",
+ "fps": 30,
+ "style": "arctic",
+ "voiceover": "input/voiceover_v2.mp3",
+ "duration": 45.76,
+ "captions": true,
+ "bars": "none",
+ "fadeIn": 0,
+ "fadeOut": 0,
+ "music": {
+  "enabled": false
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -4
+ },
+ "loudness": -14,
+ "grade": {
+  "contrast": 1.05,
+  "sat": 1.05,
+  "lift": [
+   0,
+   0,
+   0
+  ],
+  "gamma": [
+   1,
+   1,
+   1
+  ],
+  "gain": [
+   1,
+   1,
+   1
+  ],
+  "vignette": 0.45,
+  "grain": 0.03
+ },
+ "script": "input/script.txt",
+ "captionStyle": {
+  "hi": "#3de0ff",
+  "size": 82,
+  "smart": true
+ },
+ "film": {
+  "grain": 0.06,
+  "warm": 0.08
+ }
+}
