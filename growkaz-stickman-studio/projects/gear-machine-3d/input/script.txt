@@ -1,0 +1,1 @@
+This machine has a gear that will never turn. Each gear pair spins fifty times slower than the last. Twelve pairs later, one full turn takes over two trillion years.

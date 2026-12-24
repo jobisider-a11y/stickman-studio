@@ -12,6 +12,8 @@
 - Cockpit: for any cockpit/flight-deck scene use the front-facing flight deck, growkaz-stickman-studio/projects/talkdown-short/scenes/sets/flightdeck.js (copy it into the new project's scenes/sets/). Call flightdeck(g, t, { warn, pax, z }): warn 0..1 amber alarm pulse, pax false hides the passenger. Pilots wear white shirts, epaulettes and headsets. Do not use the old side-view sets/cockpit.js or the yellow-cap PILOT outfit for new videos.
 - Centering: all on-screen text (headlines, tags, cards, captions) and the main subject must be horizontally centered on the frame (x = 50%, i.e. E.W / 2). Do not offset content left to dodge the right-side UI; keep it clear of the right-edge buttons by limiting width instead (centered text no wider than about 75% of the frame). Check centering on every test frame before rendering.
 
+- 3D (Dec 2026): Blender renders + studio overlays via shot.clip. Read guides/3d-hybrid-shorts.md before starting a 3D Short; blender/ scripts render frame sequences into the project's build/blender/.
+
 ## Long-form
 - ~13-15 minutes, 5 chapters, 16:9, 720p, Arctic Glass style, no captions, no music.
 - Retention devices: open loop in the cold open paid off at the end, clock/time cards, chapter cliffhangers, viewer question, callbacks to earlier videos.

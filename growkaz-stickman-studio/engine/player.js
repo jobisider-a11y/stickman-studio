@@ -71,9 +71,28 @@ function state3D(shot, def, info) {
   for (const [k, v] of cache3D) if (cache3D.size >= 2) { v.dispose?.(); v.stage?.dispose?.(); cache3D.delete(k); }
   const st = def.init(three, info); cache3D.set(shot.id, st); return st;
 }
+// clip backgrounds (e.g. Blender renders): shot.clip = { dir: 'build/blender', from: 1, frames: 300, ext: 'jpg', pad: 4, fps: 30, offset: 0 }
+// frame n = from + round((offset + lt) * fps), clamped; images are preloaded before each frame is drawn
+const clipCache = new Map();
+function clipURL(shot, lt) {
+  const c = shot.clip; if (!c) return null;
+  const n = Math.max(0, Math.min((c.frames ?? 1e9) - 1, Math.round(((c.offset || 0) + lt) * (c.fps || E.fps))));
+  return `${PROJ}/${c.dir}/${String((c.from ?? 1) + n).padStart(c.pad ?? 4, '0')}.${c.ext || 'jpg'}`;
+}
+async function loadClip(url) {
+  if (!url || clipCache.has(url)) return; const img = new Image(); img.src = url;
+  try { await img.decode(); } catch (e) { errors.push(`clip ${url}: missing`); }
+  clipCache.set(url, img); if (clipCache.size > 6) clipCache.delete(clipCache.keys().next().value);
+}
+function drawClip(g, shot, lt) {   // cover-fit the clip frame over the stage
+  const img = clipCache.get(clipURL(shot, lt)); if (!img || !img.naturalWidth) return;
+  const s = Math.max(E.W / img.naturalWidth, E.H / img.naturalHeight), w = img.naturalWidth * s, h = img.naturalHeight * s;
+  g.drawImage(img, (E.W - w) / 2, (E.H - h) / 2, w, h);
+}
 function drawShot(buf, shot, lt) {
   const g = buf.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.filter = 'none';
   g.fillStyle = '#000'; g.fillRect(0, 0, buf.width, buf.height); g.setTransform(E.PX, 0, 0, E.PX, 0, 0);
+  if (shot.clip) drawClip(g, shot, lt);
   const def = getShot(shot.id); const dur = shot.end - shot.start;
   const info = { ...(shot.params || {}), shot, dur, globalT: shot.start + lt, p: clamp(lt / dur), line: shot.line };
   if (!def) { g.fillStyle = '#20141c'; g.fillRect(0, 0, E.W, E.H); text(g, `MISSING SHOT ${shot.id}`, E.W / 2, E.H / 2 - 30, { size: 60, color: '#ff6f61' }); text(g, (shot.line || '').slice(0, 80), E.W / 2, E.H / 2 + 50, { size: 30, color: '#fff', font: FONTS.ui, weight: 800 }); return; }
@@ -89,10 +108,11 @@ function drawShot(buf, shot, lt) {
 const BARS = () => ({ none: 0, wide: V(60, 0), scope: V(138, 170), thin: V(30, 60) });
 const barVal = (s) => (typeof (s?.bars ?? E.cfg.bars) === 'number' ? (s.bars ?? E.cfg.bars) : BARS()[s?.bars ?? E.cfg.bars ?? V('wide', 'none')] ?? 0);
 
-window.renderFrame = function (f) {
+window.renderFrame = async function (f) {
   const t = f / E.fps, i = shotIndexAt(t), shot = E.shots[i], lt = t - shot.start;
-  drawShot(bufA, shot, lt);
   const tr = shot.in || { type: 'cut' }, tdur = tr.dur ?? (tr.type === 'whip' ? 0.35 : 0.5);
+  if (shot.clip || (i > 0 && E.shots[i - 1].clip)) await Promise.all([loadClip(clipURL(shot, lt)), i > 0 && tr.type !== 'cut' && lt < tdur ? loadClip(clipURL(E.shots[i - 1], t - E.shots[i - 1].start)) : null]);
+  drawShot(bufA, shot, lt);
   const W = main.width, H = main.height; mg.setTransform(1, 0, 0, 1, 0, 0); mg.globalAlpha = 1; mg.globalCompositeOperation = 'source-over';
   const grade = E.style.grade; mg.filter = grade.filter && grade.filter !== 'none' ? grade.filter : 'none';
   if (tr.type !== 'cut' && i > 0 && lt < tdur) {

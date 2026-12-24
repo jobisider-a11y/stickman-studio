@@ -1,0 +1,3 @@
+[00:00.00 -> 00:02.38] This machine has a gear that will never turn.
+[00:02.68 -> 00:05.58] Each gear pair spins fifty times slower than the last.
+[00:05.58 -> 00:09.94] Twelve pairs later, one full turn takes over two trillion years.

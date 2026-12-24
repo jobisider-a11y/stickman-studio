@@ -1,0 +1,20 @@
+[
+ {
+  "i": 0,
+  "start": 0.0,
+  "end": 2.38,
+  "text": "This machine has a gear that will never turn."
+ },
+ {
+  "i": 1,
+  "start": 2.68,
+  "end": 5.58,
+  "text": "Each gear pair spins fifty times slower than the last."
+ },
+ {
+  "i": 2,
+  "start": 5.58,
+  "end": 9.94,
+  "text": "Twelve pairs later, one full turn takes over two trillion years."
+ }
+]

@@ -1,0 +1,155 @@
+{
+ "source": "whisper:small+script",
+ "words": [
+  {
+   "word": "This",
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "machine",
+   "start": 0.2,
+   "end": 0.56
+  },
+  {
+   "word": "has",
+   "start": 0.56,
+   "end": 0.82
+  },
+  {
+   "word": "a",
+   "start": 0.82,
+   "end": 0.92
+  },
+  {
+   "word": "gear",
+   "start": 0.92,
+   "end": 1.18
+  },
+  {
+   "word": "that",
+   "start": 1.18,
+   "end": 1.42
+  },
+  {
+   "word": "will",
+   "start": 1.42,
+   "end": 1.58
+  },
+  {
+   "word": "never",
+   "start": 1.58,
+   "end": 1.96
+  },
+  {
+   "word": "turn.",
+   "start": 1.96,
+   "end": 2.38
+  },
+  {
+   "word": "Each",
+   "start": 2.68,
+   "end": 2.88
+  },
+  {
+   "word": "gear",
+   "start": 2.88,
+   "end": 3.12
+  },
+  {
+   "word": "pair",
+   "start": 3.12,
+   "end": 3.36
+  },
+  {
+   "word": "spins",
+   "start": 3.36,
+   "end": 3.74
+  },
+  {
+   "word": "fifty",
+   "start": 3.74,
+   "end": 4.18
+  },
+  {
+   "word": "times",
+   "start": 4.18,
+   "end": 4.56
+  },
+  {
+   "word": "slower",
+   "start": 4.56,
+   "end": 4.92
+  },
+  {
+   "word": "than",
+   "start": 4.92,
+   "end": 5.16
+  },
+  {
+   "word": "the",
+   "start": 5.16,
+   "end": 5.28
+  },
+  {
+   "word": "last.",
+   "start": 5.28,
+   "end": 5.58
+  },
+  {
+   "word": "Twelve",
+   "start": 5.88,
+   "end": 6.1
+  },
+  {
+   "word": "pairs",
+   "start": 6.1,
+   "end": 6.4
+  },
+  {
+   "word": "later,",
+   "start": 6.4,
+   "end": 6.72
+  },
+  {
+   "word": "one",
+   "start": 7.06,
+   "end": 7.26
+  },
+  {
+   "word": "full",
+   "start": 7.26,
+   "end": 7.58
+  },
+  {
+   "word": "turn",
+   "start": 7.58,
+   "end": 7.9
+  },
+  {
+   "word": "takes",
+   "start": 7.9,
+   "end": 8.22
+  },
+  {
+   "word": "over",
+   "start": 8.22,
+   "end": 8.44
+  },
+  {
+   "word": "two",
+   "start": 8.44,
+   "end": 8.86
+  },
+  {
+   "word": "trillion",
+   "start": 8.86,
+   "end": 9.44
+  },
+  {
+   "word": "years.",
+   "start": 9.44,
+   "end": 9.94
+  }
+ ]
+}

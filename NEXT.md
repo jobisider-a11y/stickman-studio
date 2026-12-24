@@ -1,6 +1,7 @@
 # Where we left off (pick up here)
 
 ## In progress
+- NEXT: first 3D-hybrid Short (Blender objects + studio overlays). Start with guides/3d-hybrid-shorts.md (reference styles, pipeline, speeds, topic backlog). Topic not chosen yet. Test project: projects/gear-machine-3d (10 s, facts unverified).
 
 ## Done and posted / ready
 - Tacoma Narrows Short ("Everyone Gets This Wrong"): APPROVED Dec 19 2026, ready to post. 58.2 s (user kept the script as is). Video: projects/tacoma-short/build/review_ch1.mp4 (not in git, user downloaded). After posting, log the swipe-away rate in CLAUDE.md.

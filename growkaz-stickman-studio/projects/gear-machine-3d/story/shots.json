@@ -1,0 +1,180 @@
+{
+ "title": "Gear Machine 3D (test)",
+ "duration": 10.6,
+ "shots": [
+  {
+   "id": "g01",
+   "start": 0.0,
+   "end": 2.6,
+   "line": "HOOK: motor gear spinning in a blur, THE LAST GEAR WILL NEVER TURN",
+   "clip": {
+    "dir": "build/blender",
+    "frames": 300,
+    "ext": "jpg",
+    "offset": 0.0
+   },
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -16
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "glitch",
+     "gain": -12
+    },
+    {
+     "at": 0.02,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "start": 2.6,
+   "end": 5.75,
+   "line": "Glide down the train: 12 pairs, each 50x slower",
+   "clip": {
+    "dir": "build/blender",
+    "frames": 300,
+    "ext": "jpg",
+    "offset": 2.6
+   },
+   "in": {
+    "type": "cut"
+   },
+   "amb": {
+    "name": "hum",
+    "gain": -20
+   },
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.14,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.3,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 1.44,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 1.58,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 1.72,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 1.86,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 2.0,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 2.14,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 2.28,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 2.42,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 2.56,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 2.7,
+     "name": "tick",
+     "gain": -11
+    },
+    {
+     "at": 2.84,
+     "name": "tick",
+     "gain": -11
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "start": 5.75,
+   "end": 10.6,
+   "line": "Last gear set in concrete: one turn takes over 2 trillion years",
+   "clip": {
+    "dir": "build/blender",
+    "frames": 300,
+    "ext": "jpg",
+    "offset": 5.75
+   },
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.47,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 2.5,
+     "name": "stamp",
+     "gain": -9
+    },
+    {
+     "at": 3.5,
+     "name": "riser",
+     "gain": -18,
+     "dur": 0.7
+    },
+    {
+     "at": 4.2,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -24
+   }
+  }
+ ]
+}
