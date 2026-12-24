@@ -1,7 +1,7 @@
 # Where we left off (pick up here)
 
 ## In progress
-- Great Molasses Flood Short (Dec 24 2026): full 3D, 18 shots, 71.0 s, APPROVED by the user ("this is great"), ready to post; keeps the current voice. Video: growkaz-stickman-studio/projects/molasses-short/out/The_Great_Molasses_Flood_wm.mp4 (not in git).
+- Great Molasses Flood Short (Dec 24 2026): full 3D, 18 shots, 71.0 s, APPROVED by the user ("this is great"), ready to post; keeps the current voice. Video: growkaz-stickman-studio/projects/molasses-short/out/The_Great_Molasses_Flood_wm.mp4 (not in git). Cover: projects/molasses-thumb/out/thumbnail.png (thumbs/molasses.js). Upload text: upload/shorts-batch4.md. After posting, log the swipe-away rate.
   3D scenes: blender/molasses.py (all shots) + blender/molasses_all.sh (resumable). New voice: replace input/voiceover.mp3, re-transcribe, delete timeline/whisper_raw.json, retime S in story/build.py and the frame counts in molasses_all.sh, then run projects/molasses-short/finish.sh (text, mix, watermark).
 - SHELVED, do not post: Feathering Propeller Short (Dec 24 2026, finished, 45.8 s, projects/feather-short). The user disliked staying on one 3D object the whole time and found it too hard to follow without prior knowledge. Keep the files. So the "single object on a plain gradient" style in guides/3d-hybrid-shorts.md is out; use 3D only as a short moment inside a normal Short.
 - Dropped topic: de Havilland Comet (script kept in growkaz-stickman-studio/scripts/shorts-batch4/).
